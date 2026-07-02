@@ -5,6 +5,31 @@ document.addEventListener('DOMContentLoaded', function () {
     // Project Details Data
     // Can be an Object (Single Project) or Array of Objects (Multiple Projects)
     const projectDetails = {
+        // ========== HOSPITALS ==========
+        "โรงพยาบาลหัวใจกรุงเทพ": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
+        "โรงพยาบาลกรุงเทพเชียงใหม่": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "เชียงใหม่",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
+        "โรงพยาบาลกรุงเทพราชสีมา": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "นครราชสีมา",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
         "โรงพยาบาลกรุงเทพตราด": [
             {
                 name: "Building System Renovation",
@@ -29,6 +54,22 @@ document.addEventListener('DOMContentLoaded', function () {
                 description: "งานปรับปรุงระบบประปาและสุขาภิบาลเพื่อสุขอนามัยที่ดี"
             }
         ],
+        "โรงพยาบาลกรุงเทพระยอง": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "ระยอง",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
+        "โรงพยาบาล BNH": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
         "โรงพยาบาลบางโพ": {
             name: "Electrical & HVAC Renovation",
             year: "2023",
@@ -51,6 +92,14 @@ document.addEventListener('DOMContentLoaded', function () {
                 "<li><i class='fa fa-check text-success me-2'></i>Building Management System (BMS)</li>"
             ]
         },
+        "โรงพยาบาลพระราม 9": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
         "โรงพยาบาลพริ้นซ์ สุวรรณภูมิ": {
             name: "Full MEP Installation",
             year: "2022",
@@ -72,6 +121,290 @@ document.addEventListener('DOMContentLoaded', function () {
                 "<li><i class='fa fa-check text-success me-2'></i>Electrical & Power Backup Systems</li>",
                 "<li><i class='fa fa-check text-success me-2'></i>Sanitary Engineering</li>"
             ]
+        },
+        "โรงพยาบาลศิริราช": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
+        "โรงพยาบาลธนบุรีบำรุงเมือง": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
+        "โรงพยาบาลธนบุรี": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
+
+        // ========== BANKS ==========
+        "ธนาคารกรุงศรีอยุธยา": {
+            name: "ระบบวิศวกรรมสำนักงาน",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบ Data Center</li>"],
+            description: "ให้บริการติดตั้งระบบวิศวกรรมสำหรับสำนักงานธนาคารและสาขา"
+        },
+
+        // ========== CONDOS ==========
+        "บ้านบรรณวรรณ คอนโดมิเนียม": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบสุขาภิบาล</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
+        "Oakwood Residence": {
+            name: "Building MEP System",
+            year: "2024",
+            location: "Bangkok",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>", "<li><i class='fa fa-check text-success me-2'></i>Plumbing System</li>"],
+            description: "Complete building engineering system design and installation"
+        },
+        "Trapezo Condominium": {
+            name: "Building MEP System",
+            year: "2024",
+            location: "Bangkok",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>", "<li><i class='fa fa-check text-success me-2'></i>Plumbing System</li>"],
+            description: "Complete building engineering system design and installation"
+        },
+
+        // ========== HOTELS & RESIDENTS ==========
+        "Best Western Hotel": {
+            name: "Hotel MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>"],
+            description: "Complete hotel engineering system design and installation"
+        },
+        "Best Western Plus Hotel": {
+            name: "Hotel MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>"],
+            description: "Complete hotel engineering system design and installation"
+        },
+        "Marriott Hotel": {
+            name: "Hotel MEP System",
+            year: "2024",
+            location: "Bangkok",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>", "<li><i class='fa fa-check text-success me-2'></i>Plumbing System</li>"],
+            description: "Complete hotel engineering system design and installation"
+        },
+        "Bangna Pride Residence": {
+            name: "Residence MEP System",
+            year: "2024",
+            location: "Bangkok",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>"],
+            description: "Complete residence engineering system design and installation"
+        },
+        "RPM Residence": {
+            name: "Residence MEP System",
+            year: "2024",
+            location: "Bangkok",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>"],
+            description: "Complete residence engineering system design and installation"
+        },
+        "Woodland Resort": {
+            name: "Resort MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>"],
+            description: "Complete resort engineering system design and installation"
+        },
+
+        // ========== ENTERTAINMENT ==========
+        "Tiffany's Show Pattaya": {
+            name: "Theater MEP System",
+            year: "2024",
+            location: "Pattaya",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>", "<li><i class='fa fa-check text-success me-2'></i>Stage Lighting System</li>"],
+            description: "Complete theater engineering system design and installation for international-class performances"
+        },
+
+        // ========== FOOD ==========
+        "Dutch Mill": {
+            name: "Factory MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>", "<li><i class='fa fa-check text-success me-2'></i>Clean Room System</li>"],
+            description: "Factory engineering system for food production meeting GMP and HACCP standards"
+        },
+        "Saha Farms": {
+            name: "Factory MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>"],
+            description: "Factory engineering system for food production"
+        },
+        "Thai Marche Restaurant": {
+            name: "Restaurant MEP System",
+            year: "2024",
+            location: "Bangkok",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>", "<li><i class='fa fa-check text-success me-2'></i>Kitchen Ventilation</li>"],
+            description: "Complete restaurant engineering system design and installation"
+        },
+
+        // ========== MUSEUM & ART ==========
+        "Museum of Contemporary Art": {
+            name: "Museum Climate Control System",
+            year: "2024",
+            location: "Bangkok",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Temperature Control System</li>", "<li><i class='fa fa-check text-success me-2'></i>Humidity Control System</li>", "<li><i class='fa fa-check text-success me-2'></i>Specialized Lighting</li>"],
+            description: "Specialized climate control for art preservation and display"
+        },
+        "บ้านสุขาขาวดี": {
+            name: "ระบบควบคุมสภาพอากาศ",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบควบคุมอุณหภูมิ</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบควบคุมความชื้น</li>"],
+            description: "ระบบควบคุมสภาพอากาศพิเศษสำหรับการจัดเก็บและจัดแสดงผลงานศิลปะ"
+        },
+        "Konitz": {
+            name: "Art Space MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>"],
+            description: "Complete art space engineering system design and installation"
+        },
+
+        // ========== ROYAL ==========
+        "พระที่นั่งอนันตสมาคม": {
+            name: "ระบบวิศวกรรมอาคารพิเศษ",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบอนุรักษ์พลังงาน</li>"],
+            description: "งานติดตั้งระบบวิศวกรรมสำหรับอาคารสำคัญทางประวัติศาสตร์"
+        },
+
+        // ========== EDUCATION ==========
+        "โรงเรียนพระหฤทัย": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
+        "โรงเรียนพระราม": {
+            name: "ระบบวิศวกรรมอาคาร",
+            year: "2024",
+            location: "กรุงเทพฯ",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ</li>"],
+            description: "ให้บริการออกแบบและติดตั้งระบบวิศวกรรมประกอบอาคารครบวงจร"
+        },
+
+        // ========== TECHNOLOGY & INDUSTRY ==========
+        "EnerQ - พลังงานสะอาด": {
+            name: "ระบบพลังงานสะอาด",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบพลังงานทดแทน</li>"],
+            description: "งานติดตั้งระบบพลังงานสะอาดและประหยัดพลังงาน"
+        },
+        "Pfizer Pharmaceutical": {
+            name: "Pharmaceutical Clean Room System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Clean Room System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>", "<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>"],
+            description: "Pharmaceutical-grade clean room engineering system"
+        },
+        "Ansell": {
+            name: "Factory MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>HVAC System</li>"],
+            description: "Complete factory engineering system design and installation"
+        },
+        "Thai Hospital Service": {
+            name: "Medical Equipment Support",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>Medical Gas System</li>"],
+            description: "Engineering support for medical equipment and hospital services"
+        },
+        "TOT โทรคมนาคม": {
+            name: "ระบบโทรคมนาคม",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>ระบบไฟฟ้า</li>", "<li><i class='fa fa-check text-success me-2'></i>ระบบปรับอากาศ Data Center</li>"],
+            description: "งานติดตั้งระบบวิศวกรรมสำหรับอาคารโทรคมนาคม"
+        },
+        "Telecom Asia": {
+            name: "Telecom Building System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>Data Center HVAC</li>"],
+            description: "Engineering system for telecommunications building"
+        },
+
+        // ========== ENERGY/GAS STATIONS ==========
+        "Esso": {
+            name: "Gas Station MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>Safety System</li>"],
+            description: "Gas station electrical and safety system installation"
+        },
+        "Shell": {
+            name: "Gas Station MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>Safety System</li>"],
+            description: "Gas station electrical and safety system installation"
+        },
+        "Caltex": {
+            name: "Gas Station MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>Safety System</li>"],
+            description: "Gas station electrical and safety system installation"
+        },
+        "Q8 Gas Station": {
+            name: "Gas Station MEP System",
+            year: "2024",
+            location: "Thailand",
+            value: "Confidential",
+            scope: ["<li><i class='fa fa-check text-success me-2'></i>Electrical System</li>", "<li><i class='fa fa-check text-success me-2'></i>Safety System</li>"],
+            description: "Gas station electrical and safety system installation"
         }
     };
 
@@ -83,20 +416,17 @@ document.addEventListener('DOMContentLoaded', function () {
     // Project Gallery Data (Images)
     const projectGalleries = {
         // --- Hospitals ---
-        "โรงพยาบาลกรุงเทพ": [
-            "img/projects/hospital/bangkok/01.jpg", "img/projects/hospital/bangkok/02.jpg"
+        "โรงพยาบาลหัวใจกรุงเทพ": [
+            "img/projects/hospital/bangkokheart/01.jpg"
         ],
         "โรงพยาบาลกรุงเทพเชียงใหม่": [
-            "img/projects/hospital/bangkokcm/01.jpg", "img/projects/hospital/bangkokcm/02.jpg"
+            "img/projects/hospital/bangkokchiangmai/01.jpg"
         ],
         "โรงพยาบาลกรุงเทพราชสีมา": [
-            "img/projects/hospital/bangkokrcsm/01.jpg", "img/projects/hospital/bangkokrcsm/02.jpg"
+            "img/projects/hospital/bangkokratchasrima/01.jpg"
         ],
         "โรงพยาบาลกรุงเทพตราด": [
-            "img/projects/hospital/bangkoktrad/bangkoktrad_0001.jpg", "img/projects/hospital/bangkoktrad/bangkoktrad_0002.jpg", "img/projects/hospital/bangkoktrad/bangkoktrad_0003.jpg",
-            "img/projects/hospital/bangkoktrad/bangkoktrad_0004.jpg", "img/projects/hospital/bangkoktrad/bangkoktrad_0005.jpg", "img/projects/hospital/bangkoktrad/bangkoktrad_0006.jpg",
-            "img/projects/hospital/bangkoktrad/bangkoktrad_0007.jpg", "img/projects/hospital/bangkoktrad/bangkoktrad_0008.jpg", "img/projects/hospital/bangkoktrad/bangkoktrad_0009.jpg",
-            "img/projects/hospital/bangkoktrad/bangkoktrad_0010.jpg"
+            "img/projects/hospital/bangkoktrat/01.webp"
         ],
         "โรงพยาบาลกรุงเทพระยอง": [
             "img/projects/hospital/bangkokry/01.jpg", "img/projects/hospital/bangkokry/02.jpg"
