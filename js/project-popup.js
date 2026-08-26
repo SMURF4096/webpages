@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', function () {
     const clientLogos = document.querySelectorAll('.client-logo');
-    const modal = new bootstrap.Modal(document.getElementById('projectModal'));
+    const modalEl = document.getElementById('projectModal');
+    const modal = modalEl ? new bootstrap.Modal(modalEl) : null;
 
     // Project Details Data
     // Can be an Object (Single Project) or Array of Objects (Multiple Projects)
@@ -792,7 +793,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 carouselInner.appendChild(item);
             });
 
-            modal.show();
+            if (modal) modal.show();
         });
     });
 });

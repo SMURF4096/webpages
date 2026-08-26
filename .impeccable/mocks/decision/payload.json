@@ -1,0 +1,87 @@
+{
+  "title": "SS Integration — เลือกโลกของดีไซน์ใหม่ / Choose the new design world",
+  "question": "The roll assigned \"Blueprint & Steel\". Keep it, take an alternate, or re-roll. ทุกทิศทางยึดสีน้ำเงิน SSI #076abb เป็นหลัก / Every direction keeps SSI blue #076abb as the anchor.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Blueprint & Steel",
+      "kicker": "THE ROLL",
+      "lineage": "engineering blueprint sheets & structural steel fabrication drawings",
+      "thesis": "The website as a living construction document: every section reads like a precision engineering drawing that happens to be alive.",
+      "palette": ["#076abb", "#0a2540", "#f7f9fb", "#c9d6e2", "#e8452c"],
+      "materials": ["blueprint grid lines", "dimension callouts", "hairline rules", "steel gray panels"],
+      "viewport": "Full-viewport hero photo with blueprint grid overlay, dimension-style callouts marking real building systems, headline set like a drawing title block, one red-stamped action.",
+      "risk": "Grid lines can read cold if photography is weak; needs strong real project imagery.",
+      "raised": [
+        {
+          "from": "crouwel-grid-specimen",
+          "raise": "The layout grid itself stays visible as a faint construction armature — sections snap to it, and the grid is part of the identity."
+        },
+        {
+          "from": "signals-instruments-nixie-laboratory-counter",
+          "raise": "Company metrics (years, projects, capital) render as instrument-grade counters with tabular numerals and mechanical cross-fade — measurement as identity, not decoration."
+        }
+      ],
+      "wireframe": {
+        "cols": 12,
+        "rows": 12,
+        "regions": [
+          { "label": "nav", "x": 0, "y": 0, "w": 12, "h": 1 },
+          { "label": "hero photo + grid overlay", "x": 0, "y": 1, "w": 9, "h": 6, "accent": true },
+          { "label": "title block / headline", "x": 9, "y": 1, "w": 3, "h": 6 },
+          { "label": "metric instruments", "x": 0, "y": 7, "w": 12, "h": 2 },
+          { "label": "services as drawing sheets", "x": 0, "y": 9, "w": 12, "h": 3 }
+        ]
+      }
+    },
+    {
+      "id": "challenger-metro",
+      "label": "Metro Typographic Tiles",
+      "kicker": "CHALLENGER",
+      "lineage": "Microsoft Metro / Swiss International Style",
+      "thesis": "Content IS the interface: giant light-weight Thai headlines cropped boldly, strict square-tile grid, zero button chrome.",
+      "palette": ["#076abb", "#ffffff", "#111827", "#f3f4f6"],
+      "materials": ["flat color planes", "square tiles", "oversized type"],
+      "viewport": "A full-bleed typographic hero — the headline at poster scale bleeding off the right edge, one accent tile, nav as thin text links.",
+      "case": "Holds audience identification (confident, modern, Thai type looks superb huge) but flattens the engineering-evidence story into pure graphics.",
+      "verdict": "competitive",
+      "risk": "Type-led pages can feel abstract for a trust-driven contractor audience; less room for photos and credentials.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 12,
+        "regions": [
+          { "label": "nav", "x": 0, "y": 0, "w": 12, "h": 1 },
+          { "label": "giant headline", "x": 0, "y": 1, "w": 8, "h": 5, "accent": true },
+          { "label": "accent tile", "x": 8, "y": 1, "w": 4, "h": 5 },
+          { "label": "tile mosaic", "x": 0, "y": 6, "w": 12, "h": 6 }
+        ]
+      }
+    },
+    {
+      "id": "challenger-racing",
+      "label": "Trackside Signage",
+      "kicker": "CHALLENGER",
+      "lineage": "motorsport liveries & trackside wayfinding",
+      "thesis": "Energy of a live construction site: angled decal-style lockups, oversized numerals, sections that strobe past like signage at speed.",
+      "palette": ["#076abb", "#0e1726", "#f5f7fa", "#ffb400"],
+      "materials": ["angled color planes", "oversized numerals", "streak motion"],
+      "viewport": "Angled blue plane sweeping the hero, headline in extended caps, project count as a hull-sized numeral, CTA stamped like a race decal.",
+      "case": "Brings genuine energy and boldness the incumbent lacks, but motorsport bravado sits oddly against a maintenance-and-trust service business.",
+      "verdict": "declined",
+      "kept": "The direction keeps its horizontal momentum: full-bleed angled color planes and oversized numerals for metrics."
+    },
+    {
+      "id": "canon",
+      "label": "The category standard",
+      "thesis": "What every Thai engineering contractor site ships, executed impeccably: clean grid, hero photo, service cards, blue accents.",
+      "palette": ["#ffffff", "#111827", "#076abb"],
+      "materials": ["clean grid", "product photography"],
+      "viewport": "The arrangement a visitor expects, at full craft.",
+      "risk": "Indistinguishable from the competition by design."
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "code", "toggle": true },
+  "canon": true,
+  "steer": true
+}

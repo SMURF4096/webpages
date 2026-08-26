@@ -44,20 +44,19 @@
 
 
 body,
+button,
+input,
+textarea {
+    font-family: "Noto Sans Thai", "Segoe UI", sans-serif;
+    font-weight: 400;
+}
+
 h1,
 h2,
 h3,
 h4,
 h5,
 h6,
-p,
-a,
-span,
-div,
-button,
-input,
-textarea,
-
 .fw-bold {
     font-weight: 700 !important;
 }
@@ -179,7 +178,7 @@ h5::before,
     color: var(--primary);
 }
 
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
     .navbar-light .navbar-nav .nav-link {
         margin-right: 0;
         padding: 10px 0;
@@ -205,7 +204,7 @@ h5::before,
     transition: .5s;
 }
 
-@media (min-width: 992px) {
+@media (min-width: 1200px) {
     .navbar .nav-item .dropdown-menu {
         display: block;
         border: none;
@@ -615,6 +614,156 @@ h5::before,
 
 
 /*** Contact ***/
+.contact-info-card {
+    border: 1px solid rgba(7, 106, 187, 0.12);
+}
+
+.contact-info-icon {
+    width: 60px;
+    height: 60px;
+    flex: 0 0 60px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--primary);
+}
+
+.contact-info-icon i {
+    color: var(--light);
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.form-honeypot {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+}
+
+.form-status {
+    min-height: 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.form-status:empty {
+    min-height: 0;
+}
+
+.form-status.is-sending {
+    color: oklch(0.43 0.13 247);
+}
+
+.form-status.is-success {
+    color: oklch(0.43 0.12 150);
+}
+
+.form-status.is-error,
+.form-status-link {
+    color: oklch(0.48 0.18 28);
+}
+
+.lead-form .form-control:focus,
+.lead-form .form-select:focus {
+    border-color: oklch(0.64 0.14 247);
+    box-shadow: 0 0 0 3px oklch(0.9 0.05 247 / 0.65);
+}
+
+.lead-form.was-validated :invalid {
+    border-color: oklch(0.58 0.17 28);
+}
+
+/*** Verified Company Information ***/
+.company-trust {
+    background: oklch(0.965 0.018 247);
+    border-block: 1px solid oklch(0.88 0.035 247);
+}
+
+.company-trust-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+    gap: clamp(32px, 6vw, 88px);
+    align-items: start;
+}
+
+.company-trust-intro h2 {
+    max-width: 18ch;
+    margin-bottom: 20px;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    line-height: 1.12;
+}
+
+.company-trust-intro > p {
+    max-width: 68ch;
+}
+
+.company-trust-kicker {
+    margin-bottom: 12px;
+    color: var(--primary-dark);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.company-trust-scope {
+    margin-top: 20px;
+}
+
+.company-trust-data {
+    margin: 0;
+    border-top: 1px solid oklch(0.78 0.055 247);
+}
+
+.company-trust-data > div {
+    display: grid;
+    grid-template-columns: minmax(120px, 0.8fr) minmax(150px, 1.2fr);
+    gap: 24px;
+    padding: 18px 0;
+    border-bottom: 1px solid oklch(0.84 0.04 247);
+}
+
+.company-trust-data dt {
+    color: oklch(0.45 0.03 247);
+    font-weight: 500;
+}
+
+.company-trust-data dd {
+    margin: 0;
+    color: oklch(0.31 0.05 247);
+    font-weight: 700;
+    text-align: right;
+}
+
+.company-trust-note {
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid oklch(0.86 0.035 247);
+    color: oklch(0.43 0.025 247);
+    font-size: 0.92rem;
+}
+
+@media (max-width: 991.98px) {
+    .company-trust-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .company-trust-data > div {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .company-trust-data dd {
+        text-align: left;
+    }
+}
+
 @media (min-width: 992px) {
     .container.contact {
         max-width: 100% !important;
@@ -2408,14 +2557,7 @@ color: var(--primary);
 /* =========================================
    Redesign: Hero Banner & Typography
    ========================================= */
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap');
-
-:root {
-    --font-primary: 'Outfit', sans-serif;
-}
-
 .display-2 {
-    font-family: var(--font-primary);
     font-weight: 800;
     letter-spacing: -1px;
     line-height: 1.1;
@@ -2670,14 +2812,7 @@ color: var(--primary);
 /* =========================================
    Redesign: Hero Banner & Typography
    ========================================= */
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap');
-
-:root {
-    --font-primary: 'Outfit', sans-serif;
-}
-
 .display-2 {
-    font-family: var(--font-primary);
     font-weight: 800;
     letter-spacing: -1px;
     line-height: 1.1;
@@ -3038,7 +3173,7 @@ color: var(--primary);
     font-weight: 600;
 }
 
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
     .lang-switcher {
         margin: 10px 0;
         justify-content: center;
@@ -3069,3 +3204,346 @@ color: var(--primary);
 .about .position-relative {
     z-index: 0;
 }
+
+/* =========================================
+   Layout stability and static client logos
+   ========================================= */
+html {
+    min-width: 320px;
+    overflow-x: clip;
+    scroll-padding-top: 84px;
+}
+
+body {
+    min-width: 320px;
+    overflow-x: clip;
+    color: oklch(0.31 0.02 247);
+    background: oklch(0.985 0.006 247);
+}
+
+.navbar-light.sticky-top {
+    top: 0 !important;
+    z-index: 200;
+}
+
+.navbar-light .navbar-brand {
+    min-width: 0;
+}
+
+.navbar-light .navbar-brand img {
+    display: block;
+    width: clamp(190px, 22vw, 285px);
+    max-width: 100%;
+    height: auto !important;
+    max-height: 60px;
+}
+
+.client-logo,
+.client-logo.fade-in {
+    width: 100%;
+    height: 104px;
+    margin: 0;
+    padding: 16px;
+    object-fit: contain;
+    opacity: 1;
+    transform: none;
+    animation: none;
+    cursor: default;
+    user-select: none;
+    border: 1px solid oklch(0.9 0.018 247);
+    border-radius: 4px;
+    background: oklch(0.995 0.003 247);
+    box-shadow: none;
+    transition: border-color 180ms ease-out, background-color 180ms ease-out;
+}
+
+.client-logo:hover {
+    transform: none;
+    border-color: oklch(0.78 0.075 247);
+    background: oklch(0.975 0.015 247);
+    box-shadow: none;
+}
+
+@media (max-width: 1199.98px) {
+    .navbar {
+        align-items: center;
+    }
+
+    .navbar-light .navbar-brand {
+        flex: 1 1 auto;
+        width: auto;
+        height: 72px;
+        padding-inline: clamp(16px, 4vw, 28px) !important;
+    }
+
+    .navbar-light .navbar-brand img {
+        width: min(62vw, 245px);
+        max-height: 54px;
+    }
+
+    .navbar-toggler {
+        flex: 0 0 auto;
+        margin-right: 16px !important;
+    }
+
+    .navbar-collapse {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .client-grid .row.g-3 {
+        --bs-gutter-x: 0.75rem;
+        --bs-gutter-y: 0.75rem;
+    }
+
+    .client-logo,
+    .client-logo.fade-in {
+        width: 100% !important;
+        height: clamp(76px, 23vw, 92px) !important;
+        max-height: none !important;
+        padding: 12px;
+        margin: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .client-logo,
+    .navbar-light.sticky-top {
+        transition: none;
+    }
+}
+
+
+/* =========================================
+   Modern hero (static, replaces carousel)
+   ========================================= */
+.hero-modern {
+    min-height: 640px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: hero-zoom 18s ease-in-out infinite alternate;
+}
+
+@keyframes hero-zoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.08); }
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, rgba(5, 30, 55, 0.82) 15%, rgba(7, 106, 187, 0.45) 60%, rgba(0, 0, 0, 0.25));
+}
+
+.hero-content {
+    padding-top: 96px;
+    padding-bottom: 140px;
+}
+
+.hero-kicker {
+    color: var(--accent-electric, #00d4ff);
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    animation: fade-up 0.8s ease both;
+}
+
+.hero-title {
+    animation: fade-up 0.8s ease 0.15s both;
+}
+
+.hero-sub {
+    animation: fade-up 0.8s ease 0.3s both;
+}
+
+.hero-content .btn {
+    opacity: 0;
+    animation: fade-up 0.8s ease 0.45s forwards;
+}
+.hero-content .btn + .btn { animation-delay: 0.55s; }
+
+@keyframes fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Trust strip pinned to the bottom edge of the hero */
+.hero-trust {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.hero-trust-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 3rem;
+    list-style: none;
+    padding: 1rem 0;
+    font-weight: 600;
+    color: #21313f;
+}
+
+@media (max-width: 768px) {
+    .hero-modern { min-height: 540px; }
+    .hero-content { padding-top: 72px; padding-bottom: 150px; }
+    .hero-trust-list { gap: 0.5rem 1.5rem; font-size: 0.85rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-bg, .hero-kicker, .hero-title, .hero-sub, .hero-content .btn {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* =========================================
+   Portfolio filter chips (vanilla)
+   ========================================= */
+#portfolio-flters li {
+    cursor: pointer;
+    border-radius: 999px;
+    padding: 0.45rem 1.25rem;
+    transition: all 0.3s ease;
+}
+
+#portfolio-flters li.active {
+    background: var(--primary);
+    color: #fff;
+}
+
+
+/* =========================================
+   Sticky mobile CTA bar
+   ========================================= */
+.mobile-cta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1050;
+    display: none;
+    grid-template-columns: 1fr 1fr 1.2fr;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.18);
+}
+
+.mobile-cta a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.9rem 0.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+.mobile-cta a:nth-child(1) { background: #06b6d4; }
+.mobile-cta a:nth-child(2) { background: #0e7490; }
+.mobile-cta a.cta-quote { background: var(--primary); }
+
+@media (max-width: 991.98px) {
+    .mobile-cta { display: grid; }
+    body { padding-bottom: 56px; }
+    .back-to-top { bottom: 72px; }
+}
+
+
+/* =========================================
+   Service tabs (homepage)
+   ========================================= */
+.svc-tab {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    text-align: start;
+    padding: 0.9rem 1.25rem;
+    border: 1px solid var(--border, #e8eef3);
+    border-radius: 0.75rem;
+    background: #fff;
+    font-weight: 600;
+    color: #33414e;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+@media (min-width: 992px) {
+    .svc-tabs { min-width: 260px; }
+    .svc-tab { white-space: normal; }
+}
+
+.svc-tab:hover { border-color: var(--primary-light); color: var(--primary); }
+
+.svc-tab.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(7, 106, 187, 0.28);
+}
+
+.svc-panel[hidden] { display: none; }
+
+.svc-panel.active { animation: fade-up 0.45s ease both; }
+
+
+/* =========================================
+   Stat band (dark accent strip)
+   ========================================= */
+.stat-band {
+    background: linear-gradient(120deg, #04263f 0%, var(--primary-dark) 55%, var(--primary) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-band::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 85% 20%, rgba(0, 212, 255, 0.18), transparent 45%);
+    pointer-events: none;
+}
+
+.stat-band-icon {
+    color: var(--accent-electric, #00d4ff);
+}
+
+
+/* Chip-style filter buttons (override underline style from base template) */
+#portfolio-flters li {
+    border-bottom: none;
+    background: #fff;
+    border: 1px solid var(--border, #e3eaf0);
+    margin-bottom: 0.5rem;
+}
+
+#portfolio-flters li:hover {
+    color: var(--primary);
+    border-color: var(--primary);
+    background: #fff;
+}
+
+#portfolio-flters li.active {
+    color: #fff !important;
+    border-color: var(--primary);
+}
+
+.portfolio-item { transition: opacity 0.35s ease; }

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /3d-company-profile/
+
+Sitemap: https://ssintegration.co.th/sitemap.xml

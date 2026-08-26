@@ -1,0 +1,433 @@
+/* ============================================================
+   SS Integration — "Blueprint & Steel" design system
+   Contract: see DESIGN.md · Direction roll key 59a0db80
+   ============================================================
+   THESIS: the website is a living construction document — the
+   layout grid is a visible armature, measurements are content,
+   and every section reads like a precision drawing sheet.
+   OWN-WORLD: SSI blue #076abb + ink #0a2540 on drafting-paper
+   #f7f9fb, hairline #c9d6e2 rules, one stamp-red action per
+   viewport, Anuphan variable (Thai+Latin) as the only face.
+   STORY: visitor reads credentials, capability, and proof the
+   way an engineer reads a drawing: title block, coordinates,
+   detail. Acts by requesting a quote (the stamped CTA).
+   FIRST VIEWPORT: full-bleed graded hero photo with faint
+   96px blueprint grid; headline set like a title block between
+   hairlines; dimension callouts on real facts; one stamped
+   quote CTA; trust metrics as instrument counters below.
+   FORM: assigned direction of seed 59a0db80 (persuade),
+   raised by crouwel-grid-specimen + nixie-counter.
+   FINISH: unreviewed and undocumented is unfinished; this
+   build ends with the finish review, the verdict, DESIGN.md,
+   and every shipping raster carrying its provenance.
+   ============================================================ */
+
+/* ---------- Tokens ---------- */
+:root {
+    --ssi-blue: #076abb;
+    --ssi-blue-lift: #3d9bd9;
+    --ink: #0a2540;
+    --paper: #f7f9fb;
+    --panel: #ffffff;
+    --line: #c9d6e2;
+    --line-ghost: rgba(201, 214, 226, 0.35);
+    --stamp-red: #c8102e;
+    --steel: #5b6b7a;
+    --font-ui: 'Anuphan', 'Noto Sans Thai', system-ui, sans-serif;
+    --rule: 1px solid var(--line);
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body {
+    font-family: var(--font-ui) !important;
+    background: var(--paper);
+    color: var(--ink);
+}
+
+::selection { background: var(--ssi-blue); color: #fff; }
+
+:focus-visible {
+    outline: 2px solid var(--ssi-blue);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+h1, h2, h3, h4, h5, h6,
+.display-1, .display-2, .display-3, .display-4, .display-5 {
+    color: var(--ink);
+    letter-spacing: -0.02em;
+    font-weight: 700 !important;
+}
+
+.text-primary { color: var(--ssi-blue) !important; }
+.bg-primary { background-color: var(--ssi-blue) !important; }
+.btn-primary {
+    background-color: var(--ssi-blue) !important;
+    border-color: var(--ssi-blue) !important;
+}
+.btn-primary:hover { background-color: #055a9e !important; border-color: #055a9e !important; }
+a { color: var(--ssi-blue); }
+.text-muted { color: var(--steel) !important; }
+
+/* Tabular numerals for all data */
+.hero-trust-list li,
+.stat-band h5,
+.company-trust-data dd,
+.title-block dd,
+.metric-numeral,
+.breadcrumb,
+.copyright {
+    font-feature-settings: "tnum" 1;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Blueprint grid armature ---------- */
+.bp-grid {
+    position: relative;
+}
+/* ---------- Blueprint ruler: measurement edge marks ---------- */
+/* Real measurement surface: tick ruler along the hero's top and left edges,
+   like the graduated edges of a drawing board. Authored SVG asset. */
+.bp-grid::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc5NicgaGVpZ2h0PSc5Nic+CiAgPHJlY3Qgd2lkdGg9Jzk2JyBoZWlnaHQ9JzEwJyBmaWxsPSdub25lJy8+CiAgPGxpbmUgeDE9JzAnIHkxPScwJyB4Mj0nOTYnIHkyPScwJyBzdHJva2U9J3JnYmEoMjU1LDI1NSwyNTUsMC41NSknIHN0cm9rZS13aWR0aD0nMScvPgogIDxsaW5lIHgxPScwJyB5MT0nMCcgeDI9JzAnIHkyPSc5Nicgc3Ryb2tlPSdyZ2JhKDI1NSwyNTUsMjU1LDAuNTUpJyBzdHJva2Utd2lkdGg9JzEnLz4KPC9zdmc+");
+    background-repeat: repeat-x;
+    background-size: 96px 10px;
+    opacity: 0.85;
+}
+.bp-grid::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 10px;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc5NicgaGVpZ2h0PSc5Nic+CiAgPHJlY3Qgd2lkdGg9Jzk2JyBoZWlnaHQ9JzEwJyBmaWxsPSdub25lJy8+CiAgPGxpbmUgeDE9JzAnIHkxPScwJyB4Mj0nOTYnIHkyPScwJyBzdHJva2U9J3JnYmEoMjU1LDI1NSwyNTUsMC41NSknIHN0cm9rZS13aWR0aD0nMScvPgogIDxsaW5lIHgxPScwJyB5MT0nMCcgeDI9JzAnIHkyPSc5Nicgc3Ryb2tlPSdyZ2JhKDI1NSwyNTUsMjU1LDAuNTUpJyBzdHJva2Utd2lkdGg9JzEnLz4KPC9zdmc+");
+    background-repeat: repeat-y;
+    background-size: 10px 96px;
+    opacity: 0.85;
+}
+
+/* ---------- Hero: the title block ---------- */
+.hero-modern {
+    min-height: 92vh;
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+    background: var(--ink);
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(0.82) contrast(1.04);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(100deg, rgba(10, 37, 64, 0.88) 8%, rgba(7, 106, 187, 0.42) 58%, rgba(10, 37, 64, 0.28));
+}
+
+.hero-modern.bp-grid::before {
+    z-index: 1;
+    opacity: 0.6;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    padding-top: 96px;
+    padding-bottom: 200px;
+}
+
+.hero-kicker {
+    display: none; /* banned: kicker/eyebrow */
+}
+
+.hero-title {
+    color: #fff;
+    font-size: clamp(2.4rem, 6vw, 4.5rem);
+    line-height: 1.08;
+    max-width: 14ch;
+    margin-bottom: 1.25rem !important;
+}
+
+/* hairline above + below the headline, like a drawing sheet */
+.hero-title-wrap {
+    border-top: 2px solid rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 1.5rem 0 1.75rem;
+    margin-bottom: 1.5rem;
+    animation: draw-rule 0.9s var(--ease-out) both;
+}
+
+@keyframes draw-rule {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-sub {
+    color: #dce7f2;
+    font-size: 1.15rem;
+    font-weight: 500;
+    max-width: 46ch;
+    margin-bottom: 2rem !important;
+}
+
+/* Dimension callouts annotating real facts */
+.dim-callout {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    color: #bfe0ff;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+}
+.dim-callout::before {
+    content: "";
+    width: 26px;
+    height: 1px;
+    background: currentColor;
+    align-self: center;
+}
+.dim-callout strong { color: #fff; font-weight: 700; }
+
+/* The ONE red element: inspection-stamp CTA */
+.btn-stamp {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.85rem 1.9rem;
+    border: 2px solid var(--stamp-red);
+    color: var(--stamp-red);
+    background: var(--panel);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.92rem;
+    border-radius: 2px;
+    transform: rotate(-1deg);
+    transition: transform 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out), background 0.18s;
+}
+
+.btn-stamp:hover,
+.btn-stamp:focus-visible {
+    background: var(--stamp-red);
+    color: #fff;
+    transform: rotate(-1deg) translateY(-2px);
+    box-shadow: 0 8px 20px rgba(10, 37, 64, 0.35);
+}
+
+.btn-draft {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.85rem 1.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    color: #fff;
+    background: transparent;
+    font-weight: 600;
+    border-radius: 2px;
+    transition: all 0.18s var(--ease-out);
+}
+.btn-draft:hover { border-color: #fff; background: rgba(255, 255, 255, 0.12); color: #fff; }
+
+/* Title block strip at the hero foot */
+.title-block {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    background: var(--panel);
+    border-top: 2px solid var(--ink);
+}
+
+.title-block dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    margin: 0;
+}
+
+.title-block > .container > dl > div,
+.title-block dl > div {
+    padding: 0.9rem 1.25rem;
+    border-left: 1px solid var(--line);
+}
+
+.title-block dt {
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--steel);
+    margin-bottom: 0.15rem;
+}
+
+.title-block dd {
+    margin: 0;
+    font-weight: 700;
+    color: var(--ink);
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    .hero-content { padding-top: 72px; padding-bottom: 240px; }
+    .title-block dl > div { padding: 0.6rem 0.9rem; }
+    .title-block dd { font-size: 0.88rem; }
+}
+
+/* ---------- Stat band: instrument counters ---------- */
+.stat-band {
+    background: var(--ink);
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+}
+
+.stat-cell {
+    text-align: left;
+    border-left: 2px solid var(--ssi-blue);
+    padding: 0.35rem 0 0.35rem 1.25rem;
+    min-height: 86px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.stat-cell .metric-numeral {
+    font-size: clamp(2rem, 4vw, 2.9rem);
+    font-weight: 700;
+    line-height: 1;
+    color: #fff;
+    font-feature-settings: "tnum" 1;
+}
+
+.stat-cell h5 {
+    color: #9fb8cd;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    margin: 0.45rem 0 0 !important;
+}
+
+.stat-cell i { display: none; } /* icons removed: measurement is the identity */
+
+/* ---------- Section scaffolding ---------- */
+.container-xxl { background: transparent !important; }
+
+.section-title h1,
+.section-title .display-5 { position: relative; }
+
+.sheet {
+    background: var(--panel);
+    border: var(--rule);
+    border-radius: 2px;
+    position: relative;
+    transition: border-color 0.2s var(--ease-out);
+}
+
+.sheet:hover { border-color: var(--ssi-blue); }
+
+/* revised-drawing corner fold marker on hover */
+.sheet::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 14px 14px 0;
+    border-color: transparent var(--ssi-blue) transparent transparent;
+    opacity: 0;
+    transition: opacity 0.2s var(--ease-out);
+}
+
+.sheet:hover::after { opacity: 1; }
+
+/* service index rows styled like drawing sheet numbers */
+.svc-tab {
+    border-radius: 2px;
+    border: var(--rule);
+    background: var(--panel);
+    font-family: var(--font-ui);
+}
+
+.svc-tab .sheet-no {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--steel);
+    font-feature-settings: "tnum" 1;
+    min-width: 2.6em;
+}
+
+.svc-tab.active {
+    background: var(--ssi-blue);
+    border-color: var(--ssi-blue);
+    box-shadow: none;
+}
+
+.svc-tab.active .sheet-no,
+.svc-tab.active span { color: #fff; }
+
+/* ---------- Trust section ---------- */
+.company-trust {
+    border-top: 2px solid var(--ink);
+    background: var(--panel);
+}
+
+.company-trust-data div {
+    border-left: 2px solid var(--ssi-blue);
+    padding-left: 1rem;
+}
+
+/* ---------- Footer: steel chassis ---------- */
+.footer {
+    background: var(--ink) !important;
+    border-top: 4px solid var(--ssi-blue);
+}
+
+.footer h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #9fb8cd !important;
+}
+
+/* ---------- Motion contract: one authored moment ---------- */
+@media (prefers-reduced-motion: reduce) {
+    .hero-title-wrap,
+    .hero-title,
+    .hero-sub,
+    .hero-content .btn,
+    .hero-modern .dim-row {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+    .hero-bg { animation: none !important; }
+}
+
+.hero-bg { animation: none; } /* static plate: the grid + rules carry the moment */
+
+.stagger-1 { animation: draw-rule 0.7s var(--ease-out) 0.05s both; }
+.stagger-2 { animation: draw-rule 0.7s var(--ease-out) 0.18s both; }
+.stagger-3 { animation: draw-rule 0.7s var(--ease-out) 0.31s both; }
+.stagger-4 { animation: draw-rule 0.7s var(--ease-out) 0.44s both; }

@@ -9,16 +9,14 @@ function createCookieBanner() {
     const banner = document.createElement('div');
     banner.id = 'cookie-consent-banner';
     banner.style.cssText = `
-        position: fixed;
-        bottom: 0;
-        left: 0;
+        position: relative;
         width: 100%;
         background-color: #333;
         color: #fff;
         padding: 15px;
         text-align: center;
         z-index: 9999;
-        box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+        box-shadow: 0 1px 0 rgba(255,255,255,0.12);
         display: flex;
         justify-content: center;
         align-items: center;
@@ -51,10 +49,10 @@ function createCookieBanner() {
 
     button.onclick = function () {
         localStorage.setItem('cookieConsent', 'true');
-        banner.style.display = 'none';
+        banner.remove();
     };
 
     banner.appendChild(text);
     banner.appendChild(button);
-    document.body.appendChild(banner);
+    document.body.insertBefore(banner, document.body.firstChild);
 }
