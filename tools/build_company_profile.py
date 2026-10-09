@@ -239,7 +239,7 @@ def profile_page(language, style_map):
             ("เลขทะเบียนบริษัท", "0115541002191"),
             ("ก่อตั้ง", "พ.ศ. 2541 (1998)"),
             ("ทุนจดทะเบียน", "50,000,000 บาท"),
-            ("ข้อมูลมาตรฐานในเอกสารบริษัท", "ISO 9001:2000"),
+            ("ขอบเขตบริการ", "6 ระบบวิศวกรรมอาคาร"),
         ]
         services_heading = "ขอบเขตบริการ"
         services = [
@@ -256,8 +256,8 @@ def profile_page(language, style_map):
             "โดยประสานงานกับเจ้าของโครงการ ที่ปรึกษา และผู้รับเหมาที่เกี่ยวข้องตลอดกระบวนการ"
         )
         note = (
-            "ข้อมูลฉบับนี้จัดทำจากข้อมูลบริษัทที่มีอยู่ ณ วันที่ 20 สิงหาคม 2026 "
-            "กรุณาติดต่อบริษัทเพื่อขอเอกสารรับรองหรือใบอนุญาตฉบับปัจจุบันที่เกี่ยวข้องกับขอบเขตงาน"
+            "ข้อมูลฉบับนี้จัดทำจากข้อมูลบริษัทที่มีอยู่ ณ วันที่ 26 สิงหาคม 2026 "
+            "กรุณาติดต่อบริษัทเพื่อขอเอกสารนิติบุคคลหรือใบอนุญาตฉบับปัจจุบันที่เกี่ยวข้องกับขอบเขตงาน"
         )
         contact = (
             "40/14 อาคารบางนาทาวเวอร์ ซี หมู่ที่ 12 ถนนบางนา-ตราด ตำบลบางแก้ว "
@@ -278,7 +278,7 @@ def profile_page(language, style_map):
             ("Company registration", "0115541002191"),
             ("Established", "1998"),
             ("Registered capital", "THB 50,000,000"),
-            ("Quality reference in company materials", "ISO 9001:2000"),
+            ("Service scope", "6 integrated disciplines"),
         ]
         services_heading = "Service coverage"
         services = [
@@ -295,8 +295,8 @@ def profile_page(language, style_map):
             "communication among project owners, consultants, and other contractors throughout the project."
         )
         note = (
-            "This profile is based on existing company information as of 20 August 2026. "
-            "Please contact the company for current certificates or licenses relevant to a specific project scope."
+            "This profile is based on existing company information as of 26 August 2026. "
+            "Please contact the company for current corporate documents or licenses relevant to a specific project scope."
         )
         contact = (
             "40/14 Bangna Tower C, Moo 12, Bangna-Trad Road, Bangkaew, Bangplee, "

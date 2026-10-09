@@ -24,11 +24,6 @@
     <link href="../img/SSI.svg" rel="icon" type="image/svg+xml">
 
     <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
 
     <!-- Icon Font Stylesheet -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
@@ -41,6 +36,8 @@
 
     <!-- Template Stylesheet -->
     <link href="../css/style.css?v=20260820e" rel="stylesheet">
+    <link href="../css/anuphan.css?v=20260826a" rel="stylesheet">
+    <link href="../css/blueprint.css?v=20260826e" rel="stylesheet">
     <link href="../css/timeline_animation.css" rel="stylesheet">
 </head>
 
@@ -181,7 +178,7 @@
                                         <i class="fa fa-check fa-2x text-primary"></i>
                                     </div>
                                     <div class="ms-3">
-                                        <h2 class="text-primary mb-1" data-toggle="counter-up">500</h2>
+                                        <h2 class="text-primary mb-1"><span data-toggle="counter-up">200</span>+</h2>
                                         <p class="fw-medium mb-0">Projects Done</p>
                                     </div>
                                 </div>
@@ -226,16 +223,15 @@
                 </div>
                 <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
                     <div class="bg-light rounded text-center p-4">
-                        <i class="fa fa-award fa-3x text-primary mb-3"></i>
-                        <h5 class="mb-3">Certification</h5>
-                        <p class="mb-0">ISO 9001:2000</p>
+                        <svg class="ssi-icon mb-3" aria-hidden="true"><use href="../img/ssi-engineering-icons.svg#lifecycle"></use></svg>
+                        <h5 class="mb-3">Service scope</h5>
+                        <p class="mb-0">6 engineering disciplines</p>
                     </div>
                 </div>
             </div>
             <div class="text-center mt-4">
-                <a class="btn btn-outline-primary px-4 py-3" href="../output/pdf/ss-integration-company-profile.pdf" download>
-                    <i class="fa fa-file-pdf me-2" aria-hidden="true"></i>Download Company Profile
-                </a>
+                <a class="btn btn-primary px-4 py-3 me-2" href="profile.html">Read online profile</a>
+                <a class="btn btn-outline-primary px-4 py-3" href="../output/pdf/ss-integration-company-profile.pdf" download>Download PDF</a>
             </div>
         </div>
     </div>
@@ -351,7 +347,6 @@
             <!-- Background Images -->
             <div class="timeline-bg active" style="background-image: url('../img/portfolio-1.jpg')"></div>
             <div class="timeline-bg" style="background-image: url('../img/portfolio-2.jpg')"></div>
-            <div class="timeline-bg" style="background-image: url('../img/portfolio-3.jpg')"></div>
             <div class="timeline-bg" style="background-image: url('../img/portfolio-4.jpg')"></div>
             <div class="timeline-bg" style="background-image: url('../img/portfolio-5.jpg')"></div>
 
@@ -373,19 +368,12 @@
                 </div>
                 <!-- Item 3 -->
                 <div class="timeline-text-item">
-                    <h2 class="timeline-year">2010</h2>
-                    <h3 class="timeline-caption">ISO Certified</h3>
-                    <p class="timeline-desc">Achieved ISO 9001:2008 certification and expanded our client base to major
-                        industries.</p>
-                </div>
-                <!-- Item 4 -->
-                <div class="timeline-text-item">
                     <h2 class="timeline-year">2018</h2>
                     <h3 class="timeline-caption">Innovation</h3>
                     <p class="timeline-desc">Adopted BIM technology and Building Management Systems (BMS) for design and
                         installation.</p>
                 </div>
-                <!-- Item 5 -->
+                <!-- Item 4 -->
                 <div class="timeline-text-item">
                     <h2 class="timeline-year">Present</h2>
                     <h3 class="timeline-caption">Market Leader</h3>
@@ -425,12 +413,10 @@
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">Our Services</h4>
-                    <a class="btn btn-link" href="service.html">Electrical Systems</a>
-                    <a class="btn btn-link" href="service.html">HVAC Systems</a>
-                    <a class="btn btn-link" href="service.html">Plumbing Systems</a>
-                    <a class="btn btn-link" href="service.html">BMS Systems</a>
-                    <a class="btn btn-link" href="service.html">Maintenance Services</a>
+                    <h4 class="text-light mb-4">Company Profile</h4>
+                    <p>Company information, service coverage, and project sectors in a format designed for every device.</p>
+                    <a class="btn btn-outline-light mb-2" href="profile.html">Read online</a>
+                    <a class="btn btn-link" href="../output/pdf/ss-integration-company-profile.pdf" download>Download PDF</a>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <h4 class="text-light mb-4">Quick Links</h4>

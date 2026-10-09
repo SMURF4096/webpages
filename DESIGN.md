@@ -71,7 +71,9 @@ A visible 12-column armature at 8px baseline rhythm:
   full color on hover. Static, no carousel.
 - **Forms:** underline-only inputs on `--paper`; focus = 2px `--ssi-blue` bottom
   border + label color shift. Errors use `--stamp-red` text with recovery guidance.
-- **Icons:** Font Awesome (already licensed) at 1em, `--ssi-blue`, never multicolor.
+- **Icons:** SSI's authored 64×64 engineering schematics for service and capability content:
+  square technical geometry, 2.25px strokes, ink lines, and one SSI-blue node. Familiar
+  utility and social actions may retain standard symbols where recognition matters more than branding.
 
 ## Motion
 
@@ -106,3 +108,13 @@ nixie-laboratory-counter (instrument-grade metric counters). Declined challenger
 in the hero composition only. Code-led build; contract lives in each artifact's
 opening comment; detector (`impeccable detect`) must return zero slop findings
 before ship.
+
+## React Prototype Implementation — 2026-09-01
+
+The isolated `3d-company-profile/site/` prototype carries this same visual system into
+Next.js App Router, React, and Tailwind CSS v4. It exports static HTML for Thai `/` and
+English `/en/`, then hydrates only the navigation, walkthrough, pointer response, and
+systems explorer. The blueprint grid detector advisory is an intentional documented
+exception: the grid is restricted to the hero, walkthrough canvas, and engineering
+diagram surfaces where it communicates the coordination-drawing concept. It is not
+used behind ordinary body copy.

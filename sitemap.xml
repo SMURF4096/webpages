@@ -61,4 +61,16 @@
         <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/contact.html" />
         <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/contact.html" />
     </url>
+    <url>
+        <loc>https://ssintegration.co.th/profile.html</loc>
+        <lastmod>2026-08-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/profile.html" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/profile.html" />
+    </url>
+    <url>
+        <loc>https://ssintegration.co.th/en/profile.html</loc>
+        <lastmod>2026-08-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/profile.html" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/profile.html" />
+    </url>
 </urlset>

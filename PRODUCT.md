@@ -28,16 +28,16 @@ company (form, phone, or LINE).
 
 ## Positioning
 
-"Your Partner In Mechanical & Electrical Service Installation." A 27+ year established
-contractor with verifiable registration (0115541002191), THB 50M registered capital,
-ISO 9001:2000, and a client list spanning hospitals (Bangkok Hospital group, BNH,
+"Your Partner In Mechanical & Electrical Service Installation." Established in 1998,
+the contractor has registration number 0115541002191, THB 50M registered capital,
+six integrated engineering disciplines, and a client list spanning hospitals (Bangkok Hospital group, BNH,
 Siriraj), banks, hotels, condos, and industry (Pfizer, Ansell). The mechanism a
 competitor cannot copy: this specific verified track record and client roster.
 
 ## Operating Context
 
-Thai corporate/B2B buying culture: decision-makers expect visible credentials (company
-registration, capital, ISO), real client logos, and direct contact channels (phone,
+Thai corporate/B2B buying culture: decision-makers expect visible company facts (company
+registration and capital), real client logos, and direct contact channels (phone,
 LINE, Facebook). Site serves desktop-first evaluators and mobile-first site visitors.
 
 ## Capabilities and Constraints
@@ -66,7 +66,7 @@ company profile PDF. No verified project cost figures or completion dates — do
 
 ## Product Principles
 
-1. Credibility before decoration: registration, capital, ISO, clients, and real work
+1. Credibility before decoration: registration, capital, service scope, clients, and real work
    must be legible within seconds.
 2. Thai-first typography quality: the display face must fully support Thai glyphs at
    display weights; English is the secondary layer.

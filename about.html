@@ -24,11 +24,6 @@
     <link href="img/SSI.svg" rel="icon" type="image/svg+xml">
 
     <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
 
     <!-- Icon Font Stylesheet -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
@@ -41,6 +36,8 @@
 
     <!-- Template Stylesheet -->
     <link href="css/style.css?v=20260820e" rel="stylesheet">
+    <link href="css/anuphan.css?v=20260826a" rel="stylesheet">
+    <link href="css/blueprint.css?v=20260826e" rel="stylesheet">
     <link href="css/timeline_animation.css" rel="stylesheet">
 </head>
 
@@ -182,7 +179,7 @@
                                         <i class="fa fa-check fa-2x text-primary"></i>
                                     </div>
                                     <div class="ms-3">
-                                        <h2 class="text-primary mb-1" data-toggle="counter-up">500</h2>
+                                        <h2 class="text-primary mb-1"><span data-toggle="counter-up">200</span>+</h2>
                                         <p class="fw-medium mb-0">โครงการที่แล้วเสร็จ</p>
                                     </div>
                                 </div>
@@ -227,16 +224,15 @@
                 </div>
                 <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
                     <div class="bg-light rounded text-center p-4">
-                        <i class="fa fa-award fa-3x text-primary mb-3"></i>
-                        <h5 class="mb-3">มาตรฐาน</h5>
-                        <p class="mb-0">ISO 9001:2000</p>
+                        <svg class="ssi-icon mb-3" aria-hidden="true"><use href="img/ssi-engineering-icons.svg#lifecycle"></use></svg>
+                        <h5 class="mb-3">ขอบเขตบริการ</h5>
+                        <p class="mb-0">6 ระบบวิศวกรรมอาคาร</p>
                     </div>
                 </div>
             </div>
             <div class="text-center mt-4">
-                <a class="btn btn-outline-primary px-4 py-3" href="output/pdf/ss-integration-company-profile.pdf" download>
-                    <i class="fa fa-file-pdf me-2" aria-hidden="true"></i>ดาวน์โหลดโปรไฟล์บริษัท
-                </a>
+                <a class="btn btn-primary px-4 py-3 me-2" href="profile.html">อ่านโปรไฟล์ออนไลน์</a>
+                <a class="btn btn-outline-primary px-4 py-3" href="output/pdf/ss-integration-company-profile.pdf" download>ดาวน์โหลด PDF</a>
             </div>
         </div>
     </div>
@@ -351,7 +347,6 @@
             <!-- Background Images -->
             <div class="timeline-bg active" style="background-image: url('img/portfolio-1.jpg')"></div>
             <div class="timeline-bg" style="background-image: url('img/portfolio-2.jpg')"></div>
-            <div class="timeline-bg" style="background-image: url('img/portfolio-3.jpg')"></div>
             <div class="timeline-bg" style="background-image: url('img/portfolio-4.jpg')"></div>
             <div class="timeline-bg" style="background-image: url('img/portfolio-5.jpg')"></div>
 
@@ -373,19 +368,12 @@
                 </div>
                 <!-- Item 3 -->
                 <div class="timeline-text-item">
-                    <h2 class="timeline-year">2010</h2>
-                    <h3 class="timeline-caption">ได้รับการรับรองมาตรฐาน ISO</h3>
-                    <p class="timeline-desc">ได้รับการรับรองมาตรฐาน ISO 9001:2008 และขยายฐานลูกค้าสู่อุตสาหกรรมขนาดใหญ่
-                    </p>
-                </div>
-                <!-- Item 4 -->
-                <div class="timeline-text-item">
                     <h2 class="timeline-year">2018</h2>
                     <h3 class="timeline-caption">นวัตกรรม</h3>
                     <p class="timeline-desc">นำเทคโนโลยี BIM และระบบบริหารจัดการอาคารอัจฉริยะ (BMS)
                         มาใช้ในการออกแบบและติดตั้ง</p>
                 </div>
-                <!-- Item 5 -->
+                <!-- Item 4 -->
                 <div class="timeline-text-item">
                     <h2 class="timeline-year">ปัจจุบัน</h2>
                     <h3 class="timeline-caption">ผู้นำตลาด</h3>
@@ -425,12 +413,10 @@
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">บริการของเรา</h4>
-                    <a class="btn btn-link" href="service.html">ระบบไฟฟ้า</a>
-                    <a class="btn btn-link" href="service.html">ระบบปรับอากาศ (HVAC)</a>
-                    <a class="btn btn-link" href="service.html">ระบบสุขาภิบาล</a>
-                    <a class="btn btn-link" href="service.html">ระบบ BMS</a>
-                    <a class="btn btn-link" href="service.html">บริการบำรุงรักษา</a>
+                    <h4 class="text-light mb-4">โปรไฟล์บริษัท</h4>
+                    <p>ข้อมูลบริษัท ขอบเขตบริการ และประเภทโครงการในรูปแบบที่อ่านได้บนทุกอุปกรณ์</p>
+                    <a class="btn btn-outline-light mb-2" href="profile.html">อ่านออนไลน์</a>
+                    <a class="btn btn-link" href="output/pdf/ss-integration-company-profile.pdf" download>ดาวน์โหลด PDF</a>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <h4 class="text-light mb-4">ลิงก์ด่วน</h4>

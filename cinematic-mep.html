@@ -1,0 +1,2180 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>บริษัท เอส เอส อินทีเกรชัน จำกัด — SS Integration Co., Ltd. | ผู้นำวิศวกรรมระบบประกอบอาคาร MEP & AI CCTV</title>
+  <meta name="description" content="บริษัท เอส เอส อินทีเกรชัน จำกัด (SS Integration Co., Ltd.) ทุนจดทะเบียน 50 ล้านบาท ก่อตั้ง พ.ศ. 2541 ผู้เชี่ยวชาญงานวิศวกรรมระบบประกอบอาคารครบวงจร ไฟฟ้า ปรับอากาศ สุขาภิบาล ดับเพลิง และระบบกล้องวงจรปิด AI CCTV พร้อมแบบจำลอง BIM 3D">
+
+  <!-- Google Fonts Fallback & Local Fonts: Anuphan (Committed Brand Typeface) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM: BLUEPRINT & STEEL (SS INTEGRATION CO., LTD.)
+       Authoritative engineering document aesthetic:
+       - Precise 12-column armature, hairline borders, tabular numerals
+       - Primary SSI Blue #076abb & Ink #0a2540
+       - Single Inspection Stamp Red #c8102e for primary CTA
+       - Anuphan typography for Thai & Latin
+       ========================================================================== */
+
+    @font-face {
+      font-family: 'Anuphan';
+      src: url('fonts/anuphan-thai-var.woff2') format('woff2-variations'),
+           url('fonts/anuphan-thai-var.woff2') format('woff2');
+      font-weight: 100 900;
+      font-display: swap;
+      unicode-range: U+0E00-0E7F;
+    }
+    @font-face {
+      font-family: 'Anuphan';
+      src: url('fonts/anuphan-latin-var.woff2') format('woff2-variations'),
+           url('fonts/anuphan-latin-var.woff2') format('woff2');
+      font-weight: 100 900;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    :root {
+      /* Committed Palette */
+      --ssi-blue: #076abb;
+      --ssi-blue-dark: #054f8c;
+      --ssi-blue-navy: #0a2540;
+      --ssi-blue-light: #eaf3fb;
+      --ssi-blue-tint: #f4f8fc;
+      --ink: #0a2540;
+      --paper: #f7f9fb;
+      --panel: #ffffff;
+      --line: #c9d6e2;
+      --line-subtle: #e2e8f0;
+      --stamp-red: #c8102e;
+      --steel: #5b6b7a;
+
+      /* Text Hierarchy */
+      --text-heading: #0a2540;
+      --text-body: #334155;
+      --text-muted: #5b6b7a;
+      --text-caption: #718096;
+
+      /* Fonts */
+      --font-main: 'Anuphan', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      /* Shadows & Motion */
+      --shadow-sm: 0 1px 3px rgba(10, 37, 64, 0.05), 0 1px 2px rgba(10, 37, 64, 0.03);
+      --shadow-card: 0 10px 30px -5px rgba(10, 37, 64, 0.08), 0 1px 3px rgba(10, 37, 64, 0.04);
+      --shadow-sheet: 0 16px 40px -10px rgba(10, 37, 64, 0.12), 0 2px 6px rgba(10, 37, 64, 0.04);
+      --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100%;
+      background-color: var(--paper);
+      color: var(--text-body);
+      font-family: var(--font-main);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Tabular figures for numbers */
+    .tnum {
+      font-feature-settings: "tnum" 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Themed Browser Chrome */
+    ::selection {
+      background: var(--ssi-blue);
+      color: #ffffff;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--paper);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--line);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--steel);
+    }
+
+    /* Lenis Smooth Scroll */
+    html.lenis, html.lenis body {
+      height: auto;
+    }
+    .lenis.lenis-smooth {
+      scroll-behavior: auto !important;
+    }
+    .lenis.lenis-smooth [data-lenis-prevent] {
+      overscroll-behavior: contain;
+    }
+    .lenis.lenis-stopped {
+      overflow: hidden;
+    }
+
+    /* ==========================================================================
+       TOP COORDINATION STRIP (REGISTRATION, CONTACT, HOURS)
+       ========================================================================== */
+    .site-topbar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line-subtle);
+      padding: 7px 40px;
+      font-size: 11.5px;
+      color: var(--steel);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 102;
+    }
+    .topbar-left, .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .topbar-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .topbar-icon {
+      width: 13px;
+      height: 13px;
+      stroke: var(--ssi-blue);
+      flex-shrink: 0;
+    }
+    .topbar-link {
+      color: var(--steel);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .topbar-link:hover {
+      color: var(--ssi-blue);
+    }
+    .topbar-badge {
+      background: var(--ssi-blue-light);
+      color: var(--ssi-blue-dark);
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 3px;
+      font-size: 10.5px;
+      letter-spacing: 0.3px;
+    }
+
+    /* ==========================================================================
+       STICKY HEADER WITH TECHNICAL IDENTITY
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      padding: 12px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.98);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 2px 10px rgba(10, 37, 64, 0.04);
+      transition: background 0.3s ease;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      gap: 16px;
+    }
+    .brand-logo-img {
+      height: 38px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+    .brand-divider {
+      width: 1px;
+      height: 26px;
+      background: var(--line);
+    }
+    .brand-title-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+    .brand-name-th {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .brand-tagline {
+      font-size: 10.5px;
+      color: var(--steel);
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: 0.2px;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+    .nav-item {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      position: relative;
+      padding: 6px 0;
+      transition: color 0.2s ease;
+      background: none;
+      border: none;
+      font-family: inherit;
+    }
+    .nav-item:hover, .nav-item.active {
+      color: var(--ssi-blue);
+      font-weight: 600;
+    }
+    .nav-item.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--ssi-blue);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn-inspection-stamp {
+      background: #ffffff;
+      color: var(--stamp-red);
+      font-family: var(--font-main);
+      font-weight: 700;
+      font-size: 12.5px;
+      letter-spacing: 0.04em;
+      padding: 8px 18px;
+      border-radius: 2px;
+      border: 1.5px solid var(--stamp-red);
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-inspection-stamp:hover {
+      background: var(--stamp-red);
+      color: #ffffff;
+      transform: rotate(-1deg);
+      box-shadow: 0 4px 12px rgba(200, 16, 46, 0.25);
+    }
+
+    /* ==========================================================================
+       HERO RUNWAY: TITLE BLOCK & SPECIFICATION ARMATURE
+       ========================================================================== */
+    .hero-runway-section {
+      position: relative;
+      background: linear-gradient(180deg, #ffffff 0%, var(--paper) 100%);
+      padding: 64px 40px 84px;
+      border-bottom: 1px solid var(--line);
+      z-index: 10;
+    }
+    .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Engineering Title Block Strip */
+    .hero-title-block-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid var(--line);
+      background: #ffffff;
+      padding: 6px 14px;
+      font-size: 11px;
+      color: var(--steel);
+      margin-bottom: 24px;
+    }
+    .title-block-meta {
+      display: flex;
+      gap: 18px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+    }
+    .title-block-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--ssi-blue-dark);
+      font-weight: 600;
+    }
+    .status-indicator {
+      width: 7px;
+      height: 7px;
+      background: var(--ssi-blue);
+      border-radius: 50%;
+    }
+
+    .hero-main-title {
+      font-size: clamp(30px, 3.6vw, 50px);
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.25;
+      margin-bottom: 16px;
+      max-width: 920px;
+      letter-spacing: -0.015em;
+    }
+    .hero-main-subtitle {
+      font-size: 16.5px;
+      line-height: 1.8;
+      color: var(--text-body);
+      max-width: 820px;
+      margin-bottom: 32px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 52px;
+      flex-wrap: wrap;
+    }
+    .btn-blueprint-primary {
+      background: var(--ssi-blue);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 26px;
+      border-radius: 2px;
+      border: 1px solid var(--ssi-blue-dark);
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(7, 106, 187, 0.22);
+      transition: all 0.2s ease;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-blueprint-primary:hover {
+      background: var(--ssi-blue-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(7, 106, 187, 0.32);
+    }
+    .btn-blueprint-secondary {
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 24px;
+      border-radius: 2px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-blueprint-secondary:hover {
+      border-color: var(--ssi-blue);
+      color: var(--ssi-blue);
+      background: var(--paper);
+    }
+
+    /* Instrument-Grade Metric Blocks (Tabular Numerals) */
+    .hero-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+    .stat-box {
+      background: #ffffff;
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+    }
+    .stat-number {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--ssi-blue);
+      line-height: 1.15;
+      margin-bottom: 4px;
+      letter-spacing: -0.02em;
+    }
+    .stat-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .stat-desc {
+      font-size: 11.5px;
+      color: var(--steel);
+      margin-top: 3px;
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       CANVAS VIEWPORT & CINEMATIC 3D BACKGROUND
+       ========================================================================== */
+    #canvas-viewport {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+      background: #f1f5f9;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    #canvas-viewport.active-view {
+      opacity: 1;
+    }
+
+    #hero-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Blueprint Technical Grid Ambient Overlay (Ensures Left Text Contrast) */
+    .cinematic-ambient {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        90deg,
+        rgba(247, 249, 251, 0.96) 0%,
+        rgba(247, 249, 251, 0.88) 38%,
+        rgba(247, 249, 251, 0.25) 60%,
+        rgba(247, 249, 251, 0.05) 100%
+      );
+    }
+
+    /* Floating Stepper Dock */
+    .floating-stepper-dock {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 90;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 4px;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      box-shadow: var(--shadow-sheet);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .floating-stepper-dock.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .dock-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 2px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--steel);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      border: none;
+      background: transparent;
+      font-family: inherit;
+    }
+    .dock-pill:hover {
+      color: var(--ssi-blue);
+      background: var(--ssi-blue-tint);
+    }
+    .dock-pill.active {
+      background: var(--ssi-blue);
+      color: #ffffff;
+    }
+    .dock-pill .pill-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    /* ==========================================================================
+       SECTION 2: 3D SCROLL TRACK (3 PHASES, 150vh EACH)
+       ========================================================================== */
+    #scroll-track {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+    }
+    .service-phase-section {
+      position: relative;
+      height: 150vh;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      padding: 0 4% 80px 7%;
+      pointer-events: none;
+    }
+
+    /* Precision Engineering Specification Sheet Card */
+    .spec-sheet-card {
+      max-width: 500px;
+      width: 100%;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      padding: 24px 28px;
+      box-shadow: var(--shadow-sheet);
+      pointer-events: auto;
+      transform: translateY(24px);
+      opacity: 0;
+      transition: transform 0.7s var(--ease-smooth), opacity 0.7s var(--ease-smooth);
+      position: relative;
+    }
+    .service-phase-section.is-active .spec-sheet-card {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Drawing Header Tag */
+    .spec-sheet-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line-subtle);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .dwg-ref-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ssi-blue);
+      letter-spacing: 0.5px;
+    }
+    .phase-badge {
+      background: var(--ssi-blue-tint);
+      color: var(--ssi-blue-dark);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      text-transform: uppercase;
+    }
+
+    .spec-title {
+      font-size: clamp(20px, 2vw, 26px);
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+    .spec-subtitle-en {
+      font-size: 12px;
+      color: var(--ssi-blue);
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 12px;
+    }
+    .spec-description {
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--text-body);
+      margin-bottom: 16px;
+    }
+
+    /* Technical Specification Items */
+    .spec-items-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border-top: 1px solid var(--line-subtle);
+      padding-top: 14px;
+    }
+    .spec-item-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 7px 10px;
+      background: var(--paper);
+      border: 1px solid var(--line-subtle);
+      border-radius: 2px;
+    }
+    .spec-icon-box {
+      width: 28px;
+      height: 28px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--ssi-blue);
+    }
+    .spec-icon-svg {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+    }
+    .spec-text-group {
+      display: flex;
+      flex-direction: column;
+    }
+    .spec-item-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .spec-item-desc {
+      font-size: 11.5px;
+      color: var(--steel);
+      margin-top: 2px;
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       SECTION 3: TIMELINE (1998 - ปัจจุบัน)
+       ========================================================================== */
+    .timeline-section {
+      position: relative;
+      background: #ffffff;
+      padding: 88px 40px;
+      z-index: 20;
+      border-top: 1px solid var(--line);
+    }
+    .section-header-center {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 52px;
+    }
+    .section-category-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ssi-blue);
+      background: var(--ssi-blue-light);
+      padding: 4px 12px;
+      border-radius: 2px;
+      margin-bottom: 12px;
+      letter-spacing: 0.5px;
+    }
+    .section-header-center h2 {
+      font-size: clamp(26px, 2.8vw, 36px);
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .section-header-center p {
+      font-size: 14.5px;
+      color: var(--steel);
+      line-height: 1.7;
+    }
+
+    .timeline-track-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      position: relative;
+      padding: 10px 0;
+    }
+    .timeline-center-line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 2px;
+      background: var(--line);
+    }
+    .timeline-node {
+      display: flex;
+      align-items: center;
+      margin-bottom: 42px;
+      position: relative;
+    }
+    .timeline-node:last-child {
+      margin-bottom: 0;
+    }
+    .timeline-node:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+    .timeline-card-content {
+      width: 44%;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.25s ease;
+    }
+    .timeline-node:hover .timeline-card-content {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+      border-color: var(--ssi-blue);
+    }
+    .timeline-dot {
+      width: 14px;
+      height: 14px;
+      background: #ffffff;
+      border: 3px solid var(--ssi-blue);
+      border-radius: 50%;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+    }
+    .timeline-year-tag {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ssi-blue);
+      font-family: var(--font-mono);
+      margin-bottom: 4px;
+    }
+    .timeline-milestone-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .timeline-milestone-desc {
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--text-body);
+    }
+
+    /* ==========================================================================
+       SECTION 4: CLIENT LOGOS SHOWCASE
+       ========================================================================== */
+    .clients-section {
+      position: relative;
+      background: var(--paper);
+      padding: 88px 40px;
+      z-index: 20;
+      border-top: 1px solid var(--line);
+    }
+    .client-filter-bar {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+    .filter-tab {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 7px 18px;
+      border-radius: 2px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--steel);
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: inherit;
+    }
+    .filter-tab:hover {
+      border-color: var(--ssi-blue);
+      color: var(--ssi-blue);
+    }
+    .filter-tab.active {
+      background: var(--ssi-blue);
+      border-color: var(--ssi-blue);
+      color: #ffffff;
+    }
+
+    .client-logo-grid {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 16px;
+    }
+    .client-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      padding: 22px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 125px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.25s ease;
+    }
+    .client-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+      border-color: var(--ssi-blue);
+    }
+    .client-logo-img {
+      max-height: 48px;
+      max-width: 130px;
+      width: auto;
+      object-fit: contain;
+      margin-bottom: 10px;
+      filter: grayscale(100%);
+      opacity: 0.85;
+      transition: all 0.25s;
+    }
+    .client-card:hover .client-logo-img {
+      filter: grayscale(0%);
+      opacity: 1;
+    }
+    .client-name-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .client-sector-tag {
+      font-size: 10.5px;
+      color: var(--steel);
+      margin-top: 2px;
+    }
+
+    /* ==========================================================================
+       SECTION 5: CONTACT & CONSULTATION
+       ========================================================================== */
+    .contact-section {
+      position: relative;
+      background: #ffffff;
+      padding: 88px 40px 60px;
+      z-index: 20;
+      border-top: 1px solid var(--line);
+    }
+    .contact-grid {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 36px;
+    }
+
+    .contact-info-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .contact-detail-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      padding: 28px;
+    }
+    .contact-detail-card h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .contact-sub-title {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--steel);
+      margin-bottom: 20px;
+    }
+    .contact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .contact-row:last-child {
+      margin-bottom: 0;
+    }
+    .contact-icon-box {
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--line);
+      background: #ffffff;
+      color: var(--ssi-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border-radius: 2px;
+    }
+    .contact-icon-box svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+    }
+    .contact-text-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+    .contact-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .contact-value {
+      font-size: 13.5px;
+      color: var(--text-body);
+      margin-top: 2px;
+      line-height: 1.6;
+    }
+    .contact-value a {
+      color: var(--ssi-blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-value a:hover {
+      text-decoration: underline;
+    }
+
+    /* Google Map Box */
+    .map-frame-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      overflow: hidden;
+      padding: 10px;
+    }
+    .map-frame-box iframe {
+      width: 100%;
+      height: 260px;
+      border: 0;
+      display: block;
+    }
+    .map-btn-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 4px 2px;
+      font-size: 11.5px;
+    }
+    .btn-open-map {
+      color: var(--ssi-blue);
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .btn-open-map:hover {
+      text-decoration: underline;
+    }
+
+    /* Consultation Form */
+    .quote-form-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      padding: 32px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .quote-form-card h4 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+    .quote-form-card p {
+      font-size: 13px;
+      color: var(--steel);
+      margin-bottom: 12px;
+      line-height: 1.6;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .form-group label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .form-control {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      font-size: 13.5px;
+      font-family: inherit;
+      color: var(--ink);
+      background: var(--paper);
+      transition: all 0.2s;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--ssi-blue);
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(7, 106, 187, 0.12);
+    }
+    textarea.form-control {
+      min-height: 90px;
+      resize: vertical;
+    }
+    .btn-form-submit {
+      background: var(--ssi-blue);
+      color: #ffffff;
+      font-family: var(--font-main);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px;
+      border: none;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin-top: 6px;
+    }
+    .btn-form-submit:hover {
+      background: var(--ssi-blue-dark);
+    }
+
+    /* ==========================================================================
+       FOOTER
+       ========================================================================== */
+    .site-footer {
+      background: var(--ink);
+      color: #94a3b8;
+      padding: 36px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      position: relative;
+      z-index: 20;
+    }
+    .footer-left {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .footer-left strong {
+      color: #ffffff;
+    }
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+    .footer-link {
+      color: #94a3b8;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-link:hover {
+      color: #ffffff;
+    }
+
+    /* Preloader: No Width Layout Thrashing */
+    #page-preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.4s var(--ease-smooth), visibility 0.4s;
+    }
+    #page-preloader.done {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .preloader-box {
+      text-align: center;
+      max-width: 340px;
+      width: 90%;
+    }
+    .preloader-img {
+      height: 44px;
+      margin-bottom: 22px;
+    }
+    .preloader-progress-track {
+      width: 100%;
+      height: 4px;
+      background: var(--line-subtle);
+      border-radius: 2px;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+    .preloader-progress-bar {
+      width: 100%;
+      height: 100%;
+      background: var(--ssi-blue);
+      transform-origin: left;
+      transform: scaleX(0);
+      will-change: transform;
+      transition: transform 0.2s ease-out;
+    }
+    .preloader-text {
+      font-size: 11.5px;
+      color: var(--steel);
+      font-family: var(--font-mono);
+      font-weight: 500;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .site-topbar { display: none; }
+      .header-nav { display: none; }
+      .site-header { padding: 12px 20px; }
+      .hero-runway-section { padding: 44px 20px 60px; }
+      .hero-stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-phase-section { padding: 0 20px; }
+      .spec-sheet-card { max-width: 100%; padding: 24px; }
+      .timeline-section, .clients-section, .contact-section { padding: 60px 20px; }
+      .timeline-center-line { left: 20px; }
+      .timeline-node { flex-direction: column !important; align-items: flex-start; padding-left: 48px; }
+      .timeline-dot { left: 20px; }
+      .timeline-card-content { width: 100%; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .floating-stepper-dock { width: 92%; justify-content: space-around; padding: 4px; }
+      .dock-pill { padding: 6px 10px; font-size: 10.5px; }
+      .site-footer { flex-direction: column; gap: 16px; text-align: center; }
+    }
+  </style>
+
+  <!-- External Libraries: Lenis & GSAP -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Minimal Blueprint Preloader -->
+  <div id="page-preloader">
+    <div class="preloader-box">
+      <img src="Logo/SSI-removebg.png" alt="SS Integration" class="preloader-img">
+      <div class="preloader-progress-track">
+        <div id="preloader-bar" class="preloader-progress-bar"></div>
+      </div>
+      <div id="preloader-label" class="preloader-text">INITIALIZING MEP 3D ASSETS... 0%</div>
+    </div>
+  </div>
+
+  <!-- Top Info Strip: Business Registration & Live Channels -->
+  <div class="site-topbar">
+    <div class="topbar-left">
+      <div class="topbar-item">
+        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span>อาคารบางนาทาวเวอร์ ซี ถ.บางนา-ตราด กม. 6.5 จ.สมุทรปราการ 10540</span>
+      </div>
+      <div class="topbar-item">
+        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polyline points="12 6 12 12 16 14"></polyline>
+        </svg>
+        <span>เวลาทำการ: จันทร์ - ศุกร์ 08:00 - 17:00 น.</span>
+      </div>
+      <span class="topbar-badge tnum">ทุนจดทะเบียน 50,000,000 บาท</span>
+    </div>
+    <div class="topbar-right">
+      <div class="topbar-item">
+        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        <a href="tel:027519100" class="topbar-link tnum">+66(0) 2 751-9100-2</a>
+      </div>
+      <div class="topbar-item">
+        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+          <polyline points="22,6 12,13 2,6"></polyline>
+        </svg>
+        <a href="mailto:Estimate@ssintegration.co.th" class="topbar-link">Estimate@ssintegration.co.th</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed 3D Background Canvas -->
+  <div id="canvas-viewport">
+    <canvas id="hero-canvas"></canvas>
+    <div class="cinematic-ambient"></div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <a href="#overview" class="brand-link">
+      <img src="Logo/SSI-removebg.png" alt="SS Integration Co., Ltd." class="brand-logo-img">
+      <div class="brand-divider"></div>
+      <div class="brand-title-wrap">
+        <span class="brand-name-th">บริษัท เอส เอส อินทีเกรชัน จำกัด</span>
+        <span class="brand-tagline">MECHANICAL & ELECTRICAL ENGINEERING</span>
+      </div>
+    </a>
+
+    <nav class="header-nav">
+      <button class="nav-item active" onclick="jumpToSection('overview')">ภาพรวมบริษัท</button>
+      <button class="nav-item" onclick="jumpToPhase(1)">งานระบบ 3D</button>
+      <button class="nav-item" onclick="jumpToSection('timeline')">เส้นทางความสำเร็จ</button>
+      <button class="nav-item" onclick="jumpToSection('clients')">ลูกค้าที่ไว้วางใจ</button>
+      <button class="nav-item" onclick="jumpToSection('contact')">ติดต่อเรา</button>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn-inspection-stamp" onclick="jumpToSection('contact')">
+        <span>ขอใบเสนอราคา</span>
+        <span class="tnum">→</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Floating Stepper Dock (3 Phases) -->
+  <div class="floating-stepper-dock" id="stepper-dock">
+    <button class="dock-pill active" id="dock-btn-1" onclick="jumpToPhase(1)">
+      <span class="pill-dot"></span>
+      <span>PHASE 01 — สถาปัตยกรรม & BIM</span>
+    </button>
+    <button class="dock-pill" id="dock-btn-2" onclick="jumpToPhase(2)">
+      <span class="pill-dot"></span>
+      <span>PHASE 02 — งานระบบ MEP ครบวงจร</span>
+    </button>
+    <button class="dock-pill" id="dock-btn-3" onclick="jumpToPhase(3)">
+      <span class="pill-dot"></span>
+      <span>PHASE 03 — AI CCTV & SECURITY</span>
+    </button>
+  </div>
+
+  <main>
+
+    <!-- ==========================================================================
+         SECTION 1: HERO RUNWAY & CORPORATE OVERVIEW
+         ========================================================================== -->
+    <section id="overview" class="hero-runway-section">
+      <div class="hero-container">
+
+        <!-- Engineering Title Block Strip -->
+        <div class="hero-title-block-strip">
+          <div class="title-block-meta">
+            <span>DWG: SSI-CORP-MEP-2026</span>
+            <span>SCALE: 1:1 BIM COORDINATED</span>
+            <span class="tnum">ESTABLISHED: 1998</span>
+          </div>
+          <div class="title-block-status">
+            <span class="status-indicator"></span>
+            <span>SYSTEM ACTIVE // VERIFIED CONTRACTOR</span>
+          </div>
+        </div>
+
+        <h1 class="hero-main-title">
+          พันธมิตรวิศวกรรมระบบประกอบอาคาร และระบบรักษาความปลอดภัยครบวงจร
+        </h1>
+
+        <p class="hero-main-subtitle">
+          บริษัท เอส เอส อินทีเกรชัน จำกัด ให้บริการที่ปรึกษา ออกแบบ จัดหา และติดตั้งงานวิศวกรรมระบบประกอบอาคาร (MEP) ได้แก่ ระบบไฟฟ้ากำลัง ระบบปรับอากาศและระบายอากาศ (HVAC) ระบบสุขาภิบาลและดับเพลิงอัตโนมัติ พร้อมระบบกล้องวงจรปิด AI CCTV โดยผสานแบบจำลองสารสนเทศ BIM 3 มิติ เพื่อความแม่นยำสูงสุดในทุกโครงการ
+        </p>
+
+        <div class="hero-cta-group">
+          <button class="btn-blueprint-primary" onclick="jumpToPhase(1)">
+            <span>สำรวจงานระบบ 3 มิติ (3D Walkthrough)</span>
+            <span>↓</span>
+          </button>
+          <button class="btn-blueprint-secondary" onclick="jumpToSection('clients')">
+            ผลงานและลูกค้าที่ไว้วางใจ
+          </button>
+          <button class="btn-inspection-stamp" onclick="jumpToSection('contact')">
+            ติดต่อสอบถามโครงการ
+          </button>
+        </div>
+
+        <!-- 4 Instrument-Grade Verified Stat Blocks -->
+        <div class="hero-stats-grid">
+          <div class="stat-box">
+            <div class="stat-number tnum">฿50M</div>
+            <div class="stat-title">ทุนจดทะเบียนชำระเต็ม</div>
+            <div class="stat-desc">ความมั่นคงทางการเงินรองรับโครงการขนาดใหญ่ระดับประเทศ</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number tnum">1998</div>
+            <div class="stat-title">ก่อตั้งเมื่อปี พ.ศ. 2541</div>
+            <div class="stat-desc">ประสบการณ์ยาวนานกว่า 28 ปีในธุรกิจวิศวกรรมระบบ</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number tnum">100+</div>
+            <div class="stat-title">โครงการชั้นนำทั่วประเทศ</div>
+            <div class="stat-desc">ทั้งโรงพยาบาลชั้นนำ โรงแรม ศูนย์การค้า และโรงงานอุตสาหกรรม</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number tnum">0115541002191</div>
+            <div class="stat-title">เลขทะเบียนนิติบุคคล</div>
+            <div class="stat-desc">ตรวจสอบได้ โปร่งใส ถูกต้องตามกฎหมาย กรมพัฒนาธุรกิจการค้า</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: 3D CINEMATIC SCROLL TRACK (3 PHASES, 150vh EACH)
+         ========================================================================== -->
+    <div id="scroll-track">
+
+      <!-- PHASE 1: EXTERIOR ARCHITECTURAL & BIM (Frames 1-100) -->
+      <section id="phase-sec-1" class="service-phase-section is-active">
+        <div class="spec-sheet-card">
+          <div class="spec-sheet-top">
+            <span class="dwg-ref-tag">SPEC SHEET: MEP-BIM-01</span>
+            <span class="phase-badge">Phase 01 // Architecture</span>
+          </div>
+
+          <h2 class="spec-title">วิศวกรรมโครงสร้าง และแบบจำลอง BIM 3D</h2>
+          <div class="spec-subtitle-en">Building Envelope, Structural Coordination & Digital Twin</div>
+          <p class="spec-description">
+            การประสานงานวิศวกรรมที่แม่นยำตั้งแต่ก่อนเริ่มก่อสร้าง บริษัท เอส เอส อินทีเกรชัน จำกัด ใช้เทคโนโลยี BIM 3 มิติ ตรวจจับจุดขัดแย้งเชิงพื้นที่ (Clash Detection) ระหว่างโครงสร้างหลักและแนวท่องานระบบ ช่วยลดปัญหาหน้างานและควบคุมงบประมาณได้อย่างมีประสิทธิภาพสูงสุด
+          </p>
+
+          <div class="spec-items-grid">
+            <div class="spec-item-row">
+              <div class="spec-icon-box">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+              </div>
+              <div class="spec-text-group">
+                <div class="spec-item-title">BIM Clash Detection 100%</div>
+                <div class="spec-item-desc">ตรวจสอบจุดตัดขัดแย้งของท่อ รางสายไฟ และคานโครงสร้างคอนกรีตก่อนติดตั้งจริง</div>
+              </div>
+            </div>
+            <div class="spec-item-row">
+              <div class="spec-icon-box">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <div class="spec-text-group">
+                <div class="spec-item-title">Building Coordination & Envelope</div>
+                <div class="spec-item-desc">จัดวางแนวท่อทางดิ่ง ช่องเซอร์วิส (Shaft) และแผงกระจายไฟสอดคล้องกับสถาปัตยกรรม</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHASE 2: MEP INTERIOR SYSTEMS (Frames 101-200) -->
+      <section id="phase-sec-2" class="service-phase-section">
+        <div class="spec-sheet-card">
+          <div class="spec-sheet-top">
+            <span class="dwg-ref-tag">SPEC SHEET: MEP-SYS-02</span>
+            <span class="phase-badge">Phase 02 // MEP Core</span>
+          </div>
+
+          <h2 class="spec-title">วิศวกรรมระบบประกอบอาคาร MEP</h2>
+          <div class="spec-subtitle-en">Mechanical, Electrical, Plumbing & HVAC Infrastructure</div>
+          <p class="spec-description">
+            มองทะลุโครงสร้างอาคารสู่งานระบบท่อและสายไฟที่สมบูรณ์แบบ ออกแบบ จัดหา ติดตั้ง และทดสอบระบบไฟฟ้ากำลัง HV/LV, ระบบปรับอากาศ Chiller/HVAC, ระบบสุขาภิบาล และระบบดับเพลิงอัตโนมัติตามมาตรฐาน วสท. และ NFPA
+          </p>
+
+          <div class="spec-items-grid">
+            <div class="spec-item-row">
+              <div class="spec-icon-box">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <div class="spec-text-group">
+                <div class="spec-item-title">ระบบไฟฟ้าแรงสูง-แรงต่ำ & ตู้สวิตช์บอร์ด MDB</div>
+                <div class="spec-item-desc">จ่ายกระแสไฟฟ้า 3-Phase 415V/230V รางเดินสาย Cable Tray หม้อแปลง และระบบเครื่องกำเนิดไฟฟ้าสำรอง</div>
+              </div>
+            </div>
+            <div class="spec-item-row">
+              <div class="spec-icon-box">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+              </div>
+              <div class="spec-text-group">
+                <div class="spec-item-title">ระบบปรับอากาศ HVAC & ท่อน้ำเย็น Chiller</div>
+                <div class="spec-item-desc">ควบคุมอุณหภูมิและความชื้นแม่นยำ พร้อมระบบกรองอากาศมาตรฐานห้องผ่าตัดและห้องสะอาด</div>
+              </div>
+            </div>
+            <div class="spec-item-row">
+              <div class="spec-icon-box">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
+              </div>
+              <div class="spec-text-group">
+                <div class="spec-item-title">ระบบสุขาภิบาล และระบบดับเพลิง Sprinkler</div>
+                <div class="spec-item-desc">ท่อจ่ายน้ำดี บำบัดน้ำเสีย ปั๊มดับเพลิง Fire Pump และหัวกระจายน้ำอัตโนมัติตามมาตรฐาน NFPA 13</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHASE 3: TOTAL SECURITY & CCTV (Frames 201-300) -->
+      <section id="phase-sec-3" class="service-phase-section">
+        <div class="spec-sheet-card">
+          <div class="spec-sheet-top">
+            <span class="dwg-ref-tag">SPEC SHEET: MEP-SEC-03</span>
+            <span class="phase-badge">Phase 03 // Security</span>
+          </div>
+
+          <h2 class="spec-title">ระบบความปลอดภัย และกล้องวงจรปิด AI</h2>
+          <div class="spec-subtitle-en">AI Surveillance, Access Control & 24/7 Security Operations</div>
+          <p class="spec-description">
+            ยกระดับความปลอดภัยของอาคารด้วยเทคโนโลยีอัจฉริยะ ระบบกล้องวงจรปิด AI CCTV 4K วิเคราะห์พฤติกรรม ตรวจจับผู้บุกรุกและป้ายทะเบียน พร้อมระบบ Access Control สแกนใบหน้าความเร็วสูง และระบบแจ้งเตือนอัคคีภัยระบุตำแหน่ง เชื่อมโยงศูนย์ควบคุมความปลอดภัย 24 ชั่วโมง
+          </p>
+
+          <div class="spec-items-grid">
+            <div class="spec-item-row">
+              <div class="spec-icon-box">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 7l-7 5 7 5V7z"></path>
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                </svg>
+              </div>
+              <div class="spec-text-group">
+                <div class="spec-item-title">กล้องวงจรปิด AI CCTV 4K Ultra HD</div>
+                <div class="spec-item-desc">ตรวจจับความเคลื่อนไหวอัจฉริยะ คมชัดทุกสภาพแสง พร้อมระบบวิเคราะห์ภาพแบบเรียลไทม์</div>
+              </div>
+            </div>
+            <div class="spec-item-row">
+              <div class="spec-icon-box">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div class="spec-text-group">
+                <div class="spec-item-title">ระบบควบคุมการเข้า-ออก (Access Control)</div>
+                <div class="spec-item-desc">สแกนใบหน้าและบัตรสมาร์ทการ์ดความเร็วสูง &lt; 0.2 วินาที เชื่อมโยงระบบกั้นทางเข้า-ออก</div>
+              </div>
+            </div>
+            <div class="spec-item-row">
+              <div class="spec-icon-box">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                  <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg>
+              </div>
+              <div class="spec-text-group">
+                <div class="spec-item-title">ระบบแจ้งเตือนอัคคีภัย (Addressable Fire Alarm)</div>
+                <div class="spec-item-desc">แจ้งพิกัดจุดเกิดเหตุอัตโนมัติ เชื่อมโยงระบบระบายควัน ดับเพลิง และเปิดประตูหนีไฟฉุกเฉิน</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ==========================================================================
+         SECTION 3: TIMELINE (เส้นทางความสำเร็จ 1998 - ปัจจุบัน)
+         ========================================================================== -->
+    <section id="timeline" class="timeline-section">
+      <div class="section-header-center">
+        <span class="section-category-tag">CHRONOLOGICAL MILESTONES</span>
+        <h2>เส้นทางความสำเร็จ</h2>
+        <p>
+          ตลอดระยะเวลากว่าสองทศวรรษ บริษัท เอส เอส อินทีเกรชัน จำกัด มุ่งมั่นพัฒนาศักยภาพทีมวิศวกรและนำเทคโนโลยีใหม่ๆ มาเสริมสร้างความแข็งแกร่งให้งานระบบประกอบอาคาร
+        </p>
+      </div>
+
+      <div class="timeline-track-wrap">
+        <div class="timeline-center-line"></div>
+
+        <!-- 1998 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card-content">
+            <div class="timeline-year-tag tnum">พ.ศ. 2541 (1998)</div>
+            <h3 class="timeline-milestone-title">จุดเริ่มต้นก่อตั้งบริษัท</h3>
+            <p class="timeline-milestone-desc">
+              ก่อตั้งบริษัท เอส เอส อินทีเกรชัน จำกัด ด้วยทุนจดทะเบียนเริ่มต้น 1 ล้านบาท มุ่งเน้นการให้บริการด้านวิศวกรรมระบบไฟฟ้าสำหรับอาคารพาณิชย์และโรงงานอุตสาหกรรม
+            </p>
+          </div>
+        </div>
+
+        <!-- 2005 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card-content">
+            <div class="timeline-year-tag tnum">พ.ศ. 2548 (2005)</div>
+            <h3 class="timeline-milestone-title">ขยายขอบเขตสู่ระบบครบวงจร</h3>
+            <p class="timeline-milestone-desc">
+              ขยายการให้บริการครอบคลุมระบบปรับอากาศและระบายอากาศ (HVAC) รวมถึงระบบสุขาภิบาลและดับเพลิงครบวงจร พร้อมเพิ่มทุนจดทะเบียนเป็น 5 ล้านบาท
+            </p>
+          </div>
+        </div>
+
+        <!-- 2018 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card-content">
+            <div class="timeline-year-tag tnum">พ.ศ. 2561 (2018)</div>
+            <h3 class="timeline-milestone-title">ยุคแห่งนวัตกรรม & เทคโนโลยี BIM</h3>
+            <p class="timeline-milestone-desc">
+              นำเทคโนโลยีแบบจำลองสารสนเทศอาคาร BIM 3 มิติ และระบบบริหารจัดการอาคารอัตโนมัติ (BAS/BMS) มาใช้ในขั้นตอนการออกแบบและประสานงานติดตั้ง เพื่อความแม่นยำระดับสากล
+            </p>
+          </div>
+        </div>
+
+        <!-- ปัจจุบัน -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card-content">
+            <div class="timeline-year-tag tnum">ปัจจุบัน (2026)</div>
+            <h3 class="timeline-milestone-title">ผู้นำวิศวกรรมระบบ MEP & AI CCTV</h3>
+            <p class="timeline-milestone-desc">
+              ยืนหยัดด้วยทุนจดทะเบียน 50 ล้านบาท ทีมวิศวกรผู้เชี่ยวชาญ และผลงานมาตรฐานในโครงการระดับตติยภูมิของโรงพยาบาลชั้นนำ โรงแรม 5 ดาว และโรงงานระดับโลก
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: CLIENT LOGOS SHOWCASE
+         ========================================================================== -->
+    <section id="clients" class="clients-section">
+      <div class="section-header-center">
+        <span class="section-category-tag">VERIFIED TRACK RECORD</span>
+        <h2>องค์กรชั้นนำที่ไว้วางใจ</h2>
+        <p>
+          ความไว้วางใจจากลูกค้าในหลากหลายกลุ่มธุรกิจ ทั้งสถานพยาบาล โรงแรม ที่พักอาศัย สถาบันการเงิน และโรงงานอุตสาหกรรม สะท้อนถึงมาตรฐานการทำงานและคุณภาพที่ตรวจสอบได้
+        </p>
+      </div>
+
+      <!-- Sector Filter Tabs -->
+      <div class="client-filter-bar">
+        <button class="filter-tab active" onclick="filterClients('all', this)">ทั้งหมด (All Clients)</button>
+        <button class="filter-tab" onclick="filterClients('hospital', this)">โรงพยาบาลและสาธารณสุข</button>
+        <button class="filter-tab" onclick="filterClients('hospitality', this)">โรงแรมและคอนโดมิเนียม</button>
+        <button class="filter-tab" onclick="filterClients('tech', this)">เทคโนโลยีและอุตสาหกรรม</button>
+        <button class="filter-tab" onclick="filterClients('consumer', this)">การเงิน พลังงาน และสถาบัน</button>
+      </div>
+
+      <!-- Grid of Real Client Logos -->
+      <div class="client-logo-grid" id="client-grid">
+
+        <!-- 1. Hospital -->
+        <div class="client-card" data-category="hospital">
+          <img src="img/clients/Hospital/King_Chula_H.svg" alt="โรงพยาบาลจุฬาลงกรณ์ สภากาชาดไทย" class="client-logo-img">
+          <div class="client-name-label">รพ.จุฬาลงกรณ์ สภากาชาดไทย</div>
+          <div class="client-sector-tag">สถานพยาบาลระดับตติยภูมิ</div>
+        </div>
+
+        <div class="client-card" data-category="hospital">
+          <img src="img/clients/Hospital/Siriraj_H.jpg" alt="โรงพยาบาลศิริราช" class="client-logo-img">
+          <div class="client-name-label">โรงพยาบาลศิริราช</div>
+          <div class="client-sector-tag">สถาบันการแพทย์ชั้นนำ</div>
+        </div>
+
+        <div class="client-card" data-category="hospital">
+          <img src="img/clients/Hospital/Bangkok_H.svg" alt="โรงพยาบาลกรุงเทพ" class="client-logo-img">
+          <div class="client-name-label">โรงพยาบาลกรุงเทพ (BDMS)</div>
+          <div class="client-sector-tag">เครือโรงพยาบาลเอกชน</div>
+        </div>
+
+        <div class="client-card" data-category="hospital">
+          <img src="img/clients/Hospital/BNH_H.svg" alt="โรงพยาบาล BNH" class="client-logo-img">
+          <div class="client-name-label">โรงพยาบาล บีเอ็นเอช (BNH)</div>
+          <div class="client-sector-tag">สถานพยาบาลมาตรฐานสากล</div>
+        </div>
+
+        <div class="client-card" data-category="hospital">
+          <img src="img/clients/Hospital/Praram9_H.png" alt="โรงพยาบาลพระรามเก้า" class="client-logo-img">
+          <div class="client-name-label">โรงพยาบาลพระรามเก้า</div>
+          <div class="client-sector-tag">ศูนย์การแพทย์เฉพาะทาง</div>
+        </div>
+
+        <div class="client-card" data-category="hospital">
+          <img src="img/clients/Hospital/Bangpo_H.webp" alt="โรงพยาบาลบางโพ" class="client-logo-img">
+          <div class="client-name-label">โรงพยาบาลบางโพ</div>
+          <div class="client-sector-tag">สถานพยาบาลครบวงจร</div>
+        </div>
+
+        <div class="client-card" data-category="hospital">
+          <img src="img/clients/Hospital/Thonburi_H.svg" alt="โรงพยาบาลธนบุรี" class="client-logo-img">
+          <div class="client-name-label">เครือโรงพยาบาลธนบุรี</div>
+          <div class="client-sector-tag">กลุ่มการแพทย์ธนบุรี</div>
+        </div>
+
+        <!-- 2. Hospitality & Residential -->
+        <div class="client-card" data-category="hospitality">
+          <img src="Logo/Marriott Hotel.jpg" alt="Marriott Hotel" class="client-logo-img">
+          <div class="client-name-label">Marriott Hotel</div>
+          <div class="client-sector-tag">โรงแรมระดับ 5 ดาว</div>
+        </div>
+
+        <div class="client-card" data-category="hospitality">
+          <img src="img/clients/Condo/Oakwood.jpg" alt="Oakwood Hotel & Residence" class="client-logo-img">
+          <div class="client-name-label">Oakwood Suites & Residence</div>
+          <div class="client-sector-tag">โรงแรมและเซอร์วิสอพาร์ทเมนท์</div>
+        </div>
+
+        <div class="client-card" data-category="hospitality">
+          <img src="img/clients/Condo/TRAPEZO.webp" alt="Trapezo Condo Sukhumvit" class="client-logo-img">
+          <div class="client-name-label">Trapezo สุขุมวิท 49</div>
+          <div class="client-sector-tag">คอนโดมิเนียมระดับพรีเมียม</div>
+        </div>
+
+        <!-- 3. Tech & Industrial -->
+        <div class="client-card" data-category="tech">
+          <img src="img/clients/Tech/Pfizer.svg" alt="Pfizer Thailand" class="client-logo-img">
+          <div class="client-name-label">Pfizer Thailand</div>
+          <div class="client-sector-tag">เวชภัณฑ์และชีวเภสัชกรรม</div>
+        </div>
+
+        <div class="client-card" data-category="tech">
+          <img src="img/clients/Tech/Ansell.svg" alt="Ansell" class="client-logo-img">
+          <div class="client-name-label">Ansell Thailand</div>
+          <div class="client-sector-tag">โรงงานผลิตอุปกรณ์การแพทย์</div>
+        </div>
+
+        <div class="client-card" data-category="tech">
+          <img src="img/clients/Tech/TOT.svg" alt="NT / TOT" class="client-logo-img">
+          <div class="client-name-label">บริษัท โทรคมนาคมแห่งชาติ (NT)</div>
+          <div class="client-sector-tag">โทรคมนาคมและโครงข่าย</div>
+        </div>
+
+        <div class="client-card" data-category="tech">
+          <img src="img/clients/Tech/idsMED.webp" alt="idsMED" class="client-logo-img">
+          <div class="client-name-label">idsMED Group</div>
+          <div class="client-sector-tag">เครื่องมือแพทย์และซัพพลายเชน</div>
+        </div>
+
+        <!-- 4. Consumer, Banking & Food -->
+        <div class="client-card" data-category="consumer">
+          <img src="img/clients/Bank/krungsri.png" alt="ธนาคารกรุงศรีอยุธยา" class="client-logo-img">
+          <div class="client-name-label">ธนาคารกรุงศรีอยุธยา</div>
+          <div class="client-sector-tag">สถาบันการเงินและธนาคาร</div>
+        </div>
+
+        <div class="client-card" data-category="consumer">
+          <img src="img/clients/Food/Dutch_mill.png" alt="Dutch Mill" class="client-logo-img">
+          <div class="client-name-label">ดัชมิลล์ (Dutch Mill)</div>
+          <div class="client-sector-tag">อุตสาหกรรมอาหารและนม</div>
+        </div>
+
+        <div class="client-card" data-category="consumer">
+          <img src="img/clients/Food/Sahafarms.png" alt="Saha Farms" class="client-logo-img">
+          <div class="client-name-label">สหฟาร์ม (Saha Farms)</div>
+          <div class="client-sector-tag">อุตสาหกรรมอาหารและแปรรูป</div>
+        </div>
+
+        <div class="client-card" data-category="consumer">
+          <img src="img/clients/OilGas station/Q8_logo.png" alt="Q8 Petroleum" class="client-logo-img">
+          <div class="client-name-label">Q8 Petroleum</div>
+          <div class="client-sector-tag">พลังงานและน้ำมันเชื้อเพลิง</div>
+        </div>
+
+        <div class="client-card" data-category="consumer">
+          <img src="img/clients/Museum/MOCA.jpg" alt="MOCA Bangkok" class="client-logo-img">
+          <div class="client-name-label">MOCA Bangkok</div>
+          <div class="client-sector-tag">พิพิธภัณฑ์ศิลปะไทยร่วมสมัย</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: CONTACT & CONSULTATION
+         ========================================================================== -->
+    <section id="contact" class="contact-section">
+      <div class="contact-grid">
+
+        <!-- Left: Company Details & Google Maps -->
+        <div class="contact-info-panel">
+          <div class="contact-detail-card">
+            <h3>บริษัท เอส เอส อินทีเกรชัน จำกัด</h3>
+            <div class="contact-sub-title">
+              SS INTEGRATION CO., LTD. | ทะเบียนนิติบุคคล: 0115541002191
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <div class="contact-text-wrap">
+                <span class="contact-label">สำนักงานใหญ่</span>
+                <span class="contact-value">
+                  40/14 อาคารบางนาทาวเวอร์ ซี หมู่ที่ 12 ถนนบางนา-ตราด กม. 6.5 ตำบลบางแก้ว อำเภอบางพลี จังหวัดสมุทรปราการ 10540
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div class="contact-text-wrap">
+                <span class="contact-label">เวลาทำการ</span>
+                <span class="contact-value">
+                  จันทร์ - ศุกร์: 08:00 - 17:00 น.<br>
+                  <small style="color: var(--steel);">(ปิดทำการวันเสาร์ - อาทิตย์ และวันหยุดนักขัตฤกษ์)</small>
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-text-wrap">
+                <span class="contact-label">เบอร์โทรศัพท์</span>
+                <span class="contact-value">
+                  <a href="tel:027519100" class="tnum">+66(0) 2 751-9100 ถึง 2</a> (3 คู่สาย)
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                  <rect x="6" y="14" width="12" height="8"></rect>
+                </svg>
+              </div>
+              <div class="contact-text-wrap">
+                <span class="contact-label">โทรสาร (Fax)</span>
+                <span class="contact-value tnum">
+                  +66(0) 2 751-9103
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-text-wrap">
+                <span class="contact-label">อีเมลฝ่ายประเมินราคา</span>
+                <span class="contact-value">
+                  <a href="mailto:Estimate@ssintegration.co.th">Estimate@ssintegration.co.th</a>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps Embed -->
+          <div class="map-frame-box">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.8489753577!2d100.6550!3d13.6660!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x311d61fc5bbfff45%3A0x7e79b84f0f5ed2c6!2zQmFuZ25hIFRvd2VyIEM!5e0!3m2!1sen!2sth!4v1234567890"
+              title="แผนที่ตั้ง บริษัท เอส เอส อินทีเกรชัน จำกัด อาคารบางนาทาวเวอร์ ซี"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-btn-row">
+              <span style="color: var(--steel);">พิกัด: อาคารบางนาทาวเวอร์ ซี (บางนา-ตราด กม. 6.5)</span>
+              <a href="https://maps.app.goo.gl/a13MvJsmK1E9HQJr9" target="_blank" rel="noopener" class="btn-open-map">
+                <span>เปิดดูใน Google Maps ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Quote Request Form -->
+        <div class="quote-form-card">
+          <h4>ขอใบเสนอราคา & ปรึกษางานระบบ</h4>
+          <p>
+            กรอกข้อมูลรายละเอียดโครงการของท่านเพื่อให้ทีมวิศวกรของ SS Integration ติดต่อกลับพร้อมข้อเสนอและแผนงานเบื้องต้น
+          </p>
+
+          <form action="https://formsubmit.co/Estimate@ssintegration.co.th" method="POST">
+            <div class="form-group" style="margin-bottom: 14px;">
+              <label for="contact-name">ชื่อผู้ติดต่อ / ตัวแทนบริษัท *</label>
+              <input type="text" id="contact-name" name="name" class="form-control" required placeholder="ชื่อ-นามสกุล">
+            </div>
+
+            <div class="form-group" style="margin-bottom: 14px;">
+              <label for="contact-org">ชื่อบริษัท / เจ้าของโครงการ</label>
+              <input type="text" id="contact-org" name="organization" class="form-control" placeholder="ชื่อหน่วยงานหรือองค์กร">
+            </div>
+
+            <div class="form-group" style="margin-bottom: 14px;">
+              <label for="contact-phone">เบอร์โทรศัพท์ติดต่อ *</label>
+              <input type="tel" id="contact-phone" name="phone" class="form-control" required placeholder="08x-xxx-xxxx">
+            </div>
+
+            <div class="form-group" style="margin-bottom: 14px;">
+              <label for="contact-email">อีเมล *</label>
+              <input type="email" id="contact-email" name="email" class="form-control" required placeholder="yourname@domain.com">
+            </div>
+
+            <div class="form-group" style="margin-bottom: 18px;">
+              <label for="contact-detail">ขอบเขตงานหรือรายละเอียดโครงการ</label>
+              <textarea id="contact-detail" name="message" class="form-control" placeholder="ระบุประเภทงานที่ต้องการ (เช่น งานระบบไฟฟ้าแรงสูง, ชิลเลอร์, ดับเพลิง, กล้องวงจรปิด AI)"></textarea>
+            </div>
+
+            <button type="submit" class="btn-form-submit">
+              ส่งข้อมูลขอใบเสนอราคา
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Corporate Footer Bottom -->
+  <footer class="site-footer">
+    <div class="footer-left">
+      <div><strong>บริษัท เอส เอส อินทีเกรชัน จำกัด</strong> (SS Integration Co., Ltd.)</div>
+      <div class="tnum">เลขทะเบียนนิติบุคคล: 0115541002191 | ทุนจดทะเบียน: 50,000,000 บาท</div>
+      <div class="tnum">© 2026 SS Integration Co., Ltd. All Rights Reserved.</div>
+    </div>
+    <div class="footer-links">
+      <a href="#overview" class="footer-link">ภาพรวม</a>
+      <a href="#scroll-track" class="footer-link">งานระบบ 3D</a>
+      <a href="#timeline" class="footer-link">เส้นทางความสำเร็จ</a>
+      <a href="#clients" class="footer-link">ลูกค้าของเรา</a>
+      <a href="#contact" class="footer-link">ติดต่อเรา</a>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       CLIENT SCRIPT LOGIC
+       1. Asset Preloader & Sequence Configuration (300 Real Frames: img/background/1.png to 300.png)
+       2. Lenis Smooth Inertia Scroll
+       3. GSAP ScrollTrigger Sequence Scrub
+       4. Client Filter Tab Logic
+       ========================================================================== -->
+  <script>
+    /* ==========================================================================
+       IMAGE SEQUENCE CONFIGURATION (300 FRAMES)
+       ========================================================================== */
+    const CONFIG = {
+      totalFrames: 300,
+      
+      getFramePath: (index) => {
+        // Active workspace sequence: 1.png to 300.png
+        return `img/background/${index}.png`;
+      },
+
+      scrubLag: 1.2
+    };
+
+    // State Variables
+    const images = [];
+    const loadState = { count: 0, total: CONFIG.totalFrames };
+    let currentFrame = 0;
+    let isSequenceReady = false;
+
+    const canvas = document.getElementById('hero-canvas');
+    const ctx = canvas.getContext('2d');
+    let cachedImg = null;
+
+    /* ==========================================================================
+       1. RESPONSIVE CANVAS SIZING & COVER DRAWING
+       ========================================================================== */
+    function resizeCanvas() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      canvas.style.width = w + 'px';
+      canvas.style.height = h + 'px';
+
+      renderFrame(currentFrame);
+    }
+
+    function drawCover(img) {
+      if (!img || !img.complete || img.naturalWidth === 0) return;
+
+      const cw = canvas.width;
+      const ch = canvas.height;
+      const iw = img.naturalWidth;
+      const ih = img.naturalHeight;
+
+      const scale = Math.max(cw / iw, ch / ih);
+      const drawW = iw * scale;
+      const drawH = ih * scale;
+      const shiftX = (cw - drawW) / 2;
+      const shiftY = (ch - drawH) / 2;
+
+      ctx.clearRect(0, 0, cw, ch);
+      ctx.drawImage(img, 0, 0, iw, ih, shiftX, shiftY, drawW, drawH);
+      cachedImg = img;
+    }
+
+    function renderFrame(index) {
+      currentFrame = Math.max(0, Math.min(index, CONFIG.totalFrames - 1));
+      const img = images[currentFrame];
+      if (img && img.complete && img.naturalWidth > 0) {
+        drawCover(img);
+      } else if (cachedImg) {
+        drawCover(cachedImg);
+      }
+    }
+
+    /* ==========================================================================
+       2. ASSET PRELOADER (No layout thrashing via transform: scaleX)
+       ========================================================================== */
+    function preloadSequence() {
+      const progressBar = document.getElementById('preloader-bar');
+      const progressLabel = document.getElementById('preloader-label');
+      const preloader = document.getElementById('page-preloader');
+
+      // Preload first frame immediately to display instant visual
+      const firstImg = new Image();
+      firstImg.src = CONFIG.getFramePath(1);
+      firstImg.onload = () => {
+        images[0] = firstImg;
+        renderFrame(0);
+      };
+
+      for (let i = 1; i <= CONFIG.totalFrames; i++) {
+        const img = new Image();
+        img.src = CONFIG.getFramePath(i);
+
+        const checkProgress = () => {
+          loadState.count++;
+          const pct = Math.floor((loadState.count / loadState.total) * 100);
+          if (progressBar) progressBar.style.transform = `scaleX(${pct / 100})`;
+          if (progressLabel) progressLabel.innerText = `INITIALIZING MEP 3D ASSETS... ${pct}%`;
+
+          // Unblock viewport when early frames are ready (responsive start)
+          if (!isSequenceReady && (loadState.count >= Math.min(25, CONFIG.totalFrames * 0.15))) {
+            isSequenceReady = true;
+            setTimeout(() => {
+              if (preloader) preloader.classList.add('done');
+            }, 300);
+          }
+        };
+
+        img.onload = () => {
+          images[i - 1] = img;
+          checkProgress();
+        };
+        img.onerror = () => {
+          images[i - 1] = null;
+          checkProgress();
+        };
+      }
+
+      // Safety fallback to dismiss preloader
+      setTimeout(() => {
+        if (preloader && !preloader.classList.contains('done')) {
+          preloader.classList.add('done');
+        }
+      }, 3500);
+    }
+
+    /* ==========================================================================
+       3. LENIS SMOOTH SCROLL INTEGRATION
+       ========================================================================== */
+    let lenis;
+    function initLenis() {
+      lenis = new Lenis({
+        duration: 1.2,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        orientation: 'vertical',
+        smoothWheel: true,
+        wheelMultiplier: 0.95
+      });
+
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add((time) => {
+        lenis.raf(time * 1000);
+      });
+      gsap.ticker.lagSmoothing(0);
+    }
+
+    function jumpToSection(sectionId) {
+      if (!lenis) return;
+      lenis.scrollTo('#' + sectionId, { duration: 1.3 });
+    }
+
+    function jumpToPhase(phaseNum) {
+      if (!lenis) return;
+      const targets = {
+        1: '#phase-sec-1',
+        2: '#phase-sec-2',
+        3: '#phase-sec-3'
+      };
+      const selector = targets[phaseNum];
+      if (selector) {
+        lenis.scrollTo(selector, { duration: 1.3 });
+      }
+    }
+
+    /* ==========================================================================
+       4. GSAP SCROLLTRIGGER SEQUENCE SCRUB
+       ========================================================================== */
+    function initScrollTriggers() {
+      gsap.registerPlugin(ScrollTrigger);
+
+      const canvasContainer = document.getElementById('canvas-viewport');
+      const stepperDock = document.getElementById('stepper-dock');
+      const frameTracker = { frame: 0 };
+
+      // Scrub the 300 frames image sequence strictly across the 3 x 150vh sections
+      gsap.to(frameTracker, {
+        frame: CONFIG.totalFrames - 1,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '#scroll-track',
+          start: 'top top',
+          end: 'bottom bottom',
+          scrub: CONFIG.scrubLag,
+          onUpdate: () => {
+            renderFrame(Math.round(frameTracker.frame));
+          }
+        }
+      });
+
+      // Show/Hide Canvas Viewport & Floating Dock during 3D Scroll Track
+      ScrollTrigger.create({
+        trigger: '#scroll-track',
+        start: 'top 80%',
+        end: 'bottom 20%',
+        onEnter: () => {
+          if (canvasContainer) canvasContainer.classList.add('active-view');
+          if (stepperDock) stepperDock.classList.add('visible');
+        },
+        onLeave: () => {
+          if (canvasContainer) canvasContainer.classList.remove('active-view');
+          if (stepperDock) stepperDock.classList.remove('visible');
+        },
+        onEnterBack: () => {
+          if (canvasContainer) canvasContainer.classList.add('active-view');
+          if (stepperDock) stepperDock.classList.add('visible');
+        },
+        onLeaveBack: () => {
+          if (canvasContainer) canvasContainer.classList.remove('active-view');
+          if (stepperDock) stepperDock.classList.remove('visible');
+        }
+      });
+
+      // Phase 1 Trigger (0% - 33% range)
+      ScrollTrigger.create({
+        trigger: '#phase-sec-1',
+        start: 'top center',
+        end: 'bottom center',
+        onEnter: () => setActivePhase(1),
+        onEnterBack: () => setActivePhase(1)
+      });
+
+      // Phase 2 Trigger (33% - 66% range)
+      ScrollTrigger.create({
+        trigger: '#phase-sec-2',
+        start: 'top center',
+        end: 'bottom center',
+        onEnter: () => setActivePhase(2),
+        onEnterBack: () => setActivePhase(2)
+      });
+
+      // Phase 3 Trigger (66% - 100% range)
+      ScrollTrigger.create({
+        trigger: '#phase-sec-3',
+        start: 'top center',
+        end: 'bottom center',
+        onEnter: () => setActivePhase(3),
+        onEnterBack: () => setActivePhase(3)
+      });
+    }
+
+    function setActivePhase(num) {
+      for (let i = 1; i <= 3; i++) {
+        const sec = document.getElementById(`phase-sec-${i}`);
+        if (sec) {
+          if (i === num) sec.classList.add('is-active');
+          else sec.classList.remove('is-active');
+        }
+      }
+
+      for (let i = 1; i <= 3; i++) {
+        const pill = document.getElementById(`dock-btn-${i}`);
+        if (pill) {
+          if (i === num) pill.classList.add('active');
+          else pill.classList.remove('active');
+        }
+      }
+    }
+
+    /* ==========================================================================
+       5. CLIENT LOGO FILTER LOGIC
+       ========================================================================== */
+    function filterClients(category, btnElement) {
+      const tabs = document.querySelectorAll('.filter-tab');
+      tabs.forEach(tab => tab.classList.remove('active'));
+      if (btnElement) btnElement.classList.add('active');
+
+      const cards = document.querySelectorAll('.client-card');
+      cards.forEach(card => {
+        const cardCat = card.getAttribute('data-category');
+        if (category === 'all' || cardCat === category) {
+          card.style.display = 'flex';
+          card.style.opacity = '1';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    /* ==========================================================================
+       6. INITIALIZATION
+       ========================================================================== */
+    window.addEventListener('DOMContentLoaded', () => {
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+      initLenis();
+      initScrollTriggers();
+      preloadSequence();
+    });
+  </script>
+</body>
+</html>

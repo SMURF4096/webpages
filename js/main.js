@@ -167,5 +167,38 @@
                 panel.classList.add('active');
             }
         });
+
+        tab.addEventListener('keydown', function (event) {
+            if (event.key !== 'ArrowDown' && event.key !== 'ArrowRight' && event.key !== 'ArrowUp' && event.key !== 'ArrowLeft') return;
+            event.preventDefault();
+            var list = Array.prototype.slice.call(tabs);
+            var direction = event.key === 'ArrowDown' || event.key === 'ArrowRight' ? 1 : -1;
+            var next = list[(list.indexOf(tab) + direction + list.length) % list.length];
+            next.focus();
+            next.click();
+        });
     });
+}());
+
+/* Online company profile chapter navigation */
+(function () {
+    "use strict";
+    var chapters = document.querySelectorAll('.profile-chapter[id]');
+    var links = document.querySelectorAll('.profile-toc a[href^="#"]');
+    if (!chapters.length || !links.length || !('IntersectionObserver' in window)) return;
+
+    var chapterObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            links.forEach(function (link) {
+                if (link.getAttribute('href') === '#' + entry.target.id) {
+                    link.setAttribute('aria-current', 'location');
+                } else {
+                    link.removeAttribute('aria-current');
+                }
+            });
+        });
+    }, { rootMargin: '-20% 0px -65% 0px', threshold: 0 });
+
+    chapters.forEach(function (chapter) { chapterObserver.observe(chapter); });
 }());
