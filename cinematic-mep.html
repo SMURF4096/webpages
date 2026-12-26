@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>บริษัท เอส เอส อินทีเกรชัน จำกัด — SS Integration Co., Ltd. | ผู้นำวิศวกรรมระบบประกอบอาคาร MEP & AI CCTV</title>
-  <meta name="description" content="บริษัท เอส เอส อินทีเกรชัน จำกัด (SS Integration Co., Ltd.) ทุนจดทะเบียน 50 ล้านบาท ก่อตั้ง พ.ศ. 2541 ผู้เชี่ยวชาญงานวิศวกรรมระบบประกอบอาคารครบวงจร ไฟฟ้า ปรับอากาศ สุขาภิบาล ดับเพลิง และระบบกล้องวงจรปิด AI CCTV พร้อมแบบจำลอง BIM 3D">
+  <title>บริษัท เอส เอส อินทีเกรชัน จำกัด — SS Integration Co., Ltd. | ผู้นำวิศวกรรมระบบประกอบอาคาร MEP & AI CCTV
+  </title>
+  <meta name="description"
+    content="บริษัท เอส เอส อินทีเกรชัน จำกัด (SS Integration Co., Ltd.) ทุนจดทะเบียน 50 ล้านบาท ก่อตั้ง พ.ศ. 2541 ผู้เชี่ยวชาญงานวิศวกรรมระบบประกอบอาคารครบวงจร ไฟฟ้า ปรับอากาศ สุขาภิบาล ดับเพลิง และระบบกล้องวงจรปิด AI CCTV พร้อมแบบจำลอง BIM 3D">
 
   <!-- Google Fonts Fallback & Local Fonts: Anuphan (Committed Brand Typeface) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
 
   <style>
     /* ==========================================================================
@@ -24,15 +29,16 @@
     @font-face {
       font-family: 'Anuphan';
       src: url('fonts/anuphan-thai-var.woff2') format('woff2-variations'),
-           url('fonts/anuphan-thai-var.woff2') format('woff2');
+        url('fonts/anuphan-thai-var.woff2') format('woff2');
       font-weight: 100 900;
       font-display: swap;
       unicode-range: U+0E00-0E7F;
     }
+
     @font-face {
       font-family: 'Anuphan';
       src: url('fonts/anuphan-latin-var.woff2') format('woff2-variations'),
-           url('fonts/anuphan-latin-var.woff2') format('woff2');
+        url('fonts/anuphan-latin-var.woff2') format('woff2');
       font-weight: 100 900;
       font-display: swap;
       unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
@@ -70,13 +76,16 @@
       --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
-    html, body {
+    html,
+    body {
       width: 100%;
       min-height: 100%;
       background-color: var(--paper);
@@ -103,27 +112,34 @@
       width: 8px;
       height: 8px;
     }
+
     ::-webkit-scrollbar-track {
       background: var(--paper);
     }
+
     ::-webkit-scrollbar-thumb {
       background: var(--line);
       border-radius: 4px;
     }
+
     ::-webkit-scrollbar-thumb:hover {
       background: var(--steel);
     }
 
     /* Lenis Smooth Scroll */
-    html.lenis, html.lenis body {
+    html.lenis,
+    html.lenis body {
       height: auto;
     }
+
     .lenis.lenis-smooth {
       scroll-behavior: auto !important;
     }
+
     .lenis.lenis-smooth [data-lenis-prevent] {
       overscroll-behavior: contain;
     }
+
     .lenis.lenis-stopped {
       overflow: hidden;
     }
@@ -143,30 +159,37 @@
       position: relative;
       z-index: 102;
     }
-    .topbar-left, .topbar-right {
+
+    .topbar-left,
+    .topbar-right {
       display: flex;
       align-items: center;
       gap: 20px;
     }
+
     .topbar-item {
       display: inline-flex;
       align-items: center;
       gap: 6px;
     }
+
     .topbar-icon {
       width: 13px;
       height: 13px;
       stroke: var(--ssi-blue);
       flex-shrink: 0;
     }
+
     .topbar-link {
       color: var(--steel);
       text-decoration: none;
       transition: color 0.2s;
     }
+
     .topbar-link:hover {
       color: var(--ssi-blue);
     }
+
     .topbar-badge {
       background: var(--ssi-blue-light);
       color: var(--ssi-blue-dark);
@@ -195,33 +218,39 @@
       box-shadow: 0 2px 10px rgba(10, 37, 64, 0.04);
       transition: background 0.3s ease;
     }
+
     .brand-link {
       display: flex;
       align-items: center;
       text-decoration: none;
       gap: 16px;
     }
+
     .brand-logo-img {
       height: 38px;
       width: auto;
       object-fit: contain;
       display: block;
     }
+
     .brand-divider {
       width: 1px;
       height: 26px;
       background: var(--line);
     }
+
     .brand-title-wrap {
       display: flex;
       flex-direction: column;
     }
+
     .brand-name-th {
       font-size: 13px;
       font-weight: 700;
       color: var(--ink);
       line-height: 1.2;
     }
+
     .brand-tagline {
       font-size: 10.5px;
       color: var(--steel);
@@ -235,6 +264,7 @@
       align-items: center;
       gap: 26px;
     }
+
     .nav-item {
       color: var(--ink);
       text-decoration: none;
@@ -248,10 +278,13 @@
       border: none;
       font-family: inherit;
     }
-    .nav-item:hover, .nav-item.active {
+
+    .nav-item:hover,
+    .nav-item.active {
       color: var(--ssi-blue);
       font-weight: 600;
     }
+
     .nav-item.active::after {
       content: '';
       position: absolute;
@@ -267,6 +300,7 @@
       align-items: center;
       gap: 12px;
     }
+
     .btn-inspection-stamp {
       background: #ffffff;
       color: var(--stamp-red);
@@ -284,6 +318,7 @@
       align-items: center;
       gap: 6px;
     }
+
     .btn-inspection-stamp:hover {
       background: var(--stamp-red);
       color: #ffffff;
@@ -301,6 +336,7 @@
       border-bottom: 1px solid var(--line);
       z-index: 10;
     }
+
     .hero-container {
       max-width: 1200px;
       margin: 0 auto;
@@ -318,12 +354,14 @@
       color: var(--steel);
       margin-bottom: 24px;
     }
+
     .title-block-meta {
       display: flex;
       gap: 18px;
       font-family: var(--font-mono);
       font-size: 10.5px;
     }
+
     .title-block-status {
       display: inline-flex;
       align-items: center;
@@ -331,6 +369,7 @@
       color: var(--ssi-blue-dark);
       font-weight: 600;
     }
+
     .status-indicator {
       width: 7px;
       height: 7px;
@@ -347,6 +386,7 @@
       max-width: 920px;
       letter-spacing: -0.015em;
     }
+
     .hero-main-subtitle {
       font-size: 16.5px;
       line-height: 1.8;
@@ -362,6 +402,7 @@
       margin-bottom: 52px;
       flex-wrap: wrap;
     }
+
     .btn-blueprint-primary {
       background: var(--ssi-blue);
       color: #ffffff;
@@ -378,11 +419,13 @@
       align-items: center;
       gap: 8px;
     }
+
     .btn-blueprint-primary:hover {
       background: var(--ssi-blue-dark);
       transform: translateY(-1px);
       box-shadow: 0 6px 20px rgba(7, 106, 187, 0.32);
     }
+
     .btn-blueprint-secondary {
       background: #ffffff;
       color: var(--ink);
@@ -398,6 +441,7 @@
       align-items: center;
       gap: 6px;
     }
+
     .btn-blueprint-secondary:hover {
       border-color: var(--ssi-blue);
       color: var(--ssi-blue);
@@ -412,12 +456,14 @@
       background: var(--line);
       border: 1px solid var(--line);
     }
+
     .stat-box {
       background: #ffffff;
       padding: 22px 24px;
       display: flex;
       flex-direction: column;
     }
+
     .stat-number {
       font-size: 30px;
       font-weight: 800;
@@ -426,11 +472,13 @@
       margin-bottom: 4px;
       letter-spacing: -0.02em;
     }
+
     .stat-title {
       font-size: 13px;
       font-weight: 700;
       color: var(--ink);
     }
+
     .stat-desc {
       font-size: 11.5px;
       color: var(--steel);
@@ -454,6 +502,7 @@
       opacity: 0;
       transition: opacity 0.5s ease;
     }
+
     #canvas-viewport.active-view {
       opacity: 1;
     }
@@ -472,13 +521,11 @@
       position: absolute;
       inset: 0;
       pointer-events: none;
-      background: linear-gradient(
-        90deg,
-        rgba(247, 249, 251, 0.96) 0%,
-        rgba(247, 249, 251, 0.88) 38%,
-        rgba(247, 249, 251, 0.25) 60%,
-        rgba(247, 249, 251, 0.05) 100%
-      );
+      background: linear-gradient(90deg,
+          rgba(247, 249, 251, 0.96) 0%,
+          rgba(247, 249, 251, 0.88) 38%,
+          rgba(247, 249, 251, 0.25) 60%,
+          rgba(247, 249, 251, 0.05) 100%);
     }
 
     /* Floating Stepper Dock */
@@ -500,10 +547,12 @@
       opacity: 0;
       pointer-events: none;
     }
+
     .floating-stepper-dock.visible {
       opacity: 1;
       pointer-events: auto;
     }
+
     .dock-pill {
       display: flex;
       align-items: center;
@@ -520,14 +569,17 @@
       background: transparent;
       font-family: inherit;
     }
+
     .dock-pill:hover {
       color: var(--ssi-blue);
       background: var(--ssi-blue-tint);
     }
+
     .dock-pill.active {
       background: var(--ssi-blue);
       color: #ffffff;
     }
+
     .dock-pill .pill-dot {
       width: 5px;
       height: 5px;
@@ -543,6 +595,7 @@
       z-index: 10;
       width: 100%;
     }
+
     .service-phase-section {
       position: relative;
       height: 150vh;
@@ -568,6 +621,7 @@
       transition: transform 0.7s var(--ease-smooth), opacity 0.7s var(--ease-smooth);
       position: relative;
     }
+
     .service-phase-section.is-active .spec-sheet-card {
       transform: translateY(0);
       opacity: 1;
@@ -582,6 +636,7 @@
       padding-bottom: 10px;
       margin-bottom: 14px;
     }
+
     .dwg-ref-tag {
       font-family: var(--font-mono);
       font-size: 11px;
@@ -589,6 +644,7 @@
       color: var(--ssi-blue);
       letter-spacing: 0.5px;
     }
+
     .phase-badge {
       background: var(--ssi-blue-tint);
       color: var(--ssi-blue-dark);
@@ -607,6 +663,7 @@
       line-height: 1.3;
       margin-bottom: 4px;
     }
+
     .spec-subtitle-en {
       font-size: 12px;
       color: var(--ssi-blue);
@@ -614,6 +671,7 @@
       letter-spacing: 0.3px;
       margin-bottom: 12px;
     }
+
     .spec-description {
       font-size: 13px;
       line-height: 1.7;
@@ -629,6 +687,7 @@
       border-top: 1px solid var(--line-subtle);
       padding-top: 14px;
     }
+
     .spec-item-row {
       display: flex;
       align-items: flex-start;
@@ -638,6 +697,7 @@
       border: 1px solid var(--line-subtle);
       border-radius: 2px;
     }
+
     .spec-icon-box {
       width: 28px;
       height: 28px;
@@ -650,20 +710,24 @@
       flex-shrink: 0;
       color: var(--ssi-blue);
     }
+
     .spec-icon-svg {
       width: 15px;
       height: 15px;
       stroke: currentColor;
     }
+
     .spec-text-group {
       display: flex;
       flex-direction: column;
     }
+
     .spec-item-title {
       font-size: 12.5px;
       font-weight: 700;
       color: var(--ink);
     }
+
     .spec-item-desc {
       font-size: 11.5px;
       color: var(--steel);
@@ -681,11 +745,13 @@
       z-index: 20;
       border-top: 1px solid var(--line);
     }
+
     .section-header-center {
       text-align: center;
       max-width: 720px;
       margin: 0 auto 52px;
     }
+
     .section-category-tag {
       display: inline-block;
       font-family: var(--font-mono);
@@ -698,12 +764,14 @@
       margin-bottom: 12px;
       letter-spacing: 0.5px;
     }
+
     .section-header-center h2 {
       font-size: clamp(26px, 2.8vw, 36px);
       font-weight: 800;
       color: var(--ink);
       margin-bottom: 10px;
     }
+
     .section-header-center p {
       font-size: 14.5px;
       color: var(--steel);
@@ -716,6 +784,7 @@
       position: relative;
       padding: 10px 0;
     }
+
     .timeline-center-line {
       position: absolute;
       top: 0;
@@ -725,18 +794,22 @@
       width: 2px;
       background: var(--line);
     }
+
     .timeline-node {
       display: flex;
       align-items: center;
       margin-bottom: 42px;
       position: relative;
     }
+
     .timeline-node:last-child {
       margin-bottom: 0;
     }
+
     .timeline-node:nth-child(even) {
       flex-direction: row-reverse;
     }
+
     .timeline-card-content {
       width: 44%;
       background: var(--paper);
@@ -746,11 +819,13 @@
       box-shadow: var(--shadow-sm);
       transition: all 0.25s ease;
     }
+
     .timeline-node:hover .timeline-card-content {
       transform: translateY(-2px);
       box-shadow: var(--shadow-card);
       border-color: var(--ssi-blue);
     }
+
     .timeline-dot {
       width: 14px;
       height: 14px;
@@ -762,6 +837,7 @@
       transform: translateX(-50%);
       z-index: 2;
     }
+
     .timeline-year-tag {
       font-size: 12.5px;
       font-weight: 700;
@@ -769,12 +845,14 @@
       font-family: var(--font-mono);
       margin-bottom: 4px;
     }
+
     .timeline-milestone-title {
       font-size: 16px;
       font-weight: 700;
       color: var(--ink);
       margin-bottom: 6px;
     }
+
     .timeline-milestone-desc {
       font-size: 13px;
       line-height: 1.65;
@@ -791,6 +869,7 @@
       z-index: 20;
       border-top: 1px solid var(--line);
     }
+
     .client-filter-bar {
       display: flex;
       justify-content: center;
@@ -798,6 +877,7 @@
       margin-bottom: 36px;
       flex-wrap: wrap;
     }
+
     .filter-tab {
       background: #ffffff;
       border: 1px solid var(--line);
@@ -810,10 +890,12 @@
       transition: all 0.2s;
       font-family: inherit;
     }
+
     .filter-tab:hover {
       border-color: var(--ssi-blue);
       color: var(--ssi-blue);
     }
+
     .filter-tab.active {
       background: var(--ssi-blue);
       border-color: var(--ssi-blue);
@@ -827,6 +909,7 @@
       grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
       gap: 16px;
     }
+
     .client-card {
       background: #ffffff;
       border: 1px solid var(--line);
@@ -841,11 +924,13 @@
       box-shadow: var(--shadow-sm);
       transition: all 0.25s ease;
     }
+
     .client-card:hover {
       transform: translateY(-2px);
       box-shadow: var(--shadow-card);
       border-color: var(--ssi-blue);
     }
+
     .client-logo-img {
       max-height: 48px;
       max-width: 130px;
@@ -856,16 +941,19 @@
       opacity: 0.85;
       transition: all 0.25s;
     }
+
     .client-card:hover .client-logo-img {
       filter: grayscale(0%);
       opacity: 1;
     }
+
     .client-name-label {
       font-size: 12px;
       font-weight: 600;
       color: var(--ink);
       line-height: 1.3;
     }
+
     .client-sector-tag {
       font-size: 10.5px;
       color: var(--steel);
@@ -882,6 +970,7 @@
       z-index: 20;
       border-top: 1px solid var(--line);
     }
+
     .contact-grid {
       max-width: 1160px;
       margin: 0 auto;
@@ -895,33 +984,39 @@
       flex-direction: column;
       gap: 20px;
     }
+
     .contact-detail-card {
       background: var(--paper);
       border: 1px solid var(--line);
       border-radius: 2px;
       padding: 28px;
     }
+
     .contact-detail-card h3 {
       font-size: 20px;
       font-weight: 800;
       color: var(--ink);
       margin-bottom: 4px;
     }
+
     .contact-sub-title {
       font-family: var(--font-mono);
       font-size: 11.5px;
       color: var(--steel);
       margin-bottom: 20px;
     }
+
     .contact-row {
       display: flex;
       align-items: flex-start;
       gap: 14px;
       margin-bottom: 16px;
     }
+
     .contact-row:last-child {
       margin-bottom: 0;
     }
+
     .contact-icon-box {
       width: 32px;
       height: 32px;
@@ -934,15 +1029,18 @@
       flex-shrink: 0;
       border-radius: 2px;
     }
+
     .contact-icon-box svg {
       width: 16px;
       height: 16px;
       stroke: currentColor;
     }
+
     .contact-text-wrap {
       display: flex;
       flex-direction: column;
     }
+
     .contact-label {
       font-size: 11px;
       font-weight: 700;
@@ -950,17 +1048,20 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
+
     .contact-value {
       font-size: 13.5px;
       color: var(--text-body);
       margin-top: 2px;
       line-height: 1.6;
     }
+
     .contact-value a {
       color: var(--ssi-blue);
       text-decoration: none;
       font-weight: 600;
     }
+
     .contact-value a:hover {
       text-decoration: underline;
     }
@@ -973,12 +1074,14 @@
       overflow: hidden;
       padding: 10px;
     }
+
     .map-frame-box iframe {
       width: 100%;
       height: 260px;
       border: 0;
       display: block;
     }
+
     .map-btn-row {
       display: flex;
       justify-content: space-between;
@@ -986,6 +1089,7 @@
       padding: 10px 4px 2px;
       font-size: 11.5px;
     }
+
     .btn-open-map {
       color: var(--ssi-blue);
       font-weight: 600;
@@ -994,6 +1098,7 @@
       align-items: center;
       gap: 4px;
     }
+
     .btn-open-map:hover {
       text-decoration: underline;
     }
@@ -1009,28 +1114,33 @@
       flex-direction: column;
       gap: 16px;
     }
+
     .quote-form-card h4 {
       font-size: 20px;
       font-weight: 800;
       color: var(--ink);
       margin-bottom: 2px;
     }
+
     .quote-form-card p {
       font-size: 13px;
       color: var(--steel);
       margin-bottom: 12px;
       line-height: 1.6;
     }
+
     .form-group {
       display: flex;
       flex-direction: column;
       gap: 6px;
     }
+
     .form-group label {
       font-size: 12px;
       font-weight: 600;
       color: var(--ink);
     }
+
     .form-control {
       width: 100%;
       padding: 10px 12px;
@@ -1042,16 +1152,19 @@
       background: var(--paper);
       transition: all 0.2s;
     }
+
     .form-control:focus {
       outline: none;
       border-color: var(--ssi-blue);
       background: #ffffff;
       box-shadow: 0 0 0 3px rgba(7, 106, 187, 0.12);
     }
+
     textarea.form-control {
       min-height: 90px;
       resize: vertical;
     }
+
     .btn-form-submit {
       background: var(--ssi-blue);
       color: #ffffff;
@@ -1065,6 +1178,7 @@
       transition: all 0.2s;
       margin-top: 6px;
     }
+
     .btn-form-submit:hover {
       background: var(--ssi-blue-dark);
     }
@@ -1083,23 +1197,28 @@
       position: relative;
       z-index: 20;
     }
+
     .footer-left {
       display: flex;
       flex-direction: column;
       gap: 4px;
     }
+
     .footer-left strong {
       color: #ffffff;
     }
+
     .footer-links {
       display: flex;
       gap: 20px;
     }
+
     .footer-link {
       color: #94a3b8;
       text-decoration: none;
       transition: color 0.2s;
     }
+
     .footer-link:hover {
       color: #ffffff;
     }
@@ -1116,20 +1235,24 @@
       justify-content: center;
       transition: opacity 0.4s var(--ease-smooth), visibility 0.4s;
     }
+
     #page-preloader.done {
       opacity: 0;
       visibility: hidden;
       pointer-events: none;
     }
+
     .preloader-box {
       text-align: center;
       max-width: 340px;
       width: 90%;
     }
+
     .preloader-img {
       height: 44px;
       margin-bottom: 22px;
     }
+
     .preloader-progress-track {
       width: 100%;
       height: 4px;
@@ -1138,6 +1261,7 @@
       overflow: hidden;
       margin-bottom: 12px;
     }
+
     .preloader-progress-bar {
       width: 100%;
       height: 100%;
@@ -1147,6 +1271,7 @@
       will-change: transform;
       transition: transform 0.2s ease-out;
     }
+
     .preloader-text {
       font-size: 11.5px;
       color: var(--steel);
@@ -1156,22 +1281,79 @@
 
     /* Responsive */
     @media (max-width: 992px) {
-      .site-topbar { display: none; }
-      .header-nav { display: none; }
-      .site-header { padding: 12px 20px; }
-      .hero-runway-section { padding: 44px 20px 60px; }
-      .hero-stats-grid { grid-template-columns: repeat(2, 1fr); }
-      .service-phase-section { padding: 0 20px; }
-      .spec-sheet-card { max-width: 100%; padding: 24px; }
-      .timeline-section, .clients-section, .contact-section { padding: 60px 20px; }
-      .timeline-center-line { left: 20px; }
-      .timeline-node { flex-direction: column !important; align-items: flex-start; padding-left: 48px; }
-      .timeline-dot { left: 20px; }
-      .timeline-card-content { width: 100%; }
-      .contact-grid { grid-template-columns: 1fr; }
-      .floating-stepper-dock { width: 92%; justify-content: space-around; padding: 4px; }
-      .dock-pill { padding: 6px 10px; font-size: 10.5px; }
-      .site-footer { flex-direction: column; gap: 16px; text-align: center; }
+      .site-topbar {
+        display: none;
+      }
+
+      .header-nav {
+        display: none;
+      }
+
+      .site-header {
+        padding: 12px 20px;
+      }
+
+      .hero-runway-section {
+        padding: 44px 20px 60px;
+      }
+
+      .hero-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .service-phase-section {
+        padding: 0 20px;
+      }
+
+      .spec-sheet-card {
+        max-width: 100%;
+        padding: 24px;
+      }
+
+      .timeline-section,
+      .clients-section,
+      .contact-section {
+        padding: 60px 20px;
+      }
+
+      .timeline-center-line {
+        left: 20px;
+      }
+
+      .timeline-node {
+        flex-direction: column !important;
+        align-items: flex-start;
+        padding-left: 48px;
+      }
+
+      .timeline-dot {
+        left: 20px;
+      }
+
+      .timeline-card-content {
+        width: 100%;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .floating-stepper-dock {
+        width: 92%;
+        justify-content: space-around;
+        padding: 4px;
+      }
+
+      .dock-pill {
+        padding: 6px 10px;
+        font-size: 10.5px;
+      }
+
+      .site-footer {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+      }
     }
   </style>
 
@@ -1180,6 +1362,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 </head>
+
 <body>
 
   <!-- Minimal Blueprint Preloader -->
@@ -1197,14 +1380,16 @@
   <div class="site-topbar">
     <div class="topbar-left">
       <div class="topbar-item">
-        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round">
           <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
           <circle cx="12" cy="10" r="3"></circle>
         </svg>
         <span>อาคารบางนาทาวเวอร์ ซี ถ.บางนา-ตราด กม. 6.5 จ.สมุทรปราการ 10540</span>
       </div>
       <div class="topbar-item">
-        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round">
           <circle cx="12" cy="12" r="10"></circle>
           <polyline points="12 6 12 12 16 14"></polyline>
         </svg>
@@ -1214,13 +1399,17 @@
     </div>
     <div class="topbar-right">
       <div class="topbar-item">
-        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+          </path>
         </svg>
         <a href="tel:027519100" class="topbar-link tnum">+66(0) 2 751-9100-2</a>
       </div>
       <div class="topbar-item">
-        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round">
           <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
           <polyline points="22,6 12,13 2,6"></polyline>
         </svg>
@@ -1304,7 +1493,9 @@
         </h1>
 
         <p class="hero-main-subtitle">
-          บริษัท เอส เอส อินทีเกรชัน จำกัด ให้บริการที่ปรึกษา ออกแบบ จัดหา และติดตั้งงานวิศวกรรมระบบประกอบอาคาร (MEP) ได้แก่ ระบบไฟฟ้ากำลัง ระบบปรับอากาศและระบายอากาศ (HVAC) ระบบสุขาภิบาลและดับเพลิงอัตโนมัติ พร้อมระบบกล้องวงจรปิด AI CCTV โดยผสานแบบจำลองสารสนเทศ BIM 3 มิติ เพื่อความแม่นยำสูงสุดในทุกโครงการ
+          บริษัท เอส เอส อินทีเกรชัน จำกัด ให้บริการที่ปรึกษา ออกแบบ จัดหา และติดตั้งงานวิศวกรรมระบบประกอบอาคาร (MEP)
+          ได้แก่ ระบบไฟฟ้ากำลัง ระบบปรับอากาศและระบายอากาศ (HVAC) ระบบสุขาภิบาลและดับเพลิงอัตโนมัติ
+          พร้อมระบบกล้องวงจรปิด AI CCTV โดยผสานแบบจำลองสารสนเทศ BIM 3 มิติ เพื่อความแม่นยำสูงสุดในทุกโครงการ
         </p>
 
         <div class="hero-cta-group">
@@ -1352,7 +1543,7 @@
          ========================================================================== -->
     <div id="scroll-track">
 
-      <!-- PHASE 1: EXTERIOR ARCHITECTURAL & BIM (Frames 1-100) -->
+      <!-- PHASE 1: EXTERIOR ARCHITECTURAL & BIM (Frames 1-153) -->
       <section id="phase-sec-1" class="service-phase-section is-active">
         <div class="spec-sheet-card">
           <div class="spec-sheet-top">
@@ -1363,25 +1554,30 @@
           <h2 class="spec-title">วิศวกรรมโครงสร้าง และแบบจำลอง BIM 3D</h2>
           <div class="spec-subtitle-en">Building Envelope, Structural Coordination & Digital Twin</div>
           <p class="spec-description">
-            การประสานงานวิศวกรรมที่แม่นยำตั้งแต่ก่อนเริ่มก่อสร้าง บริษัท เอส เอส อินทีเกรชัน จำกัด ใช้เทคโนโลยี BIM 3 มิติ ตรวจจับจุดขัดแย้งเชิงพื้นที่ (Clash Detection) ระหว่างโครงสร้างหลักและแนวท่องานระบบ ช่วยลดปัญหาหน้างานและควบคุมงบประมาณได้อย่างมีประสิทธิภาพสูงสุด
+            การประสานงานวิศวกรรมที่แม่นยำตั้งแต่ก่อนเริ่มก่อสร้าง บริษัท เอส เอส อินทีเกรชัน จำกัด ใช้เทคโนโลยี BIM 3
+            มิติ ตรวจจับจุดขัดแย้งเชิงพื้นที่ (Clash Detection) ระหว่างโครงสร้างหลักและแนวท่องานระบบ
+            ช่วยลดปัญหาหน้างานและควบคุมงบประมาณได้อย่างมีประสิทธิภาพสูงสุด
           </p>
 
           <div class="spec-items-grid">
             <div class="spec-item-row">
               <div class="spec-icon-box">
-                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
                   <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
                   <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
                 </svg>
               </div>
               <div class="spec-text-group">
                 <div class="spec-item-title">BIM Clash Detection 100%</div>
-                <div class="spec-item-desc">ตรวจสอบจุดตัดขัดแย้งของท่อ รางสายไฟ และคานโครงสร้างคอนกรีตก่อนติดตั้งจริง</div>
+                <div class="spec-item-desc">ตรวจสอบจุดตัดขัดแย้งของท่อ รางสายไฟ และคานโครงสร้างคอนกรีตก่อนติดตั้งจริง
+                </div>
               </div>
             </div>
             <div class="spec-item-row">
               <div class="spec-icon-box">
-                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
                   <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
                   <line x1="3" y1="9" x2="21" y2="9"></line>
                   <line x1="9" y1="21" x2="9" y2="9"></line>
@@ -1389,14 +1585,15 @@
               </div>
               <div class="spec-text-group">
                 <div class="spec-item-title">Building Coordination & Envelope</div>
-                <div class="spec-item-desc">จัดวางแนวท่อทางดิ่ง ช่องเซอร์วิส (Shaft) และแผงกระจายไฟสอดคล้องกับสถาปัตยกรรม</div>
+                <div class="spec-item-desc">จัดวางแนวท่อทางดิ่ง ช่องเซอร์วิส (Shaft)
+                  และแผงกระจายไฟสอดคล้องกับสถาปัตยกรรม</div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- PHASE 2: MEP INTERIOR SYSTEMS (Frames 101-200) -->
+      <!-- PHASE 2: MEP INTERIOR SYSTEMS (Frames 153.1-153.599) -->
       <section id="phase-sec-2" class="service-phase-section">
         <div class="spec-sheet-card">
           <div class="spec-sheet-top">
@@ -1407,48 +1604,55 @@
           <h2 class="spec-title">วิศวกรรมระบบประกอบอาคาร MEP</h2>
           <div class="spec-subtitle-en">Mechanical, Electrical, Plumbing & HVAC Infrastructure</div>
           <p class="spec-description">
-            มองทะลุโครงสร้างอาคารสู่งานระบบท่อและสายไฟที่สมบูรณ์แบบ ออกแบบ จัดหา ติดตั้ง และทดสอบระบบไฟฟ้ากำลัง HV/LV, ระบบปรับอากาศ Chiller/HVAC, ระบบสุขาภิบาล และระบบดับเพลิงอัตโนมัติตามมาตรฐาน วสท. และ NFPA
+            มองทะลุโครงสร้างอาคารสู่งานระบบท่อและสายไฟที่สมบูรณ์แบบ ออกแบบ จัดหา ติดตั้ง และทดสอบระบบไฟฟ้ากำลัง HV/LV,
+            ระบบปรับอากาศ Chiller/HVAC, ระบบสุขาภิบาล และระบบดับเพลิงอัตโนมัติตามมาตรฐาน วสท. และ NFPA
           </p>
 
           <div class="spec-items-grid">
             <div class="spec-item-row">
               <div class="spec-icon-box">
-                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
                   <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
                 </svg>
               </div>
               <div class="spec-text-group">
                 <div class="spec-item-title">ระบบไฟฟ้าแรงสูง-แรงต่ำ & ตู้สวิตช์บอร์ด MDB</div>
-                <div class="spec-item-desc">จ่ายกระแสไฟฟ้า 3-Phase 415V/230V รางเดินสาย Cable Tray หม้อแปลง และระบบเครื่องกำเนิดไฟฟ้าสำรอง</div>
+                <div class="spec-item-desc">จ่ายกระแสไฟฟ้า 3-Phase 415V/230V รางเดินสาย Cable Tray หม้อแปลง
+                  และระบบเครื่องกำเนิดไฟฟ้าสำรอง</div>
               </div>
             </div>
             <div class="spec-item-row">
               <div class="spec-icon-box">
-                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
                   <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
                 </svg>
               </div>
               <div class="spec-text-group">
                 <div class="spec-item-title">ระบบปรับอากาศ HVAC & ท่อน้ำเย็น Chiller</div>
-                <div class="spec-item-desc">ควบคุมอุณหภูมิและความชื้นแม่นยำ พร้อมระบบกรองอากาศมาตรฐานห้องผ่าตัดและห้องสะอาด</div>
+                <div class="spec-item-desc">ควบคุมอุณหภูมิและความชื้นแม่นยำ
+                  พร้อมระบบกรองอากาศมาตรฐานห้องผ่าตัดและห้องสะอาด</div>
               </div>
             </div>
             <div class="spec-item-row">
               <div class="spec-icon-box">
-                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
                   <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
                 </svg>
               </div>
               <div class="spec-text-group">
                 <div class="spec-item-title">ระบบสุขาภิบาล และระบบดับเพลิง Sprinkler</div>
-                <div class="spec-item-desc">ท่อจ่ายน้ำดี บำบัดน้ำเสีย ปั๊มดับเพลิง Fire Pump และหัวกระจายน้ำอัตโนมัติตามมาตรฐาน NFPA 13</div>
+                <div class="spec-item-desc">ท่อจ่ายน้ำดี บำบัดน้ำเสีย ปั๊มดับเพลิง Fire Pump
+                  และหัวกระจายน้ำอัตโนมัติตามมาตรฐาน NFPA 13</div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- PHASE 3: TOTAL SECURITY & CCTV (Frames 201-300) -->
+      <!-- PHASE 3: TOTAL SECURITY & CCTV (Frames 154-300) -->
       <section id="phase-sec-3" class="service-phase-section">
         <div class="spec-sheet-card">
           <div class="spec-sheet-top">
@@ -1459,43 +1663,51 @@
           <h2 class="spec-title">ระบบความปลอดภัย และกล้องวงจรปิด AI</h2>
           <div class="spec-subtitle-en">AI Surveillance, Access Control & 24/7 Security Operations</div>
           <p class="spec-description">
-            ยกระดับความปลอดภัยของอาคารด้วยเทคโนโลยีอัจฉริยะ ระบบกล้องวงจรปิด AI CCTV 4K วิเคราะห์พฤติกรรม ตรวจจับผู้บุกรุกและป้ายทะเบียน พร้อมระบบ Access Control สแกนใบหน้าความเร็วสูง และระบบแจ้งเตือนอัคคีภัยระบุตำแหน่ง เชื่อมโยงศูนย์ควบคุมความปลอดภัย 24 ชั่วโมง
+            ยกระดับความปลอดภัยของอาคารด้วยเทคโนโลยีอัจฉริยะ ระบบกล้องวงจรปิด AI CCTV 4K วิเคราะห์พฤติกรรม
+            ตรวจจับผู้บุกรุกและป้ายทะเบียน พร้อมระบบ Access Control สแกนใบหน้าความเร็วสูง
+            และระบบแจ้งเตือนอัคคีภัยระบุตำแหน่ง เชื่อมโยงศูนย์ควบคุมความปลอดภัย 24 ชั่วโมง
           </p>
 
           <div class="spec-items-grid">
             <div class="spec-item-row">
               <div class="spec-icon-box">
-                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
                   <path d="M23 7l-7 5 7 5V7z"></path>
                   <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
                 </svg>
               </div>
               <div class="spec-text-group">
                 <div class="spec-item-title">กล้องวงจรปิด AI CCTV 4K Ultra HD</div>
-                <div class="spec-item-desc">ตรวจจับความเคลื่อนไหวอัจฉริยะ คมชัดทุกสภาพแสง พร้อมระบบวิเคราะห์ภาพแบบเรียลไทม์</div>
+                <div class="spec-item-desc">ตรวจจับความเคลื่อนไหวอัจฉริยะ คมชัดทุกสภาพแสง
+                  พร้อมระบบวิเคราะห์ภาพแบบเรียลไทม์</div>
               </div>
             </div>
             <div class="spec-item-row">
               <div class="spec-icon-box">
-                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
                   <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
                 </svg>
               </div>
               <div class="spec-text-group">
                 <div class="spec-item-title">ระบบควบคุมการเข้า-ออก (Access Control)</div>
-                <div class="spec-item-desc">สแกนใบหน้าและบัตรสมาร์ทการ์ดความเร็วสูง &lt; 0.2 วินาที เชื่อมโยงระบบกั้นทางเข้า-ออก</div>
+                <div class="spec-item-desc">สแกนใบหน้าและบัตรสมาร์ทการ์ดความเร็วสูง &lt; 0.2 วินาที
+                  เชื่อมโยงระบบกั้นทางเข้า-ออก</div>
               </div>
             </div>
             <div class="spec-item-row">
               <div class="spec-icon-box">
-                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="spec-icon-svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
                   <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
                   <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
                 </svg>
               </div>
               <div class="spec-text-group">
                 <div class="spec-item-title">ระบบแจ้งเตือนอัคคีภัย (Addressable Fire Alarm)</div>
-                <div class="spec-item-desc">แจ้งพิกัดจุดเกิดเหตุอัตโนมัติ เชื่อมโยงระบบระบายควัน ดับเพลิง และเปิดประตูหนีไฟฉุกเฉิน</div>
+                <div class="spec-item-desc">แจ้งพิกัดจุดเกิดเหตุอัตโนมัติ เชื่อมโยงระบบระบายควัน ดับเพลิง
+                  และเปิดประตูหนีไฟฉุกเฉิน</div>
               </div>
             </div>
           </div>
@@ -1512,7 +1724,8 @@
         <span class="section-category-tag">CHRONOLOGICAL MILESTONES</span>
         <h2>เส้นทางความสำเร็จ</h2>
         <p>
-          ตลอดระยะเวลากว่าสองทศวรรษ บริษัท เอส เอส อินทีเกรชัน จำกัด มุ่งมั่นพัฒนาศักยภาพทีมวิศวกรและนำเทคโนโลยีใหม่ๆ มาเสริมสร้างความแข็งแกร่งให้งานระบบประกอบอาคาร
+          ตลอดระยะเวลากว่าสองทศวรรษ บริษัท เอส เอส อินทีเกรชัน จำกัด มุ่งมั่นพัฒนาศักยภาพทีมวิศวกรและนำเทคโนโลยีใหม่ๆ
+          มาเสริมสร้างความแข็งแกร่งให้งานระบบประกอบอาคาร
         </p>
       </div>
 
@@ -1526,7 +1739,8 @@
             <div class="timeline-year-tag tnum">พ.ศ. 2541 (1998)</div>
             <h3 class="timeline-milestone-title">จุดเริ่มต้นก่อตั้งบริษัท</h3>
             <p class="timeline-milestone-desc">
-              ก่อตั้งบริษัท เอส เอส อินทีเกรชัน จำกัด ด้วยทุนจดทะเบียนเริ่มต้น 1 ล้านบาท มุ่งเน้นการให้บริการด้านวิศวกรรมระบบไฟฟ้าสำหรับอาคารพาณิชย์และโรงงานอุตสาหกรรม
+              ก่อตั้งบริษัท เอส เอส อินทีเกรชัน จำกัด ด้วยทุนจดทะเบียนเริ่มต้น 1 ล้านบาท
+              มุ่งเน้นการให้บริการด้านวิศวกรรมระบบไฟฟ้าสำหรับอาคารพาณิชย์และโรงงานอุตสาหกรรม
             </p>
           </div>
         </div>
@@ -1538,7 +1752,8 @@
             <div class="timeline-year-tag tnum">พ.ศ. 2548 (2005)</div>
             <h3 class="timeline-milestone-title">ขยายขอบเขตสู่ระบบครบวงจร</h3>
             <p class="timeline-milestone-desc">
-              ขยายการให้บริการครอบคลุมระบบปรับอากาศและระบายอากาศ (HVAC) รวมถึงระบบสุขาภิบาลและดับเพลิงครบวงจร พร้อมเพิ่มทุนจดทะเบียนเป็น 5 ล้านบาท
+              ขยายการให้บริการครอบคลุมระบบปรับอากาศและระบายอากาศ (HVAC) รวมถึงระบบสุขาภิบาลและดับเพลิงครบวงจร
+              พร้อมเพิ่มทุนจดทะเบียนเป็น 5 ล้านบาท
             </p>
           </div>
         </div>
@@ -1550,7 +1765,8 @@
             <div class="timeline-year-tag tnum">พ.ศ. 2561 (2018)</div>
             <h3 class="timeline-milestone-title">ยุคแห่งนวัตกรรม & เทคโนโลยี BIM</h3>
             <p class="timeline-milestone-desc">
-              นำเทคโนโลยีแบบจำลองสารสนเทศอาคาร BIM 3 มิติ และระบบบริหารจัดการอาคารอัตโนมัติ (BAS/BMS) มาใช้ในขั้นตอนการออกแบบและประสานงานติดตั้ง เพื่อความแม่นยำระดับสากล
+              นำเทคโนโลยีแบบจำลองสารสนเทศอาคาร BIM 3 มิติ และระบบบริหารจัดการอาคารอัตโนมัติ (BAS/BMS)
+              มาใช้ในขั้นตอนการออกแบบและประสานงานติดตั้ง เพื่อความแม่นยำระดับสากล
             </p>
           </div>
         </div>
@@ -1562,7 +1778,8 @@
             <div class="timeline-year-tag tnum">ปัจจุบัน (2026)</div>
             <h3 class="timeline-milestone-title">ผู้นำวิศวกรรมระบบ MEP & AI CCTV</h3>
             <p class="timeline-milestone-desc">
-              ยืนหยัดด้วยทุนจดทะเบียน 50 ล้านบาท ทีมวิศวกรผู้เชี่ยวชาญ และผลงานมาตรฐานในโครงการระดับตติยภูมิของโรงพยาบาลชั้นนำ โรงแรม 5 ดาว และโรงงานระดับโลก
+              ยืนหยัดด้วยทุนจดทะเบียน 50 ล้านบาท ทีมวิศวกรผู้เชี่ยวชาญ
+              และผลงานมาตรฐานในโครงการระดับตติยภูมิของโรงพยาบาลชั้นนำ โรงแรม 5 ดาว และโรงงานระดับโลก
             </p>
           </div>
         </div>
@@ -1578,7 +1795,8 @@
         <span class="section-category-tag">VERIFIED TRACK RECORD</span>
         <h2>องค์กรชั้นนำที่ไว้วางใจ</h2>
         <p>
-          ความไว้วางใจจากลูกค้าในหลากหลายกลุ่มธุรกิจ ทั้งสถานพยาบาล โรงแรม ที่พักอาศัย สถาบันการเงิน และโรงงานอุตสาหกรรม สะท้อนถึงมาตรฐานการทำงานและคุณภาพที่ตรวจสอบได้
+          ความไว้วางใจจากลูกค้าในหลากหลายกลุ่มธุรกิจ ทั้งสถานพยาบาล โรงแรม ที่พักอาศัย สถาบันการเงิน และโรงงานอุตสาหกรรม
+          สะท้อนถึงมาตรฐานการทำงานและคุณภาพที่ตรวจสอบได้
         </p>
       </div>
 
@@ -1596,7 +1814,8 @@
 
         <!-- 1. Hospital -->
         <div class="client-card" data-category="hospital">
-          <img src="img/clients/Hospital/King_Chula_H.svg" alt="โรงพยาบาลจุฬาลงกรณ์ สภากาชาดไทย" class="client-logo-img">
+          <img src="img/clients/Hospital/King_Chula_H.svg" alt="โรงพยาบาลจุฬาลงกรณ์ สภากาชาดไทย"
+            class="client-logo-img">
           <div class="client-name-label">รพ.จุฬาลงกรณ์ สภากาชาดไทย</div>
           <div class="client-sector-tag">สถานพยาบาลระดับตติยภูมิ</div>
         </div>
@@ -1739,7 +1958,8 @@
               <div class="contact-text-wrap">
                 <span class="contact-label">สำนักงานใหญ่</span>
                 <span class="contact-value">
-                  40/14 อาคารบางนาทาวเวอร์ ซี หมู่ที่ 12 ถนนบางนา-ตราด กม. 6.5 ตำบลบางแก้ว อำเภอบางพลี จังหวัดสมุทรปราการ 10540
+                  40/14 อาคารบางนาทาวเวอร์ ซี หมู่ที่ 12 ถนนบางนา-ตราด กม. 6.5 ตำบลบางแก้ว อำเภอบางพลี
+                  จังหวัดสมุทรปราการ 10540
                 </span>
               </div>
             </div>
@@ -1763,7 +1983,9 @@
             <div class="contact-row">
               <div class="contact-icon-box">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
                 </svg>
               </div>
               <div class="contact-text-wrap">
@@ -1810,8 +2032,7 @@
           <div class="map-frame-box">
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.8489753577!2d100.6550!3d13.6660!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x311d61fc5bbfff45%3A0x7e79b84f0f5ed2c6!2zQmFuZ25hIFRvd2VyIEM!5e0!3m2!1sen!2sth!4v1234567890"
-              title="แผนที่ตั้ง บริษัท เอส เอส อินทีเกรชัน จำกัด อาคารบางนาทาวเวอร์ ซี"
-              loading="lazy"
+              title="แผนที่ตั้ง บริษัท เอส เอส อินทีเกรชัน จำกัด อาคารบางนาทาวเวอร์ ซี" loading="lazy"
               referrerpolicy="no-referrer-when-downgrade">
             </iframe>
             <div class="map-btn-row">
@@ -1827,7 +2048,8 @@
         <div class="quote-form-card">
           <h4>ขอใบเสนอราคา & ปรึกษางานระบบ</h4>
           <p>
-            กรอกข้อมูลรายละเอียดโครงการของท่านเพื่อให้ทีมวิศวกรของ SS Integration ติดต่อกลับพร้อมข้อเสนอและแผนงานเบื้องต้น
+            กรอกข้อมูลรายละเอียดโครงการของท่านเพื่อให้ทีมวิศวกรของ SS Integration
+            ติดต่อกลับพร้อมข้อเสนอและแผนงานเบื้องต้น
           </p>
 
           <form action="https://formsubmit.co/Estimate@ssintegration.co.th" method="POST">
@@ -1838,22 +2060,26 @@
 
             <div class="form-group" style="margin-bottom: 14px;">
               <label for="contact-org">ชื่อบริษัท / เจ้าของโครงการ</label>
-              <input type="text" id="contact-org" name="organization" class="form-control" placeholder="ชื่อหน่วยงานหรือองค์กร">
+              <input type="text" id="contact-org" name="organization" class="form-control"
+                placeholder="ชื่อหน่วยงานหรือองค์กร">
             </div>
 
             <div class="form-group" style="margin-bottom: 14px;">
               <label for="contact-phone">เบอร์โทรศัพท์ติดต่อ *</label>
-              <input type="tel" id="contact-phone" name="phone" class="form-control" required placeholder="08x-xxx-xxxx">
+              <input type="tel" id="contact-phone" name="phone" class="form-control" required
+                placeholder="08x-xxx-xxxx">
             </div>
 
             <div class="form-group" style="margin-bottom: 14px;">
               <label for="contact-email">อีเมล *</label>
-              <input type="email" id="contact-email" name="email" class="form-control" required placeholder="yourname@domain.com">
+              <input type="email" id="contact-email" name="email" class="form-control" required
+                placeholder="yourname@domain.com">
             </div>
 
             <div class="form-group" style="margin-bottom: 18px;">
               <label for="contact-detail">ขอบเขตงานหรือรายละเอียดโครงการ</label>
-              <textarea id="contact-detail" name="message" class="form-control" placeholder="ระบุประเภทงานที่ต้องการ (เช่น งานระบบไฟฟ้าแรงสูง, ชิลเลอร์, ดับเพลิง, กล้องวงจรปิด AI)"></textarea>
+              <textarea id="contact-detail" name="message" class="form-control"
+                placeholder="ระบุประเภทงานที่ต้องการ (เช่น งานระบบไฟฟ้าแรงสูง, ชิลเลอร์, ดับเพลิง, กล้องวงจรปิด AI)"></textarea>
             </div>
 
             <button type="submit" class="btn-form-submit">
@@ -1885,21 +2111,39 @@
 
   <!-- ==========================================================================
        CLIENT SCRIPT LOGIC
-       1. Asset Preloader & Sequence Configuration (300 Real Frames: img/background/1.png to 300.png)
+       1. Asset Preloader & Sequence Configuration (899 Real Frames: 1.png - 153.png, 153.1.png - 153.599.png, 154.png - 300.png)
        2. Lenis Smooth Inertia Scroll
        3. GSAP ScrollTrigger Sequence Scrub
        4. Client Filter Tab Logic
        ========================================================================== -->
   <script>
     /* ==========================================================================
-       IMAGE SEQUENCE CONFIGURATION (300 FRAMES)
+       IMAGE SEQUENCE CONFIGURATION (899 FRAMES)
+       Sequence:
+       - Phase 01: 1.png to 153.png (BIM & Architecture)
+       - Phase 02: 153.1.png to 153.599.png (MEP Interior Systems & Piping)
+       - Phase 03: 154.png to 300.png (AI CCTV & Facility Security)
        ========================================================================== */
+    const FRAME_PATHS = (() => {
+      const paths = [];
+      for (let i = 1; i <= 153; i++) {
+        paths.push(`img/background/${i}.png`);
+      }
+      for (let i = 1; i <= 599; i++) {
+        paths.push(`img/background/153.${i}.png`);
+      }
+      for (let i = 154; i <= 300; i++) {
+        paths.push(`img/background/${i}.png`);
+      }
+      return paths;
+    })();
+
     const CONFIG = {
-      totalFrames: 300,
-      
+      totalFrames: FRAME_PATHS.length,
+
       getFramePath: (index) => {
-        // Active workspace sequence: 1.png to 300.png
-        return `img/background/${index}.png`;
+        const idx = Math.max(1, Math.min(index, FRAME_PATHS.length));
+        return FRAME_PATHS[idx - 1];
       },
 
       scrubLag: 1.2
@@ -1955,8 +2199,26 @@
       const img = images[currentFrame];
       if (img && img.complete && img.naturalWidth > 0) {
         drawCover(img);
-      } else if (cachedImg) {
-        drawCover(cachedImg);
+      } else {
+        // Nearest neighbor search for smooth responsive scrubbing while assets load
+        let nearestImg = null;
+        for (let offset = 1; offset <= 40; offset++) {
+          const prev = images[currentFrame - offset];
+          if (prev && prev.complete && prev.naturalWidth > 0) {
+            nearestImg = prev;
+            break;
+          }
+          const next = images[currentFrame + offset];
+          if (next && next.complete && next.naturalWidth > 0) {
+            nearestImg = next;
+            break;
+          }
+        }
+        if (nearestImg) {
+          drawCover(nearestImg);
+        } else if (cachedImg) {
+          drawCover(cachedImg);
+        }
       }
     }
 
@@ -1997,6 +2259,9 @@
 
         img.onload = () => {
           images[i - 1] = img;
+          if (currentFrame === i - 1) {
+            renderFrame(currentFrame);
+          }
           checkProgress();
         };
         img.onerror = () => {
@@ -2061,7 +2326,7 @@
       const stepperDock = document.getElementById('stepper-dock');
       const frameTracker = { frame: 0 };
 
-      // Scrub the 300 frames image sequence strictly across the 3 x 150vh sections
+      // Scrub the 899 frames image sequence strictly across the 3 x 150vh sections
       gsap.to(frameTracker, {
         frame: CONFIG.totalFrames - 1,
         ease: 'none',
@@ -2177,4 +2442,5 @@
     });
   </script>
 </body>
+
 </html>
