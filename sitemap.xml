@@ -1,76 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-    xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://ssintegration.co.th/</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/en/</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/about.html</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/about.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/about.html" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/en/about.html</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/about.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/about.html" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/service.html</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/service.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/service.html" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/en/service.html</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/service.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/service.html" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/project.html</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/project.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/project.html" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/en/project.html</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/project.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/project.html" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/contact.html</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/contact.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/contact.html" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/en/contact.html</loc>
-        <lastmod>2026-08-20</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/contact.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/contact.html" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/profile.html</loc>
-        <lastmod>2026-08-26</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/profile.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/profile.html" />
-    </url>
-    <url>
-        <loc>https://ssintegration.co.th/en/profile.html</loc>
-        <lastmod>2026-08-26</lastmod>
-        <xhtml:link rel="alternate" hreflang="th" href="https://ssintegration.co.th/profile.html" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/profile.html" />
+        <lastmod>2027-01-01</lastmod>
     </url>
 </urlset>
