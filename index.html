@@ -6,6 +6,9 @@
 <title>SS Integration | วิศวกรรมระบบประกอบอาคาร MEP และ AI CCTV</title>
 <meta name="description" content="บริษัท เอส เอส อินทีเกรชัน จำกัด (SS Integration Co., Ltd.) ทุนจดทะเบียน 50 ล้านบาท ก่อตั้ง พ.ศ. 2541 ผู้เชี่ยวชาญงานวิศวกรรมระบบประกอบอาคารครบวงจร ไฟฟ้า ปรับอากาศ สุขาภิบาล ดับเพลิง และระบบกล้องวงจรปิด AI CCTV พร้อมแบบจำลอง BIM 3D">
 <link rel="canonical" href="https://ssintegration.co.th/">
+<link rel="alternate" hreflang="th" href="https://ssintegration.co.th/">
+<link rel="alternate" hreflang="en" href="https://ssintegration.co.th/en/">
+<link rel="alternate" hreflang="x-default" href="https://ssintegration.co.th/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="th_TH">
 <meta property="og:site_name" content="SS Integration">
@@ -20,189 +23,7 @@
 <link rel="icon" href="img/SSI.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="img/background/1.webp" fetchpriority="high">
 <script>document.documentElement.classList.add('js')</script>
-<style>
-/* Typeface: LINE Seed Sans TH, SIL Open Font License 1.1 (fonts/line-seed/LICENSE.txt) */
-@font-face{font-family:Seed;font-weight:400;font-display:swap;src:url(fonts/line-seed/thai-400.woff2) format('woff2');unicode-range:U+E01-E3A,U+E3F-E5B,U+200B-200D}
-@font-face{font-family:Seed;font-weight:700;font-display:swap;src:url(fonts/line-seed/thai-700.woff2) format('woff2');unicode-range:U+E01-E3A,U+E3F-E5B,U+200B-200D}
-@font-face{font-family:Seed;font-weight:400;font-display:swap;src:url(fonts/line-seed/latin-400.woff2) format('woff2');unicode-range:U+20-7E,U+A0-FF,U+2013-2014,U+2018-201D,U+2026,U+20AC,U+2212}
-@font-face{font-family:Seed;font-weight:700;font-display:swap;src:url(fonts/line-seed/latin-700.woff2) format('woff2');unicode-range:U+20-7E,U+A0-FF,U+2013-2014,U+2018-201D,U+2026,U+20AC,U+2212}
-
-/* Colours are taken from the footage: wall paint, concrete, screen glass, board white, lamp light */
-:root{--paint:#2b3133;--glass:#14222a;--concrete:#b9bab8;--board:#e9e9e7;--blue:#076abb;--soft:#4c5659;--head:76px;--pad:clamp(20px,5vw,96px)}
-@media (min-aspect-ratio:16/10) and (min-width:900px){:root{--pad:9.6vw}} /* keeps header and captions inside the screens' frames */
-*{box-sizing:border-box;min-width:0}
-html{color-scheme:light;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--concrete);color:var(--paint);font:400 16px/1.65 Seed,'Noto Sans Thai','Leelawadee UI',Thonburi,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
-h1,h2,h3{font-weight:700;line-height:1.38}
-a{color:inherit}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
-:focus-visible{outline:2px solid currentColor;outline-offset:4px}
-::selection{background:var(--blue);color:#fff}
-.go{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 26px;background:var(--blue);color:#fff;border:0;border-radius:3px;font-weight:700;text-decoration:none;transition:background .2s}
-.go:hover{background:#05518f}
-
-/* Header: lettering only, light over the film and dark over white surfaces */
-.head{position:fixed;inset:0 0 auto;z-index:30;height:var(--head);padding-inline:var(--pad);display:flex;align-items:center;gap:clamp(18px,2.6vw,42px);color:#fff;transition:color .35s}
-.head::before{content:"";position:absolute;inset:0 0 -50px;z-index:-1;background:linear-gradient(#14222ab8,#14222a5c 52%,#14222a00);pointer-events:none;transition:opacity .35s}
-.head.ink{color:var(--paint)}.head.ink::before{opacity:0}
-.head.solid::before{opacity:1;bottom:0;background:#e9e9e7f5}
-.logo{margin-right:auto;display:block}
-.logo img{display:block;height:36px;width:auto;filter:brightness(0) invert(1);transition:filter .35s}.ink .logo img{filter:none}
-.nav{display:flex;gap:clamp(18px,2.4vw,40px)}
-.nav a{padding:12px 0;font-weight:700;font-size:15.5px;text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:border-color .2s}
-.nav a:hover,.nav a[aria-current]{border-color:currentColor}
-.menu{display:none}
-
-/* Film */
-.film{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;overflow:hidden;background:var(--concrete)}
-.film>canvas,.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.shade{position:absolute;inset:auto 0 0;height:56%;background:linear-gradient(#14222a00,#14222ad9);pointer-events:none}
-.on-set{position:absolute;left:0;top:0;transform-origin:0 0;backface-visibility:hidden}
-.js .on-set,.js .cap,.js .tags,.js .sys{opacity:0;pointer-events:none}
-.js .live{pointer-events:auto}
-.track{position:relative;pointer-events:none}.track i{position:absolute;left:0;width:1px;height:1px}
-.flow{position:relative;z-index:10}
-
-/* Painted on concrete */
-.paint{mix-blend-mode:multiply;color:#2e3537;font-weight:700;line-height:1.4;letter-spacing:-.01em;white-space:nowrap}
-.paint h1,.paint h2{font-size:inherit;line-height:inherit}
-
-/* Captions on the floor of the shot */
-.cap{position:absolute;left:var(--pad);bottom:clamp(28px,6vh,68px);width:min(560px,100% - 2*var(--pad));color:#fff}
-.cap p{font-size:clamp(16px,1.2vw,19px)}
-.cap p{text-wrap:pretty}
-.cap .go{margin-top:20px}
-.cap ul{display:none}
-
-/* Labels wired to objects in the shot */
-.tags{position:absolute;inset:0;color:#fff}
-.tags svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:1.3}
-.tags circle{fill:#fff;stroke:none}
-.tag{position:absolute;width:min(25vw,400px)}
-.tag h3{font-size:clamp(16px,1.35vw,22px);line-height:1.5}
-.tag p{font-size:clamp(14px,1vw,16px);line-height:1.6;color:#e9eeee}
-.tag h2{font-size:clamp(24px,2.5vw,42px)}
-#bimTags .tag{width:auto;max-width:15em;text-shadow:0 0 14px #14222a,0 1px 5px #14222ab0}
-.blur{position:absolute;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);background:#7e8184c9;-webkit-mask:radial-gradient(closest-side,#000 70%,#0000);mask:radial-gradient(closest-side,#000 70%,#0000)}
-.vig{position:absolute;inset:0;background:linear-gradient(#23282bd6,#23282b00 36%,#23282b00 60%,#23282be0)}
-
-/* Screens: sized to the visible part of each surface, so text never leaves it */
-.screen{container-type:size;overflow:hidden}
-#mepS{color:#f0f3f3;padding:10cqh 5.5cqw 0;background:linear-gradient(#0f1416d9 72%,#0f141600)}
-#mepS h2{font-size:clamp(19px,min(5.4cqw,14cqh),56px)}
-#mepS li{font-size:clamp(14px,min(2.9cqw,7.8cqh),28px);line-height:1.66;color:#dbe1e2}
-#mepS ul{margin-top:1.2cqh}
-
-#tlS{color:#fff}
-#tlS::before{content:"";position:absolute;inset:26% 0 0;background:linear-gradient(#14222a00,#14222ad4 52%,#14222af5)}
-#tlS h2{position:absolute;left:4.5cqw;top:5cqh;font-size:clamp(20px,2.6cqw,34px);text-shadow:0 1px 14px #14222aa0}
-.steps li{position:absolute;left:4.5cqw;right:4.5cqw;bottom:17cqh;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4.5cqw;align-items:end;opacity:0;transition:opacity .35s}
-.steps li.on{opacity:1}
-.year{font-size:clamp(76px,min(16cqw,30cqh),250px);font-weight:700;line-height:1.05;letter-spacing:-.045em;margin-left:-.05em}
-.year.th{font-size:clamp(54px,min(10.5cqw,21cqh),160px);line-height:1.5;letter-spacing:-.02em;margin-bottom:-.18em}
-.steps h3{font-size:clamp(18px,2.1cqw,30px)}
-.steps p{font-size:clamp(14.5px,1.25cqw,18px);max-width:56ch;color:#e6ecec}
-.years{position:absolute;left:4.5cqw;right:4.5cqw;bottom:3.6cqh;display:grid;grid-template-columns:repeat(4,1fr)}
-.years button{position:relative;min-height:46px;padding:0;text-align:left;background:none;border:0;border-top:2px solid #ffffff52;font-weight:700;font-size:clamp(14px,1.15cqw,17px);color:#d5dddd}
-.years button::before{content:"";position:absolute;inset:-2px 0 auto;height:2px;background:#fff;transform:scaleX(var(--f,0));transform-origin:0 0}
-.years .on{color:#fff}
-
-
-/* Three systems on the opened wall, one at a time */
-.sys{position:absolute;inset:auto 0 0;padding:22vh var(--pad) clamp(14px,3vh,30px);color:#fff;background:linear-gradient(#14222a00,#14222ad0 38%,#14222af2 70%)}
-.sys ol{display:grid}
-.sys ol>li{grid-area:1/1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,2.35fr);gap:3vw;align-items:end;opacity:0;transition:opacity .3s}
-.sys ol>li.on{opacity:1}
-.sys h2{font-size:clamp(24px,min(2.3vw,5vh),44px);line-height:1.38}
-.sys ul{columns:3;column-gap:2.4vw;font-size:clamp(14px,min(1.12vw,2.3vh),19px);line-height:1.45}
-.sys ul li{break-inside:avoid;padding:min(.5vh,5px) 0}
-.sys .years{position:static;margin-top:2.4vh}
-#sysB{grid-template-columns:repeat(3,1fr)}
-#exp{padding-bottom:clamp(28px,6vh,68px)}
-#exp ul{columns:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4vw;margin-top:2.4vh}
-#exp li{padding:1.6vh 0 0;border-top:2px solid #ffffff70}
-#exp h3{font-size:clamp(16px,1.35vw,23px);line-height:1.45;text-wrap:balance}
-#exp p{margin-top:4px;font-size:clamp(14px,1.05vw,17px);line-height:1.55;color:#e6ecec;text-wrap:pretty}
-.call .tag{left:0;top:0;width:auto;max-width:none;white-space:nowrap;padding:0 2px 5px;font-weight:700;font-size:clamp(14px,1.2vw,20px);line-height:1.4;transition:opacity .25s;text-shadow:0 0 12px #14222a,0 1px 4px #14222ac0}
-.call .tag.off{opacity:0}
-.call.ink{color:var(--paint)}.call.ink .tag{text-shadow:none}.call.ink svg{stroke:var(--paint)}.call.ink circle{fill:var(--paint)}
-#capTeam{width:min(640px,100% - 2*var(--pad))}#capTeam h2{font-size:clamp(24px,2.5vw,44px);margin-bottom:8px}
-
-#clS{mix-blend-mode:multiply;padding:3.4cqh 4cqw 3cqh;display:grid;grid-template-rows:auto auto minmax(0,1fr)}
-#clS h2{color:var(--blue);font-size:clamp(24px,min(3.5cqw,7cqh),56px);line-height:1.4}
-.tabs{display:flex;flex-wrap:wrap;gap:0 2.4cqw}
-.tabs button{min-height:44px;padding:0;background:none;border:0;font-weight:700;font-size:clamp(14px,1.2cqw,18px);color:var(--soft)}
-.tabs button span{border-bottom:2px solid transparent;padding-bottom:4px}
-.tabs button:hover{color:var(--blue)}.tabs [aria-pressed=true]{color:var(--blue)}.tabs [aria-pressed=true] span{border-color:var(--blue)}
-.logos{display:grid;grid-template-columns:repeat(var(--c,7),minmax(0,1fr));grid-template-rows:repeat(var(--r,6),minmax(0,1fr));gap:2.4cqh 3cqw;margin-top:1.8cqh}
-.logos li{position:relative;min-height:0}.logos li[hidden]{display:none}
-.logos img{position:absolute;inset:0;margin:auto;width:100%;height:100%;max-width:210px;max-height:104px;object-fit:contain}
-.logos img:is([src*="ride" i],[src*="huket" i]){filter:brightness(.72) contrast(2.6)} /* very pale originals, deepened but still in colour */
-
-#coS{padding:3cqh 6cqw;display:grid;grid-template-columns:1fr 1.12fr;gap:6.5cqw;align-items:center}
-#coS h2{font-size:clamp(24px,min(3.5cqw,7cqh),54px)}
-#coS .lead{margin-top:1.6cqh;color:var(--soft);font-size:clamp(15px,1.45cqw,20px)}
-#coS .tel{display:inline-block;margin-top:2.6cqh;font-weight:700;font-size:clamp(20px,2.1cqw,32px);text-decoration:none;border-bottom:2px solid var(--blue)}
-form{display:grid;gap:min(2.4cqh,20px)}
-.f{position:relative}
-label{display:block;font-size:14px;line-height:1.5;color:var(--soft)}
-input,textarea{display:block;width:100%;height:clamp(34px,5.6cqh,46px);padding:2px 0;background:none;border:0;border-bottom:1.5px solid #7c878a;border-radius:0;font-size:17px;resize:none}
-textarea{height:clamp(42px,9cqh,80px);line-height:1.5}
-input:focus,textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 1px 0 var(--blue)}
-form .go{justify-self:start;margin-top:4px}
-
-.scrub{position:absolute;inset:auto 0 0;height:3px;background:#fff;transform-origin:0 0;transform:scaleX(0);opacity:.85}
-.count{position:absolute;right:var(--pad);bottom:16px;background:var(--glass);color:#fff;padding:3px 10px;font-size:14px}
-
-/* After the camera goes into the monitor */
-.office{background:#e9e7e5;padding:calc(var(--head) + 9vh) var(--pad) clamp(56px,9vh,110px)}
-.in{max-width:1500px;margin-inline:auto;display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(36px,6vw,110px);align-items:stretch}
-.office h2{font-size:clamp(26px,2.9vw,46px)}
-.office dl{margin-top:28px;display:grid;gap:18px}
-.office dt{font-size:14.5px;color:var(--soft)}.office dd{font-weight:700}
-.office dd a{text-underline-offset:5px;text-decoration-color:var(--blue);overflow-wrap:anywhere}
-.map{display:flex;flex-direction:column;min-height:440px;background:#d9d8d5}
-.map iframe{flex:1;width:100%;border:0;display:block}
-.map a{padding:14px 0 0;background:#e9e7e5;font-weight:700;text-underline-offset:5px;text-decoration-color:var(--blue)}
-.foot{background:var(--blue);color:#fff;padding:clamp(44px,7vh,80px) var(--pad) 30px}
-.foot .in{gap:24px 60px;align-items:end}
-.foot strong{font-size:clamp(20px,1.9vw,30px);line-height:1.45;display:block}
-.foot ul{display:flex;flex-wrap:wrap;gap:0 30px;justify-content:flex-end}.foot li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.foot li a:hover{text-decoration:underline;text-underline-offset:6px}
-.foot .legal{grid-column:1/-1;color:#e8f2fa;font-size:14.5px}
-
-/* Upright screens: the camera is reframed onto the surface, captions carry the detail */
-.narrow{--head:64px}
-.narrow .logo img{height:30px}
-.narrow .menu{display:grid;place-items:center;width:44px;height:44px;margin-right:-10px;background:none;border:0}
-.menu svg{width:26px;stroke:currentColor;stroke-width:2;fill:none}
-.narrow .nav{position:absolute;inset:0 0 auto;padding:var(--head) var(--pad) 18px;background:var(--glass);color:#fff;flex-direction:column;gap:0;z-index:-1;visibility:hidden;opacity:0;transition:.2s}
-.narrow .nav.open{visibility:visible;opacity:1}.narrow .open~.menu,.narrow .head:has(.open){color:#fff}.narrow .head:has(.open) .logo img{filter:brightness(0) invert(1)}
-.narrow .nav a{font-size:18px;padding:14px 0}
-.narrow .tag:not(.title),.narrow #bimTags,.narrow .call,.narrow .tags svg{display:none}
-.narrow .tag.title{left:var(--pad)!important;top:calc(var(--head) + 14px)!important;width:auto}
-.narrow .cap ul{display:grid;gap:8px}.narrow .cap li{font-weight:700}
-.narrow .cap li p{font-weight:400;font-size:14.5px}
-.narrow #capBim p{font-size:15.5px}
-.narrow .sys{padding-top:14vh}.narrow .sys ol>li{grid-template-columns:minmax(0,1fr);gap:8px}.narrow .sys ul{columns:2;column-gap:16px;font-size:13.5px}.narrow .sys .years{margin-top:12px}.narrow .years button{font-size:13px;line-height:1.35;padding:6px 6px 0 0;vertical-align:top}
-.narrow #exp ul{grid-template-columns:minmax(0,1fr);gap:10px}.narrow #exp li{padding-top:8px;border-width:1px}.narrow #exp p{margin:0}
-.narrow .steps li{grid-template-columns:minmax(0,1fr);gap:4px;bottom:76px}
-.narrow .years{bottom:14px}
-.narrow #clS{padding:14px 18px}.narrow .tabs{gap:0 18px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-18px}.narrow .tabs button{flex:none}
-.narrow .tabs [data-cat=all]{display:none}
-.narrow #coS{grid-template-columns:minmax(0,1fr);gap:16px;padding:8px 22px;align-content:center}.narrow #coS .lead{display:none}.narrow #coS .tel{margin-top:4px}
-.narrow form{gap:10px}
-.narrow .in{grid-template-columns:minmax(0,1fr)}.narrow .foot ul{justify-content:flex-start}
-
-/* Without JavaScript the page is an ordinary document */
-html:not(.js) :is(.film,.on-set,.cap,.tags,.tag,.steps li,.years,.poster){position:static}
-html:not(.js) :is(canvas,.track,.shade,.blur,.vig,.tags svg,.years,.scrub,.menu){display:none}
-html:not(.js) .film{height:auto;overflow:visible}
-html:not(.js) .screen{container-type:inline-size;padding:40px var(--pad)}
-html:not(.js) .sys{position:static}html:not(.js) .sys ol{display:block}html:not(.js) .sys ol>li{opacity:1;margin-bottom:32px}
-html:not(.js) :is(#mepS,#tlS,.cap,.tags){background:var(--glass)}html:not(.js) :is(.cap,.tags,.on-set){width:auto;padding:32px var(--pad)}
-html:not(.js) .paint{white-space:normal;font-size:40px}html:not(.js) .steps li{opacity:1}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
-</style>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <header class="head" id="head">
@@ -210,7 +31,8 @@ html:not(.js) .paint{white-space:normal;font-size:40px}html:not(.js) .steps li{o
   <nav class="nav" id="nav" aria-label="เมนูหลัก">
     <a href="#systems">งานระบบ</a><a href="#timeline">เส้นทางความสำเร็จ</a><a href="#clients">ลูกค้าที่ไว้วางใจ</a><a href="#contact">ขอใบเสนอราคา</a>
   </nav>
-  <button class="menu" type="button" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+  <a class="lang" href="en/index.html" lang="en" hreflang="en">EN</a>
+  <button class="menu" type="button" aria-label="เปิดเมนู" data-open="เปิดเมนู" data-close="ปิดเมนู" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
 </header>
 
 <main id="top">
@@ -285,48 +107,48 @@ html:not(.js) .paint{white-space:normal;font-size:40px}html:not(.js) .steps li{o
   <section class="on-set screen" id="clS"><h2>องค์กรชั้นนำที่ไว้วางใจ</h2>
     <div class="tabs" role="group" aria-label="กรองตามประเภทธุรกิจ"><button type="button" data-cat="all" aria-pressed="true"><span>ทั้งหมด</span></button><button type="button" data-cat="hospital" aria-pressed="false"><span>โรงพยาบาลและสาธารณสุข</span></button><button type="button" data-cat="hospitality" aria-pressed="false"><span>โรงแรมและคอนโดมิเนียม</span></button><button type="button" data-cat="tech" aria-pressed="false"><span>เทคโนโลยีและอุตสาหกรรม</span></button><button type="button" data-cat="consumer" aria-pressed="false"><span>การเงิน พลังงาน และสถาบัน</span></button></div>
     <ul class="logos" id="logos">
-      <li data-cat="hospital" title="รพ.จุฬาลงกรณ์ สภากาชาดไทย"><img src="img/clients/Hospital/King_Chula_H.svg" alt="รพ.จุฬาลงกรณ์ สภากาชาดไทย" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลศิริราช"><img src="img/clients/Hospital/Siriraj_H.jpg" alt="โรงพยาบาลศิริราช" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพ (BDMS)"><img src="img/clients/Hospital/Bangkok_H.svg" alt="โรงพยาบาลกรุงเทพ (BDMS)" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพเชียงใหม่"><img src="img/clients/Hospital/BangkokCM_H.svg" alt="โรงพยาบาลกรุงเทพเชียงใหม่" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพราชสีมา"><img src="img/clients/Hospital/BangkokRCSM_H.svg" alt="โรงพยาบาลกรุงเทพราชสีมา" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพตราด"><img src="img/clients/Hospital/BangkokT_H.svg" alt="โรงพยาบาลกรุงเทพตราด" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพระยอง"><img src="img/clients/Hospital/BangkokRY_H.webp" alt="โรงพยาบาลกรุงเทพระยอง" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาล บีเอ็นเอช (BNH)"><img src="img/clients/Hospital/BNH_H.svg" alt="โรงพยาบาล บีเอ็นเอช (BNH)" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลพระรามเก้า"><img src="img/clients/Hospital/Praram9_H.png" alt="โรงพยาบาลพระรามเก้า" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลพริ้นซ์ สุวรรณภูมิ"><img src="img/clients/Hospital/PrinceSVNBH_H.png" alt="โรงพยาบาลพริ้นซ์ สุวรรณภูมิ" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลรวมใจรักษ์"><img src="img/clients/Hospital/RJRH_H.svg" alt="โรงพยาบาลรวมใจรักษ์" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลบางโพ"><img src="img/clients/Hospital/Bangpo_H.webp" alt="โรงพยาบาลบางโพ" loading="lazy"></li>
-      <li data-cat="hospital" title="เครือโรงพยาบาลธนบุรี"><img src="img/clients/Hospital/Thonburi_H.svg" alt="เครือโรงพยาบาลธนบุรี" loading="lazy"></li>
-      <li data-cat="hospital" title="โรงพยาบาลธนบุรีบำรุงเมือง"><img src="img/clients/Hospital/ThonburiBRM_H.svg" alt="โรงพยาบาลธนบุรีบำรุงเมือง" loading="lazy"></li>
-      <li data-cat="hospitality" title="Marriott Hotel"><img src="img/clients/Resident/Marriott Hotel.jpg" alt="Marriott Hotel" loading="lazy"></li>
-      <li data-cat="hospitality" title="Best Western Hotel"><img src="img/clients/Resident/Best_western.png" alt="Best Western Hotel" loading="lazy"></li>
-      <li data-cat="hospitality" title="Best Western Plus Hotel"><img src="img/clients/Resident/Best_westernDM.png" alt="Best Western Plus Hotel" loading="lazy"></li>
-      <li data-cat="hospitality" title="Bangna Pride Residence"><img src="img/clients/Resident/Bangna_Pride.jpg" alt="Bangna Pride Residence" loading="lazy"></li>
-      <li data-cat="hospitality" title="RPM Residence"><img src="img/clients/Resident/RPM.png" alt="RPM Residence" loading="lazy"></li>
-      <li data-cat="hospitality" title="Woodland Resort"><img src="img/clients/Resident/Woodland.png" alt="Woodland Resort" loading="lazy"></li>
-      <li data-cat="hospitality" title="Oakwood Suites & Residence"><img src="img/clients/Condo/Oakwood.jpg" alt="Oakwood Suites & Residence" loading="lazy"></li>
-      <li data-cat="hospitality" title="Trapezo สุขุมวิท 49"><img src="img/clients/Condo/TRAPEZO.webp" alt="Trapezo สุขุมวิท 49" loading="lazy"></li>
-      <li data-cat="hospitality" title="บ้านบรรณวรรณ คอนโดมิเนียม"><img src="img/clients/Condo/BAANBANNAWAN.png" alt="บ้านบรรณวรรณ คอนโดมิเนียม" loading="lazy"></li>
-      <li data-cat="tech" title="Pfizer Thailand"><img src="img/clients/Tech/Pfizer.svg" alt="Pfizer Thailand" loading="lazy"></li>
-      <li data-cat="tech" title="Ansell Thailand"><img src="img/clients/Tech/Ansell.svg" alt="Ansell Thailand" loading="lazy"></li>
-      <li data-cat="tech" title="บริษัท โทรคมนาคมแห่งชาติ (NT)"><img src="img/clients/Tech/TOT.svg" alt="บริษัท โทรคมนาคมแห่งชาติ (NT)" loading="lazy"></li>
-      <li data-cat="tech" title="Telecom Asia"><img src="img/clients/Tech/Telecom-Asia.png" alt="Telecom Asia" loading="lazy"></li>
-      <li data-cat="tech" title="EnerQ"><img src="img/clients/Tech/EnerQ.png" alt="EnerQ" loading="lazy"></li>
-      <li data-cat="tech" title="Thai Hospital Service (THS)"><img src="img/clients/Tech/THS.svg" alt="Thai Hospital Service (THS)" loading="lazy"></li>
-      <li data-cat="tech" title="idsMED Group"><img src="img/clients/Tech/idsMED.webp" alt="idsMED Group" loading="lazy"></li>
-      <li data-cat="consumer" title="ธนาคารกรุงศรีอยุธยา"><img src="img/clients/Bank/krungsri.png" alt="ธนาคารกรุงศรีอยุธยา" loading="lazy"></li>
-      <li data-cat="consumer" title="ดัชมิลล์ (Dutch Mill)"><img src="img/clients/Food/Dutch_mill.png" alt="ดัชมิลล์ (Dutch Mill)" loading="lazy"></li>
-      <li data-cat="consumer" title="สหฟาร์ม (Saha Farms)"><img src="img/clients/Food/Sahafarms.png" alt="สหฟาร์ม (Saha Farms)" loading="lazy"></li>
-      <li data-cat="consumer" title="Thai Marche Restaurant"><img src="img/clients/Restaurant/Thai_marche.jpg" alt="Thai Marche Restaurant" loading="lazy"></li>
-      <li data-cat="consumer" title="Q8 Petroleum"><img src="img/clients/OilGas station/Q8_logo.png" alt="Q8 Petroleum" loading="lazy"></li>
-      <li data-cat="consumer" title="MOCA Bangkok"><img src="img/clients/Museum/MOCA.jpg" alt="MOCA Bangkok" loading="lazy"></li>
-      <li data-cat="consumer" title="บ้านสุขาวดี"><img src="img/clients/Museum/Baansukaowadee.jpg" alt="บ้านสุขาวดี" loading="lazy"></li>
-      <li data-cat="consumer" title="Konitz"><img src="img/clients/Art/Konitz.svg" alt="Konitz" loading="lazy"></li>
-      <li data-cat="consumer" title="Tiffany's Show Pattaya"><img src="img/clients/Entertainment/Tiffany.jpg" alt="Tiffany's Show Pattaya" loading="lazy"></li>
-      <li data-cat="consumer" title="พระที่นั่งอนันตสมาคม"><img src="img/cinematic-set/ananta-samakhom.webp" alt="พระที่นั่งอนันตสมาคม" loading="lazy"></li>
-      <li data-cat="consumer" title="โรงเรียนพระหฤทัยนนทบุรี"><img src="img/clients/School/PhraharuthaiNON.png" alt="โรงเรียนพระหฤทัยนนทบุรี" loading="lazy"></li>
-      <li data-cat="consumer" title="โรงเรียนพระราม"><img src="img/clients/School/Rama.png" alt="โรงเรียนพระราม" loading="lazy"></li>
+      <li data-cat="hospital" title="รพ.จุฬาลงกรณ์ สภากาชาดไทย"><img src="img/clients/Hospital/King_Chula_H.svg" alt="รพ.จุฬาลงกรณ์ สภากาชาดไทย" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลศิริราช"><img src="img/clients-light/Siriraj_H.webp" alt="โรงพยาบาลศิริราช" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพ (BDMS)"><img src="img/clients/Hospital/Bangkok_H.svg" alt="โรงพยาบาลกรุงเทพ (BDMS)" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพเชียงใหม่"><img src="img/clients/Hospital/BangkokCM_H.svg" alt="โรงพยาบาลกรุงเทพเชียงใหม่" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพราชสีมา"><img src="img/clients/Hospital/BangkokRCSM_H.svg" alt="โรงพยาบาลกรุงเทพราชสีมา" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพตราด"><img src="img/clients/Hospital/BangkokT_H.svg" alt="โรงพยาบาลกรุงเทพตราด" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลกรุงเทพระยอง"><img src="img/clients-light/BangkokRY_H.webp" alt="โรงพยาบาลกรุงเทพระยอง" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาล บีเอ็นเอช (BNH)"><img src="img/clients/Hospital/BNH_H.svg" alt="โรงพยาบาล บีเอ็นเอช (BNH)" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลพระรามเก้า"><img src="img/clients-light/Praram9_H.webp" alt="โรงพยาบาลพระรามเก้า" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลพริ้นซ์ สุวรรณภูมิ"><img src="img/clients/Hospital/PrinceSVNBH_H.png" alt="โรงพยาบาลพริ้นซ์ สุวรรณภูมิ" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลรวมใจรักษ์"><img src="img/clients/Hospital/RJRH_H.svg" alt="โรงพยาบาลรวมใจรักษ์" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลบางโพ"><img src="img/clients/Hospital/Bangpo_H.webp" alt="โรงพยาบาลบางโพ" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="เครือโรงพยาบาลธนบุรี"><img src="img/clients/Hospital/Thonburi_H.svg" alt="เครือโรงพยาบาลธนบุรี" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospital" title="โรงพยาบาลธนบุรีบำรุงเมือง"><img src="img/clients/Hospital/ThonburiBRM_H.svg" alt="โรงพยาบาลธนบุรีบำรุงเมือง" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospitality" title="Marriott Hotel"><img src="img/clients/Resident/Marriott Hotel.jpg" alt="Marriott Hotel" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospitality" title="Best Western Hotel"><img src="img/clients-light/Best_western.webp" alt="Best Western Hotel" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospitality" title="Best Western Plus Hotel"><img src="img/clients-light/Best_westernDM.webp" alt="Best Western Plus Hotel" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospitality" title="Bangna Pride Residence"><img src="img/clients/Resident/Bangna_Pride.jpg" alt="Bangna Pride Residence" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospitality" title="RPM Residence"><img src="img/clients/Resident/RPM.png" alt="RPM Residence" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospitality" title="Woodland Resort"><img src="img/clients-light/Woodland.webp" alt="Woodland Resort" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospitality" title="Oakwood Suites & Residence"><img src="img/clients/Condo/Oakwood.jpg" alt="Oakwood Suites & Residence" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospitality" title="Trapezo สุขุมวิท 49"><img src="img/clients/Condo/TRAPEZO.webp" alt="Trapezo สุขุมวิท 49" decoding="async" fetchpriority="low"></li>
+      <li data-cat="hospitality" title="บ้านบรรณวรรณ คอนโดมิเนียม"><img src="img/clients-light/BAANBANNAWAN.webp" alt="บ้านบรรณวรรณ คอนโดมิเนียม" decoding="async" fetchpriority="low"></li>
+      <li data-cat="tech" title="Pfizer Thailand"><img src="img/clients/Tech/Pfizer.svg" alt="Pfizer Thailand" decoding="async" fetchpriority="low"></li>
+      <li data-cat="tech" title="Ansell Thailand"><img src="img/clients/Tech/Ansell.svg" alt="Ansell Thailand" decoding="async" fetchpriority="low"></li>
+      <li data-cat="tech" title="บริษัท โทรคมนาคมแห่งชาติ (NT)"><img src="img/clients/Tech/TOT.svg" alt="บริษัท โทรคมนาคมแห่งชาติ (NT)" decoding="async" fetchpriority="low"></li>
+      <li data-cat="tech" title="Telecom Asia"><img src="img/clients/Tech/Telecom-Asia.png" alt="Telecom Asia" decoding="async" fetchpriority="low"></li>
+      <li data-cat="tech" title="EnerQ"><img src="img/clients/Tech/EnerQ.png" alt="EnerQ" decoding="async" fetchpriority="low"></li>
+      <li data-cat="tech" title="Thai Hospital Service (THS)"><img src="img/clients/Tech/THS.svg" alt="Thai Hospital Service (THS)" decoding="async" fetchpriority="low"></li>
+      <li data-cat="tech" title="idsMED Group"><img src="img/clients/Tech/idsMED.webp" alt="idsMED Group" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="ธนาคารกรุงศรีอยุธยา"><img src="img/clients/Bank/krungsri.png" alt="ธนาคารกรุงศรีอยุธยา" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="ดัชมิลล์ (Dutch Mill)"><img src="img/clients-light/Dutch_mill.webp" alt="ดัชมิลล์ (Dutch Mill)" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="สหฟาร์ม (Saha Farms)"><img src="img/clients/Food/Sahafarms.png" alt="สหฟาร์ม (Saha Farms)" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="Thai Marche Restaurant"><img src="img/clients/Restaurant/Thai_marche.jpg" alt="Thai Marche Restaurant" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="Q8 Petroleum"><img src="img/clients/OilGas station/Q8_logo.png" alt="Q8 Petroleum" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="MOCA Bangkok"><img src="img/clients-light/MOCA.webp" alt="MOCA Bangkok" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="บ้านสุขาวดี"><img src="img/clients-light/Baansukaowadee.webp" alt="บ้านสุขาวดี" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="Konitz"><img src="img/clients/Art/Konitz.svg" alt="Konitz" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="Tiffany's Show Pattaya"><img src="img/clients/Entertainment/Tiffany.jpg" alt="Tiffany's Show Pattaya" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="พระที่นั่งอนันตสมาคม"><img src="img/cinematic-set/ananta-samakhom.webp" alt="พระที่นั่งอนันตสมาคม" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="โรงเรียนพระหฤทัยนนทบุรี"><img src="img/clients-light/PhraharuthaiNON.webp" alt="โรงเรียนพระหฤทัยนนทบุรี" decoding="async" fetchpriority="low"></li>
+      <li data-cat="consumer" title="โรงเรียนพระราม"><img src="img/clients/School/Rama.png" alt="โรงเรียนพระราม" decoding="async" fetchpriority="low"></li>
     </ul></section>
 
   <section class="on-set screen" id="coS">
@@ -337,6 +159,7 @@ html:not(.js) .paint{white-space:normal;font-size:40px}html:not(.js) .steps li{o
       <div class="f"><label for="contact-phone">เบอร์โทรศัพท์ติดต่อ *</label><input type="tel" id="contact-phone" name="phone" autocomplete="tel" required></div>
       <div class="f"><label for="contact-email">อีเมล *</label><input type="email" id="contact-email" name="email" autocomplete="email" required></div>
       <div class="f"><label for="contact-detail">ขอบเขตงานหรือรายละเอียดโครงการ</label><textarea id="contact-detail" name="message"></textarea></div>
+      <p class="use">เราใช้ข้อมูลนี้เพื่อติดต่อกลับและจัดทำใบเสนอราคา โดยส่งผ่านบริการ FormSubmit <a href="privacy.html">ประกาศความเป็นส่วนตัว</a></p>
       <button class="go" type="submit">ส่งข้อมูลขอใบเสนอราคา</button>
     </form>
   </section>
@@ -354,259 +177,16 @@ html:not(.js) .paint{white-space:normal;font-size:40px}html:not(.js) .steps li{o
       <div><dt>โทรสาร</dt><dd>+66(0) 2 751-9103</dd></div>
       <div><dt>อีเมลฝ่ายประเมินราคา</dt><dd><a href="mailto:Estimate@ssintegration.co.th">Estimate@ssintegration.co.th</a></dd></div>
     </dl></div>
-  <div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3877.1!2d100.6616612!3d13.6590016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x311d5f59827234a1%3A0xb82ccd11308f6b02!2sBangna%20Tower%20C!5e0!3m2!1sth!2sth!4v1735234000000!5m2!1sth!2sth" title="แผนที่ตั้ง บริษัท เอส เอส อินทีเกรชัน จำกัด อาคารบางนาทาวเวอร์ ซี" loading="lazy" referrerpolicy="no-referrer-when-downgrade"> </iframe><a href="https://maps.app.goo.gl/PVUrdjRsPoB6yY4Q8" target="_blank" rel="noopener">เปิดดูใน Google Maps</a></div>
+  <div class="map"><div class="ask"><button class="go" type="button" id="showMap" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3877.1!2d100.6616612!3d13.6590016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x311d5f59827234a1%3A0xb82ccd11308f6b02!2sBangna%20Tower%20C!5e0!3m2!1sth!2sth!4v1735234000000!5m2!1sth!2sth" data-title="แผนที่ตั้ง บริษัท เอส เอส อินทีเกรชัน จำกัด อาคารบางนาทาวเวอร์ ซี">แสดงแผนที่จาก Google</button><p>เมื่อกดแสดงแผนที่ Google จะได้รับหมายเลข IP ของท่านและอาจใช้คุกกี้</p></div><a href="https://maps.app.goo.gl/PVUrdjRsPoB6yY4Q8" target="_blank" rel="noopener">เปิดดูใน Google Maps</a></div>
 </div></section>
 </main>
 <footer class="foot flow"><div class="in">
   <strong>SS Integration Co., Ltd.<br>ก่อตั้งเมื่อปี พ.ศ. 2541</strong>
-  <ul><li><a href="#top">ภาพรวม</a></li><li><a href="#expertise">ความเชี่ยวชาญหลัก</a></li><li><a href="#bim">แบบจำลอง BIM 3D</a></li><li><a href="#systems">งานระบบ</a></li><li><a href="#timeline">เส้นทางความสำเร็จ</a></li><li><a href="#clients">ลูกค้าของเรา</a></li><li><a href="#contact">ติดต่อเรา</a></li></ul>
+  <ul><li><a href="#top">ภาพรวม</a></li><li><a href="#expertise">ความเชี่ยวชาญหลัก</a></li><li><a href="#bim">แบบจำลอง BIM 3D</a></li><li><a href="#systems">งานระบบ</a></li><li><a href="#timeline">เส้นทางความสำเร็จ</a></li><li><a href="#clients">ลูกค้าของเรา</a></li><li><a href="#contact">ติดต่อเรา</a></li><li><a href="privacy.html">ประกาศความเป็นส่วนตัว</a></li></ul>
   <p class="legal">เลขทะเบียนนิติบุคคล 0115541002191, ทุนจดทะเบียน 50,000,000 บาท<br>© 2026 SS Integration Co., Ltd. All Rights Reserved.</p>
 </div></footer>
 
-<script>
-{
-/* ---------------------------------------------------------------------------
-   One film, one continuous map from scroll distance to frame.
-   MAP rows are [distance in % of screen height, frame]. Both columns must rise:
-   a repeated frame would feel stuck, a large step over a short distance jumps.
-   KEYS holds the four corners of each real surface, traced through the footage
-   as [frame, x,y (top left), x,y (top right), x,y (bottom right), x,y (bottom left)]
-   in 1920 x 1080 picture coordinates. Add ?frames to the address for a counter.
---------------------------------------------------------------------------- */
-const MAP = [[0,1],[35,15],[150,46],[180,58],[296,100],[308,106],[548,141],[564,153],[682,245],[776,318],[930,368],[948,382],[1066,402],[1088,419],[1406,508],[1438,530],[1579,640],[1704,738],[1726,755],[1848,779],[1874,792],[2013,900],[2083,948],[2164,963],[2188,985],[2242,1035],[2264,1055],[2334,1068],[2374,1079]];
-const JUMP = {expertise:34, bim:68, systems:111, team:345, mep:394, timeline:422, cctv:765, clients:956, contact:1064};   // the frame each menu link opens on
-const KEYS = {"hero":[[1,1290.0,330.0,1800.0,193.0,1800.0,889.0,1290.0,819.0],[4,1275.9,331.6,1776.1,197.9,1775.7,884.2,1276.0,817.5],[7,1260.4,333.2,1750.7,203.1,1750.1,879.4,1260.4,816.1],[10,1243.3,335.0,1723.4,208.7,1722.9,874.5,1243.6,814.1],[13,1225.1,336.3,1695.5,214.0,1695.3,870.6,1225.1,812.2],[16,1206.8,337.6,1668.5,218.7,1668.4,866.9,1207.0,810.4],[19,1186.8,339.1,1639.7,223.5,1639.6,862.9,1186.4,809.4],[22,1166.4,340.8,1611.9,227.6,1611.4,858.8,1166.3,808.5],[25,1144.4,342.6,1582.3,231.9,1581.6,854.9,1144.3,807.6],[28,1121.2,343.7,1552.1,236.4,1551.4,851.6,1121.2,805.7],[31,1098.5,344.5,1522.8,240.5,1522.6,849.2,1098.2,803.8],[34,1073.3,345.7,1491.8,244.6,1491.5,845.7,1072.9,802.9],[37,1048.6,347.2,1461.7,247.8,1461.4,842.7,1048.0,803.1],[40,1021.9,348.5,1430.1,251.1,1429.5,839.8,1021.3,802.8],[43,994.4,349.3,1397.5,254.2,1397.4,838.0,993.7,802.4],[46,967.5,350.5,1367.1,256.4,1366.8,836.4,967.0,801.8],[49,938.0,351.3,1332.3,258.6,1332.4,833.9,937.4,801.6],[52,909.5,351.8,1301.8,261.0,1302.1,831.7,908.6,801.1],[55,875.6,351.5,1266.4,263.3,1266.3,829.9,874.2,801.0],[56,865.8,351.3,1256.9,264.3,1256.9,829.6,864.1,801.1]],
-  "bim":[[50,948.5,437.8,1208.1,382.6,1233.8,830.4,948.1,730.4],[53,917.6,439.0,1175.9,384.6,1200.6,827.9,917.5,732.7],[56,888.0,439.7,1145.2,386.1,1169.3,826.6,888.0,733.8],[59,856.3,440.0,1112.6,387.2,1136.7,826.5,856.3,733.9],[62,825.3,440.2,1081.4,387.7,1105.3,826.2,825.3,734.2],[65,792.0,440.4,1047.8,388.3,1071.8,825.8,792.1,734.7],[68,757.8,440.2,1014.1,388.8,1037.9,825.7,757.9,734.9],[71,724.5,439.8,981.2,389.5,1004.8,826.0,724.6,735.2],[74,688.6,439.7,946.1,389.7,969.8,826.2,688.7,736.0],[77,653.6,439.6,911.9,390.0,935.6,826.7,653.7,737.3],[80,615.9,439.3,875.9,390.2,900.0,827.8,615.8,738.6],[83,577.4,438.8,839.2,390.6,863.2,828.9,577.4,740.1],[86,539.8,438.5,803.7,390.6,827.7,829.6,539.8,741.8],[89,499.4,438.3,765.8,390.3,789.6,830.4,499.5,743.8],[92,459.9,437.7,729.4,389.6,753.2,831.5,459.8,745.6],[95,417.6,437.1,690.5,388.7,714.6,832.5,417.4,747.8],[98,374.5,436.4,650.8,387.9,675.2,833.9,374.3,750.1],[101,332.4,435.8,612.7,387.5,637.3,835.4,332.4,752.8],[104,287.1,434.5,572.2,387.5,596.8,836.8,287.0,755.7],[107,243.0,433.2,534.2,387.1,558.8,838.6,242.9,758.6],[110,196.8,431.7,493.6,385.9,518.8,840.6,196.1,761.7]],
-  "board":[[943,570.0,262.0,1372.0,262.0,1372.0,707.3,570.3,707.0],[946,465.0,206.0,1469.0,204.3,1469.0,785.3,465.0,784.0],[949,322.7,129.3,1604.3,128.3,1604.7,871.7,323.0,871.0],[952,176.0,48.3,1748.3,48.7,1746.3,957.0,178.0,956.7],[955,117.0,17.3,1806.0,17.3,1802.3,988.7,118.3,991.0],[958,144.0,32.0,1779.3,32.3,1776.7,973.7,144.3,972.3],[961,223.3,75.0,1699.3,75.7,1697.7,927.7,222.7,927.7],[964,328.3,134.3,1593.7,134.3,1593.7,865.0,328.7,865.3],[967,431.7,192.3,1490.3,191.0,1491.7,805.3,430.7,804.7],[970,516.7,239.7,1407.7,238.3,1408.3,755.3,516.0,755.7],[973,579.7,276.3,1344.7,275.7,1346.0,720.7,579.0,721.3]],
-  "mon":[[1010,112.0,471.0,405.0,480.0,406.0,606.0,112.0,614.0],[1013,261.7,470.3,549.0,478.0,548.7,606.0,262.3,611.7],[1016,395.3,468.0,683.3,474.3,682.3,606.0,395.7,611.0],[1019,512.0,463.7,808.3,469.3,807.7,606.3,511.7,611.0],[1022,610.0,459.0,921.7,463.3,922.0,608.7,611.7,612.0],[1025,688.7,452.3,1022.0,455.0,1021.0,612.7,689.0,614.7],[1028,740.3,444.7,1100.3,446.0,1100.0,617.3,740.0,618.7],[1031,763.3,435.3,1152.7,436.0,1153.3,622.0,762.7,623.3],[1034,755.7,425.7,1179.3,425.3,1180.3,628.0,756.0,628.3],[1037,728.0,413.3,1193.3,413.0,1193.3,635.3,727.7,635.3],[1040,699.3,398.3,1217.0,397.7,1217.0,645.3,699.7,645.3],[1043,665.7,378.7,1252.0,378.0,1252.0,659.0,665.7,659.0],[1046,622.7,354.0,1296.0,353.3,1296.3,676.3,622.0,676.3],[1049,568.3,323.7,1350.3,322.7,1350.0,698.0,568.0,698.3],[1052,504.3,288.3,1413.3,287.0,1413.0,724.3,504.7,724.0],[1055,437.3,250.0,1480.0,249.3,1480.7,753.0,437.0,751.0],[1058,371.3,212.7,1545.7,211.7,1546.0,784.3,371.3,783.3],[1061,300.7,171.0,1617.7,169.3,1617.3,841.7,300.0,840.0],[1064,219.3,122.0,1699.7,120.0,1698.3,910.7,220.0,908.3],[1067,132.7,70.7,1783.7,68.7,1784.0,981.7,133.3,979.0],[1070,55.0,25.0,1861.0,24.0,1860.7,1044.3,55.7,1043.3],[1072,6.0,0.0,1909.0,0.0,1909.0,1079.0,5.0,1079.0]],
-  "tvd":[[379,672.7,167.0,1295.7,167.0,1295.7,527.1,672.7,527.1],[382,648.7,157.3,1317.7,157.3,1317.7,544.0,648.7,544.0],[385,619.7,146.0,1345.7,146.0,1345.7,565.6,619.7,565.6],[388,583.3,133.7,1380.3,133.7,1380.3,594.3,583.3,594.3],[391,540.0,120.7,1421.0,120.7,1421.0,629.9,540.0,629.9],[394,489.3,107.7,1468.3,107.7,1468.3,673.5,489.3,673.5],[397,433.7,95.3,1518.7,95.3,1518.7,722.5,433.7,722.5],[400,378.0,84.0,1568.3,84.0,1568.3,772.0,378.0,772.0],[403,326.7,77.3,1610.3,77.3,1610.3,819.3,326.7,819.3],[404,307.0,75.0,1628.0,75.0,1628.0,838.5,307.0,838.5]],
-  "tvl":[[412,186.0,63.0,1740.0,63.0,1740.0,984.0,186.0,984.0],[420,150.0,59.0,1774.0,59.0,1774.0,1021.7,150.0,1021.7],[428,149.0,59.0,1774.0,59.0,1774.0,1022.0,149.0,1022.0],[436,149.0,59.0,1774.0,59.0,1774.0,1022.0,149.0,1022.0],[444,149.0,59.0,1774.0,59.0,1774.0,1022.0,149.0,1022.0],[452,149.0,58.3,1774.3,58.3,1774.3,1022.0,149.0,1022.0],[460,149.0,59.0,1774.0,59.0,1774.0,1022.0,149.0,1022.0],[468,149.7,58.0,1774.0,58.0,1774.0,1022.0,149.7,1022.0],[476,150.0,65.7,1774.0,65.7,1774.0,1022.0,150.0,1022.0],[484,149.3,68.0,1774.0,68.0,1774.0,1022.0,149.3,1022.0],[492,150.0,68.3,1774.0,68.3,1774.0,1022.0,150.0,1022.0],[500,150,66,1773,66,1773,1022,150,1022],[512,150,66,1773,66,1773,1022,150,1022],[514,154,67,1769,67,1769,1019,154,1019],[516,162,70,1761,70,1761,1013,162,1013],[518,176,75,1749,75,1749,1002,176,1002],[520,194,82,1732,82,1732,987,194,987],[522,219,90,1709,90,1709,966,219,966],[524,250,101,1680,101,1680,940,250,940]]};
-const LAST = 1079, SW = 1920, SH = 1080, $ = id => document.getElementById(id);
-const clamp = (v,a=0,b=1) => Math.max(a,Math.min(b,v)), ramp = (v,a,b) => clamp((v-a)/(b-a));
-const film = $('film'), canvas = $('canvas'), ctx = canvas.getContext('2d',{alpha:false}), track = $('track'), root = document.documentElement;
-const interp = (rows,x) => {
-  if (x <= rows[0][0]) return rows[0].slice(1);
-  for (let i=1;i<rows.length;i++) if (x <= rows[i][0]) { const a=rows[i-1], b=rows[i], t=(x-a[0])/(b[0]-a[0]); return a.slice(1).map((v,k) => v+(b[k+1]-v)*t); }
-  return rows[rows.length-1].slice(1);
-};
-
-const posOf = f => { const i=Math.max(1,MAP.findIndex(m => m[1]>=f)), a=MAP[i-1], b=MAP[i]; return a[0]+(b[0]-a[0])*(f-a[1])/(b[1]-a[1]); };
-
-const TOTAL = posOf(1073)+100;                         // frame 1073 on is plain white: the form has gone before the office section arrives
-
-/* --- Loading: what is on screen first, then a coarse pass, then the rest --- */
-const lite = innerWidth < 900 || !!(navigator.connection && navigator.connection.saveData);
-const stride = lite ? 2 : 1, AHEAD = lite ? 8 : 16, BEHIND = lite ? 4 : 8;
-const imgs = new Array(LAST+1), state = new Uint8Array(LAST+1), shots = new Map(), decoding = new Set(), coarse = [1,LAST];
-for (let s=64;s>=8;s/=2) for (let n=1;n<=LAST;n+=s) if (!coarse.includes(n)) coarse.push(n);
-const grid = n => n>LAST-.5 ? LAST : clamp(1+Math.round((n-1)/stride)*stride,1,LAST);
-let frame = 1, dir = 1, active = 0;
-const pick = () => {
-  const c = grid(frame);
-  for (let i=0;i<=AHEAD;i+=stride) { const n=c+i*dir; if (n>=1 && n<=LAST && !state[n]) return n; }
-  while (coarse.length) { const n=coarse.shift(); if (!state[n]) return n; }
-  for (let i=0;i<LAST;i+=stride) for (const n of [c+i*dir,c-i*dir]) if (n>=1 && n<=LAST && !state[n]) return n;
-  return 0;
-};
-// Four at a time keeps a small local server comfortable. If it stops answering, wait, then carry on
-// where we left off: the film keeps running on what is already here and nothing is marked as lost.
-const tries = new Uint8Array(LAST+1); let errs = 0, resume = 0;
-const pump = () => {
-  while (active < 4 && !resume) {
-    const n = pick(); if (!n) return;
-    const im = new Image(); state[n]=1; active++; im.decoding='async';
-    im.onload = () => { state[n]=2; imgs[n]=im; active--; errs=0; if (Math.abs(n-frame)<40) { dirty=true; wake(); } pump(); };
-    im.onerror = () => {
-      active--; errs++; state[n] = errs<4 && ++tries[n]>3 ? 3 : 0;          // 3: this one file is really missing
-      if (!resume) resume=setTimeout(() => { resume=0; pump(); },Math.min(6000,300*2**errs));
-    };
-    im.src = `img/background/${n}.webp`;
-  }
-};
-const decode = n => {
-  if (state[n]!==2 || shots.has(n) || decoding.has(n) || decoding.size>5) return;
-  decoding.add(n);
-  imgs[n].decode().then(() => createImageBitmap(imgs[n])).then(b => { shots.set(n,b); dirty=true; wake(); }).catch(() => { if (++tries[n]>3) state[n]=3; }).finally(() => decoding.delete(n));
-};
-const prepare = () => {
-  const c = grid(frame);
-  for (let i=0;i<=AHEAD;i+=stride) { decode(clamp(c+i*dir,1,LAST)); if (i<=BEHIND) decode(clamp(c-i*dir,1,LAST)); }
-  for (const [n,b] of shots) if (Math.abs(n-c)>AHEAD+BEHIND) { b.close(); shots.delete(n); }
-};
-const nearest = n => {
-  let best=0; for (const k of shots.keys()) if (!best || Math.abs(k-n)<Math.abs(best-n)) best=k;
-  if (best && Math.abs(best-n)<=6) return [best,shots.get(best)];
-  for (let i=0;i<LAST;i++) for (const k of [n-i,n+i]) if (state[k]===2) return best && Math.abs(best-n)<=i ? [best,shots.get(best)] : [k,imgs[k]];
-  return null;
-};
-
-/* --- Camera: how the 16:9 picture sits in this window ---------------------- */
-let W=0, H=0, safeH=0, headH=0, px=1, narrow=false, V={s:1,x:0,y:0}, dirty=true;
-const FOCUS = [[1,1522],[34,1310],[58,1010],[100,560],[113,800],[153,960],[345,960],[1079,960]];   // reframing for upright screens
-const WIDE = [[1,1160],[106,1160],[153,960],[1079,960]];
-const view = f => { const s=Math.max(W/SW,H/SH), fx = interp(narrow ? FOCUS : WIDE,f)[0]; return {s, x:clamp(W/2-fx*s,W-SW*s,0), y:(H-SH*s)/2}; };
-const quadAt = (key,f) => { const q=interp(KEYS[key],f); return [[q[0],q[1]],[q[2],q[3]],[q[4],q[5]],[q[6],q[7]]]; };
-const toScreen = (p,v) => [p[0]*v.s+v.x, p[1]*v.s+v.y];
-// projective transform of a w x h box onto four points, as a CSS matrix
-const pin = (w,h,[a,b,c,d]) => {
-  const dx1=b[0]-c[0],dx2=d[0]-c[0],sx=a[0]-b[0]+c[0]-d[0],dy1=b[1]-c[1],dy2=d[1]-c[1],sy=a[1]-b[1]+c[1]-d[1],D=dx1*dy2-dx2*dy1;
-  const g=(sx*dy2-dx2*sy)/D,k=(dx1*sy-sx*dy1)/D;
-  return `matrix3d(${(b[0]-a[0]+g*b[0])/w},${(b[1]-a[1]+g*b[1])/w},0,${g/w},${(d[0]-a[0]+k*d[0])/h},${(d[1]-a[1]+k*d[1])/h},0,${k/h},0,0,1,0,${a[0]},${a[1]},0,1)`;
-};
-
-/* --- Surfaces ---------------------------------------------------------------
-   show: frames [fade in from, to, fade out from, to]. hold: the frame at which a
-   screen's content is laid out 1:1; around it the content moves with the camera. */
-const S = [
-  {el:$('heroS'), key:'hero', show:[-2,-1,40,50], box:[1000,1365], size:[134,100]},
-  {el:$('bimS'),  key:'bim',  show:[58,66,99,107], box:[520,900],  size:[100,100]},
-  {el:$('mepS'),  key:'tvd',  show:[383,388,400,404], hold:394, part:.62},
-  {el:$('tlS'),   key:'tvl',  show:[417,423,508,514], hold:460, inset:12},
-  {el:$('clS'),   key:'board',show:[947,951,961,967], hold:956, inset:4},
-  {el:$('coS'),   key:'mon',  show:[1049,1055,1068,1072], hold:1064, inset:6}
-];
-const FLAT = [
-  {el:$('capHero'), show:[-2,-1,10,16]}, {el:$('exp'), show:[17,22,44,50]}, {el:$('capBim'), show:[60,68,98,106]}, {el:$('bimTags'), show:[62,70,92,99]}, {el:$('sys'), show:[103,107,142,148]},
-  {el:$('sysTags'), show:[104,108,141,145]}, {el:$('teamTags'), show:[312,319,367,372]}, {el:$('capTeam'), show:[312,319,368,374]},
-  {el:$('cctvTags'), show:[750,756,778,784]}, {el:$('capCctv'), show:[752,757,778,784], narrowOnly:true}
-];
-const vis = (f,[a,b,c,d]) => ramp(f,a,b)*(1-ramp(f,c,d));
-const setVis = (o,v) => { if (v!==o.v) { o.v=v; o.el.style.opacity=v; o.el.classList.toggle('live',v>.6); } };
-
-const layout = () => {
-  for (const o of S) {
-    if (o.box) { o.w=o.box[0]; o.h=o.box[1]; o.el.style.width=o.w+'px'; o.el.style.fontSize=o.size[narrow?1:0]+'px'; continue; }
-    const v=view(o.hold), q=quadAt(o.key,o.hold), a=toScreen(q[0],v), c=toScreen(q[2],v), m=(o.inset||0)*v.s;
-    const x0=Math.max(0,a[0]+m), x1=Math.min(W,c[0]-m), y0=Math.max(headH,a[1]+m), y1=Math.min(safeH,(o.part ? a[1]+(c[1]-a[1])*o.part : c[1])-m);
-    o.w=Math.round(x1-x0); o.h=Math.round(y1-y0); o.el.style.width=o.w+'px'; o.el.style.height=o.h+'px';
-    // where the box sits inside its surface, 0..1 in both directions
-    o.uv=[(x0-a[0])/(c[0]-a[0]),(y0-a[1])/(c[1]-a[1]),(x1-a[0])/(c[0]-a[0]),(y1-a[1])/(c[1]-a[1])];
-  }
-  for (const l of Object.values(CALL)) for (const c of l) c.w=0;
-  layoutCctv();
-};
-const wire = pts => `<path d="M${pts.map(p => p.map(Math.round).join(' ')).join('L')}"/><circle cx="${Math.round(pts[0][0])}" cy="${Math.round(pts[0][1])}" r="4"/>`;
-const layoutCctv = () => {
-  const v=view(765), box=$('cctvTags'), t=[...box.querySelectorAll('.tag')], pad=parseFloat(getComputedStyle($('head')).paddingLeft);
-  $('blurs').innerHTML=[[-60,-60,860,370],[1280,-60,780,380],[-60,740,900,420],[1150,760,860,400]].map(([x,y,w,h]) => `<div class="blur" style="left:${x*v.s+v.x}px;top:${y*v.s+v.y}px;width:${w*v.s}px;height:${h*v.s}px"></div>`).join('');
-  if (narrow) return;
-  const top=headH+Math.max(4,H*.02), bot=H-Math.max(22,H*.045);
-  t.forEach((e,i) => { e.style.left = i%2 ? 'auto' : pad+'px'; e.style.right = i%2 ? pad+'px' : 'auto'; e.style.top = i<2 ? top+'px' : 'auto'; e.style.bottom = i<2 ? 'auto' : H-bot+'px'; });
-  const A=[[745,415],[1146,408],[720,731],[1150,720]];
-  box.querySelector('svg').innerHTML = t.map((e,i) => { const r=[e.offsetLeft,e.offsetTop,e.offsetWidth,e.offsetHeight], y=i<2 ? r[1]+r[3]+8 : r[1]-8, near=i%2 ? r[0] : r[0]+r[2], far=i%2 ? r[0]+r[2] : r[0]; return wire([toScreen(A[i],v),[near,y],[far,y]]); }).join('');
-};
-const bimWires = (f,v) => {                         // labels follow the pipes behind the opening
-  const q0=quadAt('bim',64), q=quadAt('bim',f), k=(q[1][0]-q[0][0])/(q0[1][0]-q0[0][0]);
-  const at = (x,y) => toScreen([q[1][0]+(x-q0[1][0])*k,540+(y-540)*k],v);
-  const t=$('bimTags').querySelectorAll('.tag'), a=at(1555,300), b=at(1440,868);
-  const p=[[a,[a[0]+70*v.s,a[1]]],[b,[b[0]+44*v.s,b[1]+44*v.s]]];
-  $('bimTags').querySelector('svg').innerHTML=p.map(wire).join('');
-  p.forEach(([,e],i) => t[i].style.transform=`translate(${e[0]+12}px,${e[1]-16}px)`);
-};
-
-/* Callouts: [object traced as frame,x,y ...], [label offset x,y], group]. The dot stays on the object, the label sits on its line. */
-const CALL = {
-  sysTags:[
-    {at:[[107,1115,420],[111,1120,410],[116,1168,395],[122,1188,380],[130,1130,375],[141,1060,370]], to:[330,-70], group:0},
-    {at:[[107,1105,270],[111,1135,245],[116,1200,205],[122,1220,180],[130,1165,175],[141,1090,175]], to:[300,-30], group:0},
-    {at:[[107,1165,560],[111,1230,560],[116,1330,560],[122,1385,555],[130,1345,555],[141,1265,555]], to:[70,105], group:1},
-    {at:[[107,1265,520],[111,1395,470],[116,1530,470],[122,1600,460],[130,1565,460],[141,1490,460]], to:[50,-150], group:1},
-    {at:[[107,700,420],[111,680,420],[116,640,420],[122,575,420],[130,510,420],[141,430,420]], to:[-50,-255], group:2},
-    {at:[[107,945,500],[111,945,500],[116,960,500],[122,950,500],[130,900,490],[141,820,490]], to:[230,165], group:2}],
-  teamTags:[{at:[[312,575,372],[325,540,375],[365,520,372]], to:[-120,-170]}, {at:[[312,1395,325],[325,1420,392],[365,1400,385]], to:[-130,-190]}]
-};
-const callouts = (box,list,f,v,g) => {
-  const tags=box.querySelectorAll('.tag'); let d='';
-  list.forEach((c,i) => {
-    const on = c.group===undefined || c.group===g; tags[i].classList.toggle('off',!on); if (!on) return;
-    const p=interp(c.at,f), a=toScreen(p,v), e=[a[0]+c.to[0]*v.s,Math.max(headH+34,a[1]+c.to[1]*v.s)], w=c.w||(c.w=tags[i].offsetWidth);
-    d+=wire([a,e,[e[0]+w,e[1]]]); tags[i].style.transform=`translate(${Math.round(e[0])}px,${Math.round(e[1])}px) translateY(-100%)`;
-  });
-  box.querySelector('svg').innerHTML=d;
-};
-
-/* --- Render ----------------------------------------------------------------- */
-let unit=1, target=0, pos=0, lead=0, last=0, raf=0, counter=null;
-const probe = document.createElement('div'); probe.style.cssText='position:absolute;visibility:hidden;height:100vh;height:100svh;width:0'; document.body.append(probe);
-const measure = () => {
-  W=root.clientWidth; H=film.offsetHeight; safeH=probe.offsetHeight||H; narrow = W/H<1.35 || W<900; root.classList.toggle('narrow',narrow); headH=$('head').offsetHeight;
-  px=clamp(Math.min(devicePixelRatio||1,1920/W),1,2); canvas.width=Math.round(W*px); canvas.height=Math.round(H*px); ctx.imageSmoothingQuality='medium';
-  track.style.height=TOTAL/100*safeH+'px'; unit=safeH/100;
-  for (const k in JUMP) $(k).style.top=posOf(JUMP[k])*unit+'px';
-  if (narrow && !document.querySelector('.tabs [aria-pressed=true]:not([data-cat=all])')) filter('hospital'); else fitLogos();
-  layout(); dirty=true; wake();
-};
-const draw = (im,v) => { ctx.drawImage(im,v.x*px,v.y*px,SW*v.s*px,SH*v.s*px); };
-const steps=[...$('steps').children], years=[...$('years').children], sysL=[...$('sysL').children], sysB=[...$('sysB').children], nav=[...document.querySelectorAll('.nav a')];
-const render = () => {
-  let f=interp(MAP,pos)[0];
-  if (f!==frame) { dir=f>frame?1:-1; frame=f; }
-  // text is placed for the frame that is really on screen, so it never slides on its surface
-  prepare();
-  const n=grid(f), got = shots.has(n) ? [n,shots.get(n)] : nearest(n), v=view(got ? got[0] : n);
-  f=n; if (got) { f=got[0]; draw(got[1],v); }
-
-  for (const o of S) {
-    const s=vis(f,o.show); setVis(o,s); if (!s) continue;
-    const q=quadAt(o.key,f);
-    let c=q;
-    if (o.uv) { const [u0,w0,u1,w1]=o.uv, P=(u,w) => [0,1].map(i => (q[0][i]*(1-u)+q[1][i]*u)*(1-w)+(q[3][i]*(1-u)+q[2][i]*u)*w); c=[P(u0,w0),P(u1,w0),P(u1,w1),P(u0,w1)]; }
-    o.el.style.transform = o.uv && Math.abs(f-o.hold)<.01 ? `translate(${toScreen(c[0],v).join('px,')}px)` : pin(o.w,o.h,c.map(p => toScreen(p,v)));
-  }
-  for (const o of FLAT) { const s=o.narrowOnly && !narrow ? 0 : vis(f,o.show); setVis(o,s); if (s && o.el.id==='bimTags' && !narrow) bimWires(f,v); }
-  $('shade').style.opacity = Math.max(vis(f,[-2,-1,14,30]),vis(f,[56,66,98,108]),vis(f,[309,319,368,376]), narrow ? vis(f,[750,757,778,784]) : 0);
-
-  const t=ramp(f,424,508)*4, k=Math.min(3,Math.floor(t));
-  steps.forEach((e,i) => e.classList.toggle('on',i===k)); years.forEach((e,i) => { e.classList.toggle('on',i===k); e.style.setProperty('--f',clamp(t-i)); });
-  const u=ramp(f,106,141)*3, j=Math.min(2,Math.floor(u));
-  sysL.forEach((e,i) => e.classList.toggle('on',i===j)); sysB.forEach((e,i) => { e.classList.toggle('on',i===j); e.style.setProperty('--f',clamp(u-i)); });
-  if (!narrow) for (const [id,list] of Object.entries(CALL)) if ($(id).style.opacity>0) callouts($(id),list,f,v,j);
-  const past=scrollY > $('office').offsetTop-headH;
-  $('head').classList.toggle('ink',past || (f>949.5 && f<965) || f>1067); $('head').classList.toggle('solid',past);
-  const here = f<58 ? '' : f<417 ? (f<106 ? '#bim' : '#systems') : f<530 ? '#timeline' : f<792 ? '#systems' : f<985 ? '#clients' : '#contact';
-  nav.forEach(n => n.hash===here ? n.setAttribute('aria-current','true') : n.removeAttribute('aria-current'));
-  $('scrub').style.transform=`scaleX(${clamp(pos/(TOTAL-100))})`; $('scrub').style.opacity=f>949&&f<965||f>1066 ? 0 : '';
-  if (counter) counter.textContent=`${f} / ${LAST}`;
-};
-const tick = now => {
-  // Two gentle stages: the film eases into motion and eases out, so a wheel click never lands as a jolt.
-  // This runs whatever the Windows "Animation effects" setting is: the visitor's own scrolling drives the film.
-  raf=0; const dt=Math.min(50,now-last||16); last=now; const gap=target-pos, k=1-Math.exp(-dt/85);
-  lead+=(target-lead)*k; pos+=(lead-pos)*k;
-  if (Math.abs(target-pos)<.03 && Math.abs(target-lead)<.03) pos=lead=target;
-  if (gap || dirty) { dirty=false; render(); pump(); }
-  if (pos!==target || dirty) wake();
-};
-const wake = () => { if (!raf) raf=requestAnimationFrame(tick); };
-if (new URLSearchParams(location.search).has('frames')) { counter=document.createElement('div'); counter.className='count'; film.append(counter); }
-
-/* --- Clients board ----------------------------------------------------------- */
-const tabs=[...document.querySelectorAll('.tabs button')], logos=[...$('logos').children];
-const fitLogos = () => { const n=logos.filter(l => !l.hidden).length, c=narrow ? 3 : n>30 ? 7 : n>10 ? 5 : 4; $('logos').style.setProperty('--c',c); $('logos').style.setProperty('--r',Math.max(Math.ceil(n/c),narrow?4:3)); };
-const filter = cat => { tabs.forEach(b => b.setAttribute('aria-pressed',b.dataset.cat===cat)); logos.forEach(l => l.hidden = cat!=='all' && l.dataset.cat!==cat); fitLogos(); };
-for (const i of document.images) { let n=0; const again = () => { if (n++<20) setTimeout(() => { i.src=i.getAttribute('src'); },3000); }; i.addEventListener('error',again); if (i.complete && !i.naturalWidth) again(); }   // logos lost to a dropped connection come back
-tabs.forEach(b => b.onclick = () => filter(b.dataset.cat));
-
-/* --- Moving around ------------------------------------------------------------ */
-const go = y => scrollTo({top:y,behavior:'smooth'});
-const yOf = id => id in JUMP ? posOf(JUMP[id])*unit : id==='top' ? 0 : $(id).offsetTop;
-const menu=document.querySelector('.menu'), setMenu = o => { $('nav').classList.toggle('open',o); menu.setAttribute('aria-expanded',o); menu.setAttribute('aria-label',o?'ปิดเมนู':'เปิดเมนู'); };
-menu.onclick = () => setMenu(!$('nav').classList.contains('open'));
-addEventListener('keydown',e => { if (e.key==='Escape') setMenu(false); });
-document.addEventListener('click',e => { const a=e.target.closest('a[href^="#"]'); if (!a || !$(a.hash.slice(1))) return; e.preventDefault(); setMenu(false); history.pushState(null,'',a.hash); go(yOf(a.hash.slice(1))); });
-addEventListener('popstate',() => { const id=location.hash.slice(1)||'top'; if ($(id)) go(yOf(id)); });
-sysB.forEach((b,i) => b.onclick = () => go(posOf(106+(i+.45)*35/3)*unit));
-years.forEach((b,i) => b.onclick = () => go(posOf(424+(i+.4)*21)*unit));
-const OWN={mepS:'mep',tlS:'timeline',clS:'clients',coS:'contact'};
-film.addEventListener('focusin',e => { film.scrollTop=0; const s=e.target.closest('.on-set'); if (s && !s.classList.contains('live')) scrollTo(0,yOf(OWN[s.id])); });
-
-addEventListener('scroll',() => { target=Math.min(scrollY/unit,TOTAL); wake(); },{passive:true});
-let w0=innerWidth,h0=innerHeight;
-addEventListener('resize',() => { if (lite && innerWidth===w0 && Math.abs(innerHeight-h0)<140) return; w0=innerWidth; h0=innerHeight; const p=scrollY/unit; measure(); if (p<TOTAL) scrollTo(0,p*unit); target=Math.min(scrollY/unit,TOTAL); dirty=true; wake(); });
-measure(); target=pos=lead=Math.min(scrollY/unit,TOTAL); pump(); wake();
-const h=location.hash.slice(1); if (h && $(h)) requestAnimationFrame(() => scrollTo(0,yOf(h)));
-if (document.fonts) document.fonts.ready.then(() => { layout(); dirty=true; wake(); });
-}
-</script>
+<aside class="notice" id="notice" aria-label="ประกาศความเป็นส่วนตัว" hidden><p>เมื่อท่านส่งแบบฟอร์ม เราจะเก็บชื่อ ช่องทางติดต่อ และรายละเอียดโครงการ เพื่อติดต่อกลับและจัดทำใบเสนอราคา เว็บไซต์นี้ไม่ใช้คุกกี้เพื่อโฆษณาหรือติดตาม</p><a href="privacy.html">อ่านประกาศความเป็นส่วนตัว</a><button type="button" id="noticeOk">รับทราบ</button></aside>
+<script src="js/film.js"></script>
 </body>
 </html>

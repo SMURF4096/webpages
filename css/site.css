@@ -1,0 +1,217 @@
+/* Typeface: LINE Seed Sans TH, SIL Open Font License 1.1 (fonts/line-seed/LICENSE.txt) */
+@font-face{font-family:Seed;font-weight:400;font-display:swap;src:url(../fonts/line-seed/thai-400.woff2) format('woff2');unicode-range:U+E01-E3A,U+E3F-E5B,U+200B-200D}
+@font-face{font-family:Seed;font-weight:700;font-display:swap;src:url(../fonts/line-seed/thai-700.woff2) format('woff2');unicode-range:U+E01-E3A,U+E3F-E5B,U+200B-200D}
+@font-face{font-family:Seed;font-weight:400;font-display:swap;src:url(../fonts/line-seed/latin-400.woff2) format('woff2');unicode-range:U+20-7E,U+A0-FF,U+2013-2014,U+2018-201D,U+2026,U+20AC,U+2212}
+@font-face{font-family:Seed;font-weight:700;font-display:swap;src:url(../fonts/line-seed/latin-700.woff2) format('woff2');unicode-range:U+20-7E,U+A0-FF,U+2013-2014,U+2018-201D,U+2026,U+20AC,U+2212}
+
+/* Colours are taken from the footage: wall paint, concrete, screen glass, board white, lamp light */
+:root{--paint:#2b3133;--glass:#14222a;--concrete:#b9bab8;--board:#e9e9e7;--blue:#076abb;--soft:#4c5659;--head:76px;--pad:clamp(20px,5vw,96px)}
+@media (min-aspect-ratio:16/10) and (min-width:900px){:root{--pad:9.6vw}} /* keeps header and captions inside the screens' frames */
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:light;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--concrete);color:var(--paint);font:400 16px/1.65 Seed,'Noto Sans Thai','Leelawadee UI',Thonburi,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-weight:700;line-height:1.38}
+a{color:inherit}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+::selection{background:var(--blue);color:#fff}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 26px;background:var(--blue);color:#fff;border:0;border-radius:3px;font-weight:700;text-decoration:none;transition:background .2s}
+.go:hover{background:#05518f}
+
+/* Header: lettering only, light over the film and dark over white surfaces */
+.head{position:fixed;inset:0 0 auto;z-index:30;height:var(--head);padding-inline:var(--pad);display:flex;align-items:center;gap:clamp(18px,2.6vw,42px);color:#fff;transition:color .35s}
+.head::before{content:"";position:absolute;inset:0 0 -50px;z-index:-1;background:linear-gradient(#14222ab8,#14222a5c 52%,#14222a00);pointer-events:none;transition:opacity .35s}
+.head.ink{color:var(--paint)}.head.ink::before{opacity:0}
+.head.solid::before{opacity:1;bottom:0;background:#e9e9e7f5}
+.logo{margin-right:auto;display:block}
+.logo img{display:block;height:36px;width:auto;filter:brightness(0) invert(1);transition:filter .35s}.ink .logo img{filter:none}
+.nav{display:flex;gap:clamp(18px,2.4vw,40px)}
+.nav a{padding:12px 0;font-weight:700;font-size:15.5px;text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:border-color .2s}
+.nav a:hover,.nav a[aria-current]{border-color:currentColor}
+.menu{display:none}
+.lang{padding:12px 0;font-weight:700;font-size:15.5px;text-decoration:none;white-space:nowrap}.lang:hover{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
+
+/* Film */
+.film{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;overflow:hidden;background:var(--concrete)}
+.film>canvas,.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shade{position:absolute;inset:auto 0 0;height:56%;background:linear-gradient(#14222a00,#14222ad9);pointer-events:none}
+.on-set{position:absolute;left:0;top:0;transform-origin:0 0;backface-visibility:hidden}
+.js .on-set,.js .cap,.js .tags,.js .sys{opacity:0;pointer-events:none}
+.js .live{pointer-events:auto}
+.track{position:relative;pointer-events:none}.track i{position:absolute;left:0;width:1px;height:1px}
+.flow{position:relative;z-index:10}
+
+/* Painted on concrete */
+.paint{mix-blend-mode:multiply;color:#2e3537;font-weight:700;line-height:1.4;letter-spacing:-.01em;white-space:nowrap}
+.paint h1,.paint h2{font-size:calc(1em*var(--k,1));line-height:inherit}
+
+/* Captions on the floor of the shot */
+.cap{position:absolute;left:var(--pad);bottom:clamp(28px,6vh,68px);width:min(560px,100% - 2*var(--pad));color:#fff}
+.cap p{font-size:clamp(16px,1.2vw,19px)}
+.cap p{text-wrap:pretty}
+.cap .go{margin-top:20px}
+.cap ul{display:none}
+
+/* Labels wired to objects in the shot */
+.tags{position:absolute;inset:0;color:#fff}
+.tags svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:1.3}
+.tags circle{fill:#fff;stroke:none}
+.tag{position:absolute;width:min(25vw,400px)}
+.tag h3{font-size:clamp(16px,1.35vw,22px);line-height:1.5}
+.tag p{font-size:clamp(14px,1vw,16px);line-height:1.6;color:#e9eeee}
+.tag h2{font-size:clamp(24px,2.5vw,42px)}
+#bimTags .tag{width:auto;max-width:15em;text-shadow:0 0 14px #14222a,0 1px 5px #14222ab0}
+.blur{position:absolute;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);background:#7e8184c9;-webkit-mask:radial-gradient(closest-side,#000 70%,#0000);mask:radial-gradient(closest-side,#000 70%,#0000)}
+.vig{position:absolute;inset:0;background:linear-gradient(#23282bd6,#23282b00 36%,#23282b00 60%,#23282be0)}
+
+/* Screens: sized to the visible part of each surface, so text never leaves it */
+.screen{container-type:size;overflow:hidden}
+#mepS{color:#f0f3f3;padding:10cqh 5.5cqw 0;background:linear-gradient(#0f1416d9 72%,#0f141600)}
+#mepS h2{font-size:clamp(19px,min(5.4cqw,14cqh),56px)}
+#mepS li{font-size:clamp(14px,min(2.9cqw,7.8cqh),28px);line-height:1.66;color:#dbe1e2}
+#mepS ul{margin-top:1.2cqh}
+
+#tlS{color:#fff}
+#tlS::before{content:"";position:absolute;inset:26% 0 0;background:linear-gradient(#14222a00,#14222ad4 52%,#14222af5)}
+#tlS h2{position:absolute;left:4.5cqw;top:5cqh;font-size:clamp(20px,2.6cqw,34px);text-shadow:0 1px 14px #14222aa0}
+.steps li{position:absolute;left:4.5cqw;right:4.5cqw;bottom:17cqh;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4.5cqw;align-items:end;opacity:0;transition:opacity .35s}
+.steps li.on{opacity:1}
+.year{font-size:clamp(76px,min(16cqw,30cqh),250px);font-weight:700;line-height:1.05;letter-spacing:-.045em;margin-left:-.05em}
+.year.th{font-size:clamp(54px,min(10.5cqw,21cqh),160px);line-height:1.5;letter-spacing:-.02em;margin-bottom:-.18em}
+.steps h3{font-size:clamp(18px,2.1cqw,30px)}
+.steps p{font-size:clamp(14.5px,1.25cqw,18px);max-width:56ch;color:#e6ecec}
+.years{position:absolute;left:4.5cqw;right:4.5cqw;bottom:3.6cqh;display:grid;grid-template-columns:repeat(4,1fr)}
+.years button{position:relative;min-height:46px;padding:0;text-align:left;background:none;border:0;border-top:2px solid #ffffff52;font-weight:700;font-size:clamp(14px,1.15cqw,17px);color:#d5dddd}
+.years button::before{content:"";position:absolute;inset:-2px 0 auto;height:2px;background:#fff;transform:scaleX(var(--f,0));transform-origin:0 0}
+.years .on{color:#fff}
+
+
+/* Three systems on the opened wall, one at a time */
+.sys{position:absolute;inset:auto 0 0;padding:22vh var(--pad) clamp(14px,3vh,30px);color:#fff;background:linear-gradient(#14222a00,#14222ad0 38%,#14222af2 70%)}
+.sys ol{display:grid}
+.sys ol>li{grid-area:1/1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,2.35fr);gap:3vw;align-items:end;opacity:0;transition:opacity .3s}
+.sys ol>li.on{opacity:1}
+.sys h2{font-size:clamp(24px,min(2.3vw,5vh),44px);line-height:1.38}
+.sys ul{columns:3;column-gap:2.4vw;font-size:clamp(14px,min(1.12vw,2.3vh),19px);line-height:1.45}
+.sys ul li{break-inside:avoid;padding:min(.5vh,5px) 0}
+.sys .years{position:static;margin-top:2.4vh}
+#sysB{grid-template-columns:repeat(3,1fr)}
+#exp{padding-bottom:clamp(28px,6vh,68px)}
+#exp ul{columns:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4vw;margin-top:2.4vh}
+#exp li{padding:1.6vh 0 0;border-top:2px solid #ffffff70}
+#exp h3{font-size:clamp(16px,1.35vw,23px);line-height:1.45;text-wrap:balance}
+#exp p{margin-top:4px;font-size:clamp(14px,1.05vw,17px);line-height:1.55;color:#e6ecec;text-wrap:pretty}
+.call .tag{left:0;top:0;width:auto;max-width:none;white-space:nowrap;padding:0 2px 5px;font-weight:700;font-size:clamp(14px,1.2vw,20px);line-height:1.4;transition:opacity .25s;text-shadow:0 0 12px #14222a,0 1px 4px #14222ac0}
+.call .tag.off{opacity:0}
+.call.ink{color:var(--paint)}.call.ink .tag{text-shadow:none}.call.ink svg{stroke:var(--paint)}.call.ink circle{fill:var(--paint)}
+#capTeam{width:min(640px,100% - 2*var(--pad))}#capTeam h2{font-size:clamp(24px,2.5vw,44px);margin-bottom:8px}
+
+#clS{mix-blend-mode:multiply;padding:3.4cqh 4cqw 3cqh;display:grid;grid-template-rows:auto auto minmax(0,1fr)}
+#clS h2{color:var(--blue);font-size:clamp(24px,min(3.5cqw,7cqh),56px);line-height:1.4}
+.tabs{display:flex;flex-wrap:wrap;gap:0 2.4cqw}
+.tabs button{min-height:44px;padding:0;background:none;border:0;font-weight:700;font-size:clamp(14px,1.2cqw,18px);color:var(--soft)}
+.tabs button span{border-bottom:2px solid transparent;padding-bottom:4px}
+.tabs button:hover{color:var(--blue)}.tabs [aria-pressed=true]{color:var(--blue)}.tabs [aria-pressed=true] span{border-color:var(--blue)}
+.logos{display:grid;grid-template-columns:repeat(var(--c,7),minmax(0,1fr));grid-template-rows:repeat(var(--r,6),minmax(0,1fr));gap:2.4cqh 3cqw;margin-top:1.8cqh}
+.logos li{position:relative;min-height:0}.logos li[hidden]{display:none}
+.logos img{position:absolute;inset:0;margin:auto;width:100%;height:100%;max-width:210px;max-height:104px;object-fit:contain}
+.logos img:is([src*="ride" i],[src*="huket" i]){filter:brightness(.72) contrast(2.6)} /* very pale originals, deepened but still in colour */
+
+#coS{padding:3cqh 6cqw;display:grid;grid-template-columns:1fr 1.12fr;gap:6.5cqw;align-items:center}
+#coS h2{font-size:clamp(24px,min(3.5cqw,7cqh),54px)}
+#coS .lead{margin-top:1.6cqh;color:var(--soft);font-size:clamp(15px,1.45cqw,20px)}
+#coS .tel{display:inline-block;margin-top:2.6cqh;font-weight:700;font-size:clamp(20px,2.1cqw,32px);text-decoration:none;border-bottom:2px solid var(--blue)}
+form{display:grid;gap:min(2.4cqh,20px)}
+.f{position:relative}
+label{display:block;font-size:14px;line-height:1.5;color:var(--soft)}
+input,textarea{display:block;width:100%;height:clamp(34px,5.6cqh,46px);padding:2px 0;background:none;border:0;border-bottom:1.5px solid #7c878a;border-radius:0;font-size:17px;resize:none}
+textarea{height:clamp(42px,9cqh,80px);line-height:1.5}
+input:focus,textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 1px 0 var(--blue)}
+form .go{justify-self:start;margin-top:4px}
+
+.scrub{position:absolute;inset:auto 0 0;height:3px;background:#fff;transform-origin:0 0;transform:scaleX(0);opacity:.85}
+.count{position:absolute;right:var(--pad);bottom:16px;background:var(--glass);color:#fff;padding:3px 10px;font-size:14px}
+
+/* After the camera goes into the monitor */
+.office{background:#e9e7e5;padding:calc(var(--head) + 9vh) var(--pad) clamp(56px,9vh,110px)}
+.in{max-width:1500px;margin-inline:auto;display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(36px,6vw,110px);align-items:stretch}
+.office h2{font-size:clamp(26px,2.9vw,46px)}
+.office dl{margin-top:28px;display:grid;gap:18px}
+.office dt{font-size:14.5px;color:var(--soft)}.office dd{font-weight:700}
+.office dd a{text-underline-offset:5px;text-decoration-color:var(--blue);overflow-wrap:anywhere}
+.map{display:flex;flex-direction:column;min-height:440px;background:#d9d8d5}
+.map iframe{flex:1;width:100%;border:0;display:block}
+.map a{padding:14px 0 0;background:#e9e7e5;font-weight:700;text-underline-offset:5px;text-decoration-color:var(--blue)}
+.foot{background:var(--blue);color:#fff;padding:clamp(44px,7vh,80px) var(--pad) 30px}
+.foot .in{gap:24px 60px;align-items:end}
+.foot strong{font-size:clamp(20px,1.9vw,30px);line-height:1.45;display:block}
+.foot ul{display:flex;flex-wrap:wrap;gap:0 30px;justify-content:flex-end}.foot li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.foot li a:hover{text-decoration:underline;text-underline-offset:6px}
+.foot .legal{grid-column:1/-1;color:#e8f2fa;font-size:14.5px}
+
+/* Upright screens: the camera is reframed onto the surface, captions carry the detail */
+.narrow{--head:64px}
+.narrow .logo img{height:30px}
+.narrow .menu{display:grid;place-items:center;width:44px;height:44px;margin-right:-10px;background:none;border:0}
+.menu svg{width:26px;stroke:currentColor;stroke-width:2;fill:none}
+.narrow .nav{position:absolute;inset:0 0 auto;padding:var(--head) var(--pad) 18px;background:var(--glass);color:#fff;flex-direction:column;gap:0;z-index:-1;visibility:hidden;opacity:0;transition:.2s}
+.narrow .nav.open{visibility:visible;opacity:1}.narrow .open~.menu,.narrow .head:has(.open){color:#fff}.narrow .head:has(.open) .logo img{filter:brightness(0) invert(1)}
+.narrow .nav a{font-size:18px;padding:14px 0}
+.narrow #cctvTags .tag:not(.title),.narrow #bimTags,.narrow #teamTags,.narrow #cctvTags svg{display:none}
+.narrow .tag.title{left:var(--pad)!important;top:calc(var(--head) + 14px)!important;width:auto}
+.narrow .cap ul{display:grid;gap:8px}.narrow .cap li{font-weight:700}
+.narrow .cap li p{font-weight:400;font-size:14.5px}
+.narrow #capBim p{font-size:15.5px}
+.narrow .lang{min-width:44px;text-align:center;font-size:16px}.narrow .call .tag{font-size:14px}
+.narrow .poster{object-position:77% 50%}
+.narrow .sys{padding-top:14vh}.narrow .sys ol>li{grid-template-columns:minmax(0,1fr);gap:8px}.narrow .sys ul{columns:2;column-gap:16px;font-size:13.5px}.narrow .sys .years{margin-top:12px}.narrow .years button{font-size:13px;line-height:1.35;padding:6px 6px 0 0;vertical-align:top}
+.narrow #exp ul{grid-template-columns:minmax(0,1fr);gap:10px}.narrow #exp li{padding-top:8px;border-width:1px}.narrow #exp p{margin:0}
+.narrow .steps li{grid-template-columns:minmax(0,1fr);gap:4px;bottom:76px}
+.narrow .years{bottom:14px}
+.narrow #clS{padding:14px 18px}.narrow .tabs{gap:0 18px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-18px}.narrow .tabs button{flex:none}
+.narrow .tabs [data-cat=all]{display:none}
+.narrow #coS{grid-template-columns:minmax(0,1fr);gap:16px;padding:8px 22px;align-content:center}.narrow #coS .lead{display:none}.narrow #coS .tel{margin-top:4px}
+.narrow form{gap:10px}
+.narrow .in{grid-template-columns:minmax(0,1fr)}.narrow .foot ul{justify-content:flex-start}
+
+/* Without JavaScript the page is an ordinary document */
+html:not(.js) :is(.film,.on-set,.cap,.tags,.tag,.steps li,.years,.poster){position:static}
+html:not(.js) :is(canvas,.track,.shade,.blur,.vig,.tags svg,.years,.scrub,.menu){display:none}
+html:not(.js) .film{height:auto;overflow:visible}
+html:not(.js) .screen{container-type:inline-size;padding:40px var(--pad)}
+html:not(.js) .sys{position:static}html:not(.js) .sys ol{display:block}html:not(.js) .sys ol>li{opacity:1;margin-bottom:32px}
+html:not(.js) :is(#mepS,#tlS,.cap,.tags){background:var(--glass)}html:not(.js) :is(.cap,.tags,.on-set){width:auto;padding:32px var(--pad)}
+html:not(.js) .paint{white-space:normal;font-size:40px}html:not(.js) .steps li{opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+/* Sideways phones: the same scenes as a wide screen, with smaller type */
+.short{--head:54px}
+.short .logo img{height:26px}.short .nav a,.short .lang{font-size:14px;padding:8px 0}
+.short .cap p{font-size:14px;line-height:1.5}.short .cap .go{margin-top:10px;min-height:44px}.short .cap{bottom:16px}
+.short .sys{padding:12vh var(--pad) 8px}.short .sys h2{font-size:20px}.short .sys ul{font-size:12.5px;line-height:1.35}.short .sys ul li{padding:1px 0}.short .sys .years{margin-top:6px}.short .years button{min-height:44px;font-size:13px}
+.short #exp h3{font-size:14px}.short #exp p{font-size:12.5px;margin:0}.short #exp ul{margin-top:6px}
+.short #capHero p{max-width:470px}
+.short .steps li{bottom:58px}.short .year{font-size:56px}.short .year.th{font-size:42px}.short .steps p{font-size:13px;line-height:1.45}
+.short .tag h2{font-size:19px}.short .tag h3{font-size:13.5px;line-height:1.4}.short .tag p{font-size:12px;line-height:1.4}.short .call .tag{font-size:12.5px}
+.short #coS .lead{display:none}.short form{gap:2px 24px;grid-template-columns:1fr 1fr}.short form .f:nth-of-type(5),.short .use{grid-column:1/-1}.short label{font-size:12px}.short input,.short textarea{height:28px;font-size:16px}.short .use{font-size:11.5px}.short form .go{min-height:40px;padding:4px 18px}.short #coS h2{font-size:20px}.short #coS{gap:28px;padding:4px 20px;grid-template-columns:1fr 2fr}
+.short #clS h2{font-size:18px}.short .logos{margin-top:2px;gap:6px 18px}.short .tabs button{font-size:12.5px;min-height:36px}
+
+.short #bimTags .tag{white-space:normal;max-width:172px;font-size:12px;line-height:1.35}.short #mepS{padding-top:7cqh}.short #mepS li{font-size:12px;line-height:1.45}
+.short form .go{grid-column:1/-1;justify-self:start}.short .cap p{text-shadow:0 1px 2px #0009,0 0 12px #0009}
+
+/* Privacy: notice beside the form, notice on the first visit, map only on request */
+.use{font-size:13.5px;line-height:1.5;color:var(--soft)}.use a{color:var(--paint)}
+.notice{position:fixed;inset:auto 0 0;z-index:25;display:flex;align-items:center;gap:10px 28px;padding:14px var(--pad);background:var(--board);color:var(--paint);font-size:14.5px;line-height:1.55;transition:transform .35s,visibility .35s}
+.notice p{max-width:88ch;margin-right:auto}.notice a{white-space:nowrap}.notice a,.notice button{flex:none}.notice button{min-height:44px;padding:6px 24px;background:var(--paint);color:#fff;border:0;border-radius:3px;font-weight:700}
+.notice[hidden]{display:none}.notice.away{transform:translateY(100%);visibility:hidden}
+.has-notice #capHero{bottom:calc(var(--notice,90px) + 24px)}
+.narrow .notice{flex-wrap:wrap;font-size:13.5px;padding-block:12px}.narrow .notice p{width:100%}.narrow .notice a{margin-right:auto}
+@media (max-height:739px) and (max-width:599px){.has-notice #capHero p{display:none}}
+.ask{flex:1;display:grid;place-content:center;justify-items:center;gap:14px;padding:24px;text-align:center}.ask p{max-width:38ch;font-size:14.5px;color:var(--soft)}
+
+/* Privacy page */
+.paper{background:#e9e7e5;padding:calc(var(--head) + 7vh) var(--pad) 10vh}
+.paper article{max-width:74ch}.paper h1{font-size:clamp(28px,3vw,46px)}.paper h2{font-size:clamp(19px,1.5vw,24px);margin-top:40px}
+.paper p,.paper ul{margin-top:12px}.paper ul{list-style:disc;padding-left:1.2em}.paper li{margin-top:6px}.paper article a{text-underline-offset:4px;text-decoration-color:var(--blue);overflow-wrap:anywhere}
+
+/* English lines are longer, so the painted headlines are set a little smaller */
+:lang(en) #heroS{--k:.88}:lang(en) #bimS{--k:.84}:lang(en) .year.th{line-height:1.05;margin-bottom:0}
